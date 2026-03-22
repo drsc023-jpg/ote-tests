@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OTE B2 Mock Test 11</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--nv:#002147;--bl:#4A90D9;--tl:#2ECDA7;--gd:#D4A843;--cr:#E8725C;--bg:#F7F4EF;--tm:#4A4A6A;--tlt:#8888A0;--cw:#FFF;--ok:#2ECD6F;--er:#E85C5C;--bd:#E0DDD6;--r:12px;--rs:8px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:#1A1A2E;min-height:100vh;line-height:1.6}
+.hdr{background:linear-gradient(135deg,var(--nv),#001333 60%,#0a3060);color:#fff;position:sticky;top:0;z-index:100;box-shadow:0 4px 20px rgba(0,0,0,.3)}
+.ht{display:flex;align-items:center;justify-content:space-between;padding:12px 24px}
+.la{display:flex;align-items:center;gap:10px}
+.li{width:38px;height:38px;background:var(--gd);border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:18px;color:var(--nv);font-weight:700}
+.lt h1{font-family:'DM Serif Display',serif;font-size:17px;font-weight:400}
+.lt span{font-size:10px;opacity:.7;letter-spacing:1px;text-transform:uppercase}
+.tmr{background:rgba(255,255,255,.1);padding:6px 12px;border-radius:var(--rs);font-family:'JetBrains Mono',monospace;font-size:13px}
+.tmr.w{color:var(--cr);animation:pu 1s infinite}
+@keyframes pu{0%,100%{opacity:1}50%{opacity:.6}}
+.mn{display:flex;padding:0 24px;border-top:1px solid rgba(255,255,255,.08);overflow-x:auto}
+.mt{padding:9px 18px;cursor:pointer;font-size:11px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;color:rgba(255,255,255,.5);border-bottom:3px solid transparent;transition:.3s;display:flex;align-items:center;gap:5px;white-space:nowrap}
+.mt:hover{color:rgba(255,255,255,.8)}.mt.ac{color:#fff;border-bottom-color:var(--gd)}
+.tb{font-size:9px;background:var(--tl);color:var(--nv);padding:2px 6px;border-radius:10px}
+.mc{max-width:960px;margin:0 auto;padding:24px 18px 80px}
+@keyframes fi{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.qs{animation:fi .4s}
+.ph{background:var(--cw);border-radius:var(--r);padding:20px 22px;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd);border-left:4px solid var(--bl)}
+.ph.c2{border-left-color:var(--tl)}.ph.c1{border-left-color:var(--gd)}.ph.c4{border-left-color:var(--cr)}
+.ph h3{font-family:'DM Serif Display',serif;font-size:19px;color:var(--nv);margin-bottom:3px}
+.ph p{color:var(--tm);font-size:12px}
+.pb{background:var(--cw);border-radius:var(--r);padding:20px;margin-bottom:16px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd);font-size:13px;line-height:1.8}
+.pb h4{font-family:'DM Serif Display',serif;font-size:15px;margin-bottom:8px;color:var(--nv)}
+.pb.scroll{max-height:300px;overflow-y:auto}
+.inbox{background:#f0f0ea;border:1px solid #d0cfc8;border-radius:8px;padding:16px;margin:10px 0;font-size:13px;line-height:1.7;font-style:italic;color:#333}
+.inbox strong{font-style:normal}
+.qc{background:var(--cw);border-radius:var(--r);padding:18px 22px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd)}
+.qn{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--bl);font-weight:500;margin-bottom:5px;text-transform:uppercase;letter-spacing:1px}
+.qt{font-size:13px;font-weight:500;margin-bottom:12px}
+.ol{display:flex;flex-direction:column;gap:6px}
+.ob{display:flex;align-items:center;gap:9px;padding:9px 12px;border:2px solid var(--bd);border-radius:var(--rs);background:var(--bg);cursor:pointer;transition:.25s;font-size:12px;text-align:left}
+.ob:hover{border-color:var(--bl);background:rgba(74,144,217,.05)}
+.ob.se{border-color:var(--bl);background:rgba(74,144,217,.08);font-weight:500}
+.ob.co{border-color:var(--ok);background:rgba(46,205,111,.08)}
+.ob.wr{border-color:var(--er);background:rgba(232,92,92,.08)}
+.olet{width:24px;height:24px;border-radius:50%;background:var(--cw);border:2px solid var(--bd);display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;flex-shrink:0;transition:.25s}
+.ob.se .olet{background:var(--bl);border-color:var(--bl);color:#fff}
+.ob.co .olet{background:var(--ok);border-color:var(--ok);color:#fff}
+.ob.wr .olet{background:var(--er);border-color:var(--er);color:#fff}
+.eb{background:rgba(74,144,217,.06);border:1px solid rgba(74,144,217,.15);border-radius:var(--rs);padding:10px 14px;margin-top:8px;font-size:12px;color:var(--tm)}
+.eb strong{color:var(--bl)}
+.ap{background:linear-gradient(135deg,rgba(46,205,167,.06),rgba(74,144,217,.06));border:1px solid rgba(46,205,167,.2);border-radius:var(--r);padding:14px 18px;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.plb{width:42px;height:42px;border-radius:50%;background:var(--tl);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.3s;flex-shrink:0}
+.plb:hover{transform:scale(1.08)}.plb.pg{background:var(--cr)}.plb:disabled{opacity:.4;cursor:not-allowed;transform:none!important}
+.plb svg{width:16px;height:16px;fill:#fff}
+.ai{flex:1}.alab{font-size:10px;color:var(--tlt);text-transform:uppercase;letter-spacing:1px}.atit{font-size:12px;font-weight:600}
+.awv{height:24px;display:flex;align-items:center;gap:2px;margin-top:3px}
+.awv span{width:3px;background:var(--tl);border-radius:2px;opacity:.4}
+.awv.pg span{animation:wv .8s ease-in-out infinite alternate}
+.awv span:nth-child(2){animation-delay:.1s}.awv span:nth-child(3){animation-delay:.2s}.awv span:nth-child(4){animation-delay:.3s}
+@keyframes wv{from{height:5px}to{height:20px}}
+.lcnt{font-size:9px;color:var(--tlt);margin-top:2px}
+.spb{background:linear-gradient(135deg,rgba(212,168,67,.08),rgba(212,168,67,.02));border:1px solid rgba(212,168,67,.2);border-radius:var(--r);padding:22px;text-align:center;margin-bottom:14px}
+.spb h4{font-family:'DM Serif Display',serif;font-size:16px;color:var(--nv);margin-bottom:4px}
+.stm{display:inline-flex;align-items:center;gap:5px;background:rgba(212,168,67,.12);padding:6px 14px;border-radius:20px;font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--gd);margin:8px 0}
+.stm.rc{background:rgba(232,92,92,.12);color:var(--cr);animation:pu 1s infinite}
+.rb{display:inline-flex;align-items:center;gap:7px;background:var(--cr);color:#fff;padding:9px 20px;border-radius:24px;border:none;font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;cursor:pointer;transition:.3s;margin-top:5px}
+.rb:hover{transform:scale(1.04)}
+.bl{text-align:left;max-width:440px;margin:8px auto 0;list-style:none}.bl li{padding:2px 0 2px 16px;font-size:12px;color:var(--tm);position:relative}.bl li::before{content:'\2022';position:absolute;left:2px;color:var(--gd);font-weight:700}
+.mi{display:flex;align-items:center;gap:9px;padding:9px 12px;background:var(--bg);border:1px solid var(--bd);border-radius:var(--rs);margin-bottom:7px;flex-wrap:wrap}
+.mlab{font-weight:600;font-size:12px;color:var(--nv);min-width:28px}
+.msel{padding:6px 9px;border:2px solid var(--bd);border-radius:6px;font-family:'Source Sans 3',sans-serif;font-size:12px;background:#fff;cursor:pointer;outline:none}
+.msel:focus{border-color:var(--bl)}.msel.co{border-color:var(--ok);background:rgba(46,205,111,.06)}.msel.wr{border-color:var(--er);background:rgba(232,92,92,.06)}
+.wta{width:100%;min-height:180px;padding:14px;border:2px solid var(--bd);border-radius:var(--rs);font-family:'Source Sans 3',sans-serif;font-size:13px;line-height:1.7;background:var(--cw);resize:vertical;outline:none;transition:border-color .3s}
+.wta:focus{border-color:var(--bl)}
+.wcnt{text-align:right;font-size:11px;color:var(--tlt);margin-top:5px;font-family:'JetBrains Mono',monospace}
+.nf{display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding-top:18px;border-top:1px solid var(--bd);gap:10px;flex-wrap:wrap}
+.bp{display:inline-flex;align-items:center;gap:7px;background:var(--nv);color:#fff;padding:11px 26px;border-radius:var(--rs);border:none;font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;cursor:pointer;transition:.3s}
+.bp:hover{background:#001333;transform:translateY(-1px)}
+.bs{display:inline-flex;align-items:center;gap:7px;background:0 0;color:var(--nv);padding:9px 18px;border-radius:var(--rs);border:2px solid var(--bd);font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;cursor:pointer;transition:.3s}
+.bs:hover{border-color:var(--nv)}
+.rh{background:linear-gradient(135deg,var(--nv),#0a3060);border-radius:var(--r);padding:36px 22px;text-align:center;color:#fff;margin-bottom:22px}
+.rh h2{font-family:'DM Serif Display',serif;font-size:26px;margin-bottom:5px}
+.scr{width:100px;height:100px;border-radius:50%;background:rgba(255,255,255,.1);border:4px solid var(--gd);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:16px auto}
+.scr .sn{font-family:'DM Serif Display',serif;font-size:30px}.scr .slb{font-size:10px;opacity:.7;text-transform:uppercase;letter-spacing:1px}
+.rg{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:22px}
+.rcd{background:var(--cw);border-radius:var(--r);padding:16px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd)}
+.rcd h4{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--tlt);margin-bottom:5px}
+.rcd .rsco{font-family:'DM Serif Display',serif;font-size:22px;color:var(--nv)}
+.rbr{height:4px;background:#EDE8E0;border-radius:3px;margin-top:8px;overflow:hidden}.rbf{height:100%;border-radius:3px;transition:width 1s}
+.matg{display:inline-flex;align-items:center;gap:6px;background:rgba(46,205,167,.1);color:var(--tl);padding:7px 16px;border-radius:20px;border:1px solid rgba(46,205,167,.2);font-size:12px;font-weight:600;cursor:pointer;transition:.3s;margin-top:10px}
+.matg:hover{background:rgba(46,205,167,.2)}
+.mabx{background:rgba(46,205,167,.05);border:1px solid rgba(46,205,167,.2);border-radius:var(--r);padding:18px;margin-top:12px}
+.mabx h4{font-size:13px;font-weight:600;color:var(--tl);margin-bottom:8px}
+.mabx div{font-size:13px;color:var(--tm);line-height:1.7;white-space:pre-line}
+.tips{background:var(--cw);border-radius:var(--r);padding:16px;border:1px solid var(--bd);margin-top:12px}
+.tips h4{font-size:12px;font-weight:600;color:var(--nv);margin-bottom:6px}
+.tips ul{list-style:none}.tips ul li{padding:2px 0 2px 14px;font-size:12px;color:var(--tm);position:relative}.tips ul li::before{content:'\2713';position:absolute;left:0;color:var(--tl);font-weight:700}
+.prompt-box{background:#f5f3ed;border:1px solid #d8d5cc;border-radius:var(--r);padding:20px;margin:12px 0;font-size:13px;line-height:1.8}
+.prompt-box .from-line{font-weight:600;margin-bottom:4px;font-size:12px;color:var(--nv)}
+.prompt-box .note{color:var(--gd);font-weight:600;font-style:italic;font-size:13px;margin:4px 0}
+@media(max-width:640px){.rg{grid-template-columns:1fr}.ht{padding:8px 12px}.mn{padding:0 12px}.mc{padding:14px 10px 60px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+"use strict";
+
+/* ═══ BEEP SOUND ═══ */
+var BEEP={
+  ctx:null,
+  play:function(freq,dur,cb){
+    try{
+      if(!this.ctx)this.ctx=new(window.AudioContext||window.webkitAudioContext)();
+      var o=this.ctx.createOscillator(),g=this.ctx.createGain();
+      o.connect(g);g.connect(this.ctx.destination);
+      o.frequency.value=freq||880;o.type="sine";
+      g.gain.setValueAtTime(0.3,this.ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.01,this.ctx.currentTime+(dur||0.3));
+      o.start();o.stop(this.ctx.currentTime+(dur||0.3));
+      o.onended=function(){if(cb)cb();};
+    }catch(e){if(cb)setTimeout(cb,400);}
+  }
+};
+
+/* ═══ AUDIO RECORDER — single persistent mic stream ═══ */
+var REC={
+  stream:null, mr:null, chunks:[], recording:false, store:{}, curKey:null, ready:false,
+  /* Call once on page load — gets mic permission and keeps stream alive */
+  init:function(){
+    var s=this;
+    if(s.ready)return;
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)return;
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      s.stream=stream;s.ready=true;
+    }).catch(function(){s.ready=false;});
+  },
+  start:function(key,onReady){
+    var s=this;
+    if(s.recording){if(onReady)onReady(false);return;}
+    s.chunks=[];s.curKey=key||"_default";
+    if(!s.ready||!s.stream||!s.stream.active){
+      /* Stream lost — try to get it back once */
+      if(!navigator.mediaDevices)return;
+      navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+        s.stream=stream;s.ready=true;
+        s._rec(onReady);
+      }).catch(function(){if(onReady)onReady(false);});
+      return;
+    }
+    s._rec(onReady);
+  },
+  _rec:function(onReady){
+    var s=this;
+    try{
+      if(s.mr&&s.mr.state!=="inactive"){try{s.mr.stop();}catch(e){}}
+      s.mr=new MediaRecorder(s.stream);
+      s.mr.ondataavailable=function(e){if(e.data&&e.data.size>0)s.chunks.push(e.data);};
+      s.mr.onstop=function(){
+        if(s.chunks.length>0){
+          var blob=new Blob(s.chunks,{type:"audio/webm"});
+          s.store[s.curKey]=URL.createObjectURL(blob);
+        }
+        s.recording=false;
+      };
+      s.mr.start();
+      s.recording=true;
+      if(onReady)onReady(true);
+    }catch(e){
+      s.recording=false;
+      if(onReady)onReady(false);
+    }
+  },
+  stop:function(){
+    this.recording=false;
+    if(this.mr&&this.mr.state==="recording"){try{this.mr.stop();}catch(e){}}
+  },
+  has:function(key){return!!this.store[key||"_default"];},
+  get:function(key){return this.store[key||"_default"]||null;}
+};
+
+var TTS = {
+  sy: window.speechSynthesis, vcF: null, vcM: null, active: false,
+  queue: [], qIdx: 0, playCount: 0, resumeTimer: null,
+  load: function(){
+    var s=this;
+    var fn=function(){
+      var v=s.sy.getVoices();
+      var gbV=v.filter(function(x){return x.lang==="en-GB";});
+      var enV=v.filter(function(x){return x.lang.indexOf("en")===0;});
+      var pool=gbV.length>=2?gbV:enV;
+      var fN=["Google UK English Female","Microsoft Hazel Online","Hazel","Microsoft Libby Online","Libby","Samantha","Karen","Moira","Fiona","Victoria","Zira","Jenny","Female"];
+      var mN=["Google UK English Male","Microsoft Ryan Online","Ryan","Microsoft George Online","George","Daniel","James","David","Oliver","Thomas","Male"];
+      s.vcF=null;s.vcM=null;
+      for(var i=0;i<fN.length&&!s.vcF;i++){var nm=fN[i];s.vcF=pool.find(function(x){return x.name.indexOf(nm)>-1;});}
+      for(var i=0;i<mN.length&&!s.vcM;i++){var nm=mN[i];s.vcM=pool.find(function(x){return x.name.indexOf(nm)>-1;});}
+      if(!s.vcF&&pool.length>0)s.vcF=pool[0];
+      if(!s.vcM&&pool.length>1)s.vcM=pool[1];
+      else if(!s.vcM)s.vcM=s.vcF;
+    };
+    fn();
+    if(s.sy.onvoiceschanged!==undefined)s.sy.onvoiceschanged=fn;
+    setTimeout(fn,300);setTimeout(fn,1000);setTimeout(fn,2500);
+  },
+  /* Split text into individual sentences — short utterances prevent Chrome cutoff */
+  splitSents: function(t){
+    var sents=t.match(/[^.!?]+[.!?]+/g);
+    if(!sents)return[t];
+    var out=[];
+    for(var i=0;i<sents.length;i++){
+      var s=sents[i].trim();
+      if(s)out.push(s);
+    }
+    return out.length?out:[t];
+  },
+  /* Parse dialogue — each speaker turn split into sentence pairs, same voice */
+  parseDialogue: function(t){
+    var segs=[];var s=this;
+    var parts=t.split(/(Woman:|Man:|Female:|Male:|Lecturer:|Student:|Shop assistant:|Receptionist:|Manager:|Announcer:)/i);
+    var role="narrator";
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i].trim();if(!p)continue;
+      var low=p.toLowerCase().replace(/[: ]/g,"");
+      if(low==="woman"||low==="female"||low==="shopassistant"||low==="student"||low==="receptionist"||low==="announcer"){role="woman";}
+      else if(low==="man"||low==="male"||low==="lecturer"||low==="manager"){role="man";}
+      else{
+        /* Split each turn into sentence pairs — prevents Chrome cutoff on long turns */
+        var chunks=s.splitSents(p);
+        for(var j=0;j<chunks.length;j++){segs.push({role:role,text:chunks[j]});}
+      }
+    }
+    if(segs.length===0)segs.push({role:"narrator",text:t});
+    return segs;
+  },
+  splitMono: function(t){
+    return this.splitSents(t);
+  },
+  /* Build utterances and push them ALL into Chrome's native queue at once.
+     Chrome handles the sequencing internally — no setTimeout gaps, no manual management.
+     Only the LAST utterance gets the callback. */
+  say: function(t,cb){
+    this.stop();
+    var s=this;s.active=true;
+    var isDlg=/Woman:|Man:|Female:|Male:|Lecturer:|Student:|Receptionist:|Manager:/i.test(t);
+    var segs;
+    if(!isDlg){
+      segs=s.splitMono(t).map(function(c){return{role:"narrator",text:c};});
+    }else{
+      segs=s.parseDialogue(t);
+    }
+    s.qIdx=0;s.queue=segs;s._cb=cb;
+    /* Chrome resume hack + stuck detection every 200ms */
+    s.resumeTimer=setInterval(function(){
+      if(!s.active)return;
+      if(s.sy.paused){s.sy.resume();}
+      /* Stuck detection: if not speaking, not paused, not pending — something died */
+      if(!s.sy.speaking&&!s.sy.paused&&!s.sy.pending&&s.active){
+        s.active=false;s.cleanup();if(s._cb)s._cb();
+      }
+    },200);
+    /* Queue ALL utterances into speechSynthesis at once */
+    for(var i=0;i<segs.length;i++){
+      var seg=segs[i];
+      var u=new SpeechSynthesisUtterance(seg.text);
+      if(seg.role==="woman"){
+        if(s.vcF)u.voice=s.vcF;
+        u.pitch=1.1;u.rate=1.08;
+      }else if(seg.role==="man"){
+        if(s.vcM)u.voice=s.vcM;
+        u.pitch=0.85;u.rate=1.05;
+      }else{
+        if(s.vcF)u.voice=s.vcF;
+        u.pitch=1.0;u.rate=1.05;
+      }
+      if(i===segs.length-1){
+        u.onend=function(){s.active=false;s.cleanup();if(cb)cb();};
+        u.onerror=function(){s.active=false;s.cleanup();if(cb)cb();};
+      }
+      s.sy.speak(u);
+    }
+  },
+  cleanup: function(){
+    clearInterval(this.resumeTimer);this.resumeTimer=null;
+  },
+  say2x: function(t,cb){
+    var s=this;var count=0;
+    var doPlay=function(){
+      count++;
+      s.sy.cancel();
+      s.say(t,function(){
+        if(count<2){setTimeout(function(){doPlay();},1200);}
+        else{if(cb)cb();}
+      });
+    };
+    doPlay();
+  },
+  stop: function(){
+    this.sy.cancel();this.active=false;
+    this.queue=[];this.qIdx=0;
+    this.cleanup();
+  }
+};
+TTS.load();
+/* Request mic permission once on page load */
+REC.init();
+
+/* ═══ SPEECH RECOGNITION ═══ */
+var SR={
+  supported:!!(window.SpeechRecognition||window.webkitSpeechRecognition),
+  rec:null,active:false,text:"",timer:null,secs:0,
+  start:function(cb){
+    if(!this.supported)return;
+    var C=window.SpeechRecognition||window.webkitSpeechRecognition;
+    this.rec=new C();this.rec.continuous=true;this.rec.interimResults=true;this.rec.lang="en-GB";
+    this.text="";this.secs=0;this.active=true;var s=this;
+    this.rec.onresult=function(e){var f="",it="";for(var i=e.resultIndex;i<e.results.length;i++){if(e.results[i].isFinal)f+=e.results[i][0].transcript+" ";else it+=e.results[i][0].transcript;}s.text=f+it;if(cb)cb(s.text);};
+    this.rec.onerror=function(){s.active=false;};
+    this.rec.onend=function(){if(s.active)try{s.rec.start();}catch(e){}};
+    try{this.rec.start();this.timer=setInterval(function(){s.secs++;},1000);}catch(e){this.active=false;}
+  },
+  stop:function(){this.active=false;if(this.rec)try{this.rec.stop();}catch(e){}clearInterval(this.timer);},
+  ft:function(){return String(Math.floor(this.secs/60)).padStart(2,"0")+":"+String(this.secs%60).padStart(2,"0");}
+};
+
+/* ════════ EXAM DATA ════════ */
+var DATA = {
+speaking: {t:"Speaking",tm:15,parts:[
+  {id:"s1",tt:"\uD83C\uDFA4 Part 1 \u2014 Interview",ins:"Answer 8 questions. 10s for Q1\u20132, 20s for Q3\u20138. \uD83D\uDD0A Listen then speak!",qs:[
+    {q:"What is your full name?",t:10},{q:"Where do you come from?",t:10},
+    {q:"What is your favourite type of food and why?",t:20},{q:"Tell me about a meal you cooked that you were proud of.",t:20},
+    {q:"Do you think cooking is an important life skill? Why?",t:20},{q:"How have shopping habits changed in your country?",t:20},
+    {q:"Describe a gift you bought that made someone very happy.",t:20},{q:"Do you think advertising influences what people buy too much?",t:20}],
+    model:"Q3: My favourite food is Turkish cuisine, especially homemade dishes like mantı and lentil soup. I love them because they remind me of family gatherings and they use fresh, simple ingredients that create incredible flavours.\nQ6: Shopping has changed enormously. Most people now buy online rather than visiting shops. This is convenient but local businesses are suffering. I think we need to find a balance between online convenience and supporting our local high streets."},
+  {id:"s2",tt:"\uD83D\uDCF1 Part 2 \u2014 Voicemail 1",ins:"Leave a voicemail. 20s prep, 40s speak. \uD83C\uDFA4",
+    sc:"You ordered a birthday cake from a bakery but when you collected it, there were problems. Leave a voicemail for the bakery manager.",
+    bul:["Say who you are and what you ordered","Describe the problems with the cake","Say what you would like the bakery to do"],pr:20,sk:40,
+    model:"Hello, my name is Sedat Coskun and I placed an order two weeks ago for a chocolate birthday cake with the message Happy Birthday Mum written on top. I collected it yesterday afternoon but unfortunately there were two problems. First, the message said Happy Birthday Mary instead of Mum. Second, the cake was supposed to serve twelve people but it was much smaller than expected. I would appreciate either a full refund or a replacement cake delivered before Saturday, which is when the party is. Please call me back to discuss this. Thank you."},
+  {id:"s3",tt:"\uD83D\uDCF1 Part 2 \u2014 Voicemail 2",ins:"Listen to the voicemail, then reply. 20s prep, 40s speak. \uD83C\uDFA4",
+    au:"Hi, it is your flatmate Sam. I have been thinking about our food spending. We throw away so much food every week, it is really wasteful. I was wondering if we could start planning our meals together for the week and doing one big shop instead of buying things randomly. I also thought we could take turns cooking dinner during the week. What do you think? Would that work with your schedule?",
+    bul:["Say whether you agree with the idea","Suggest how to organise the cooking schedule","Mention any practical concerns"],pr:20,sk:40,
+    model:"Hi Sam, I completely agree that we waste too much food. Meal planning and one big weekly shop is a brilliant idea. It would also save us money. For the cooking rota, how about I cook Monday and Wednesday and you do Tuesday and Thursday? We can eat leftovers or get takeaway on Friday. My only concern is that I get home late on Wednesdays, around eight o clock. Could we swap so I cook on Monday and Thursday instead? Also, shall we set a weekly food budget? Maybe forty pounds each? Let me know what you think."},
+  {id:"s4",tt:"\uD83C\uDFA4 Part 3 \u2014 Talk",ins:"Choose 2 of the 4 topics. Talk about the advantages and disadvantages. 30s prep, 60s speak.",
+    tp:"Your English class is discussing different ways of buying food.",opts:["Supermarkets","Local markets","Online delivery","Growing your own"],pr:30,sk:60,
+    model:"I would choose supermarkets and local markets. Supermarkets offer incredible convenience and variety. You can buy everything in one place, prices are competitive, and they are open long hours. However, they often prioritise profit over quality, and many products travel thousands of miles. This is bad for the environment and the food is not always fresh. Local markets are the opposite. The produce is usually fresher and locally sourced, which supports local farmers and reduces transport emissions. You can also talk to the sellers and learn about where your food comes from. The main disadvantage is limited opening hours, usually just one or two mornings a week, and the choice may be smaller depending on the season."},
+  {id:"s5",tt:"\u2753 Part 4 \u2014 Follow-up Questions",ins:"Answer 6 questions about your talk. 30s each. \uD83C\uDFA4",qs:[
+    {q:"Should schools teach children how to cook?",t:30},
+    {q:"Do you think fast food should be more heavily taxed?",t:30},
+    {q:"What are the advantages of eating locally produced food?",t:30},
+    {q:"How can families reduce the amount of food they waste?",t:30},
+    {q:"Do you prefer eating at home or in restaurants? Why?",t:30},
+    {q:"Will people still cook at home in fifty years?",t:30}],
+    model:"Q1: Absolutely. Cooking is a fundamental life skill that affects health, budget, and independence. Schools should include practical cooking lessons alongside nutrition education so children understand both how to cook and why it matters.\nQ4: Planning meals in advance is the best strategy. Write a shopping list and stick to it. Use leftovers creatively and understand the difference between best before and use by dates. Freezing food before it goes off is also very effective."}
+]},
+listening: {t:"Listening",tm:30,parts:[
+  {id:"l1",tt:"\uD83C\uDFA7 Part 1 \u2014 Listen & Choose Picture",ins:"\uD83D\uDD0A Listen and choose the correct picture (A, B, or C).",its:[
+    {au:"Woman: What should we make for the dinner party on Saturday? I was thinking of doing a Thai curry. Man: That sounds great, but remember David is allergic to peanuts and most Thai curries use peanut oil. Woman: Oh, you are right. What about Italian then? A nice lasagne? Man: Lasagne would work but it takes ages to prepare and we will not have much time on Saturday afternoon. Woman: True. How about a Moroccan tagine? It is exotic, there are no nuts involved, and the best thing is you can prepare it the night before and just heat it up. Man: That is perfect. A tagine it is.",q:"1. What will they cook for the dinner party?",o:["A) \uD83C\uDF5B Thai curry","B) \uD83C\uDDEE\uD83C\uDDF9 Lasagne","C) \uD83C\uDDF2\uD83C\uDDE6 Moroccan tagine"],c:2,e:"All three discussed. Thai curry has peanut allergy risk. Lasagne takes too long. Tagine is exotic, nut-free, and can be prepared ahead.",pics:"\uD83C\uDF5B|\uD83C\uDDEE\uD83C\uDDF9|\uD83C\uDDF2\uD83C\uDDE6"},
+    {au:"Man: I need to buy a present for my wife's birthday. She loves handbags. There is a gorgeous leather one in the shop window for about ninety pounds. Woman: That is quite a lot. What about perfume? Man: She is very particular about perfume. Last time I chose one she did not wear it once. Woman: Fair enough. What about a cookery class experience? That new school on Park Lane does evening classes. She loves cooking. Man: That is a brilliant idea actually. It is something different, and we could even do it together. Much more memorable than a handbag. Woman: And it is about sixty pounds for two people.",q:"2. What will the man buy?",o:["A) \uD83D\uDC5C A handbag","B) \uD83E\uDDEA A perfume","C) \uD83D\uDC68\u200D\uD83C\uDF73 A cookery class"],c:2,e:"All three discussed. Handbag expensive. Perfume risky (she is particular). Cookery class is different, memorable, and they can do it together.",pics:"\uD83D\uDC5C|\uD83E\uDDEA|\uD83D\uDC68\u200D\uD83C\uDF73"},
+    {au:"Woman: I want to change my morning routine. I have been skipping breakfast and just having coffee. Man: That is not great for you. What about making a smoothie? It only takes two minutes. Woman: I tried that but I was always hungry again by ten o clock. It just was not filling enough. Man: Porridge then? You can make it the night before and eat it cold. Woman: Overnight oats? I do not like cold porridge though. It feels unappetising. Man: Then what about boiled eggs and toast? You can boil the eggs in advance and keep them in the fridge. It takes five minutes in the morning and keeps you full until lunch. Woman: Actually that does sound manageable. And cheap too.",q:"3. What breakfast will the woman try?",o:["A) \uD83E\uDD64 Smoothie","B) \uD83C\uDF5A Overnight oats","C) \uD83E\uDD5A Eggs and toast"],c:2,e:"All three discussed. Smoothie not filling enough. Overnight oats she dislikes cold porridge. Eggs and toast is quick, filling, and cheap.",pics:"\uD83E\uDD64|\uD83C\uDF5A|\uD83E\uDD5A"},
+    {au:"Man: We should organize the office Christmas lunch. The Italian place did a good deal last year. Woman: It did, but half the team complained it was too noisy to have a proper conversation. Man: That is true. The Chinese restaurant on Bridge Street has private rooms. Woman: Private rooms sound good but they charge a minimum spend of five hundred pounds. With only eight of us, that is over sixty each just for the room. Man: Ouch. What about the new gastropub near the station? They have a separate dining area, no minimum spend, and the menu looked amazing. Woman: Oh yes, I walked past there last week. It looked lovely. And they do a set Christmas menu for twenty-five pounds per person. Man: That is well within our budget. Let us book it.",q:"4. Where will they have the Christmas lunch?",o:["A) \uD83C\uDDEE\uD83C\uDDF9 Italian restaurant","B) \uD83C\uDDE8\uD83C\uDDF3 Chinese restaurant","C) \uD83C\uDF7A Gastropub"],c:2,e:"All three discussed. Italian too noisy. Chinese minimum spend too expensive. Gastropub has separate area, good price, amazing menu.",pics:"\uD83C\uDDEE\uD83C\uDDF9|\uD83C\uDDE8\uD83C\uDDF3|\uD83C\uDF7A"},
+    {au:"Woman: I am trying to cut down on plastic. Where should I buy my fruit and vegetables? The supermarket wraps everything in plastic. Man: You could try the weekly farmers market. Everything is loose. Woman: The market is only on Sundays though. I need to shop during the week when I am busy. Man: What about those vegetable box deliveries? A local farm sends a box every week. Woman: I looked into those but you cannot choose what you get. Last month my friend received five aubergines and she hates aubergines. Man: Ha! Well there is also that new zero-waste shop on Queen Street. They sell loose fruit, veg, grains, everything. Open six days a week. Woman: Oh, I did not know about that. Six days a week is perfect for my schedule. And zero waste is exactly what I am looking for. Man: They even let you bring your own containers.",q:"5. Where will the woman shop?",o:["A) \uD83C\uDF3E Farmers market","B) \uD83D\uDCE6 Vegetable box delivery","C) \u267B\uFE0F Zero-waste shop"],c:2,e:"All three discussed. Market only Sundays. Veg box no choice in contents. Zero-waste shop open 6 days, loose produce, own containers.",pics:"\uD83C\uDF3E|\uD83D\uDCE6|\u267B\uFE0F"}
+  ]},
+  {id:"l2",tt:"\uD83D\uDCDD Part 2 \u2014 Monologue (Note Completion)",ins:"\uD83C\uDFA7 Listen to a food writer giving a talk about the future of food. Choose A, B, or C.",
+    au:"Good evening and thank you for joining me tonight. My name is James Crawford and I have spent twenty years writing about food for national newspapers. Tonight I want to talk about how our relationship with food is changing and what we might be eating in the future. Let us start with a trend that is already well established. Plant-based eating. Ten years ago, being vegetarian was unusual and being vegan was considered extreme. Today, one in eight British adults identifies as vegetarian or vegan, and the number is growing fastest among young people aged eighteen to twenty-four. The range of plant-based products in supermarkets has expanded enormously. You can now buy plant-based versions of almost anything, from burgers to cheese to ice cream. Now, the next big change is lab-grown meat. This is real meat, grown from animal cells in a laboratory without killing any animals. Singapore became the first country to approve lab-grown chicken for sale in twenty twenty, and several other countries are expected to follow within the next five years. The cost is still high, about fifty pounds per kilogram, but experts predict it will reach the same price as conventional meat by twenty thirty. Perhaps the most surprising trend is the return to local food systems. Despite the dominance of global supply chains, more and more consumers are choosing to buy from local producers. The number of farmers markets in Britain has tripled since two thousand. People are willing to pay more for food that has not travelled thousands of miles. They want to know where their food comes from and how it was produced. Finally, insect protein. I know this sounds unappetising, but hear me out. Two billion people worldwide already eat insects as a regular part of their diet. Insects are incredibly efficient to farm, requiring a fraction of the land, water, and feed needed for cattle. Cricket flour is already being used in protein bars and pasta. Within ten years, I predict insect protein will be a normal ingredient in processed foods throughout Europe. Thank you.",
+    qs:[
+      {q:"Plant-based eating is growing fastest among:",o:["A) middle-aged professionals","B) people aged 18 to 24 \uD83C\uDF31","C) retired people over sixty-five"],c:1,e:"Growing fastest among young people aged eighteen to twenty-four."},
+      {q:"Lab-grown meat was first approved for sale in:",o:["A) the United States","B) the United Kingdom","C) Singapore \uD83C\uDDF8\uD83C\uDDEC"],c:2,e:"Singapore became the first country to approve lab-grown chicken in 2020."},
+      {q:"The number of farmers markets in Britain has:",o:["A) doubled since 2000","B) tripled since 2000 \uD83D\uDCC8","C) stayed roughly the same"],c:1,e:"Tripled since two thousand."},
+      {q:"Insect protein is already used in:",o:["A) restaurant main courses","B) protein bars and pasta \uD83E\uDD97","C) baby food products"],c:1,e:"Cricket flour already used in protein bars and pasta."},
+      {q:"Lab-grown meat is expected to match conventional meat prices by:",o:["A) 2025","B) 2030 \uD83D\uDCB0","C) 2040"],c:1,e:"Experts predict same price as conventional meat by twenty thirty."}
+    ]},
+  {id:"l3",tt:"\uD83D\uDC6B Part 3 \u2014 Matching Opinions",ins:"\uD83C\uDFA7 Listen to a man and a woman discussing online shopping versus high street shopping. Match the opinions.",
+    au:"Man: I do almost all my shopping online now. I cannot remember the last time I went to a physical shop for anything other than groceries. Woman: Really? I still prefer going to actual shops. There is something about the experience that online cannot replace. Man: What do you mean? For me, the convenience of online is unbeatable. I can compare prices from twenty different shops in five minutes. In a shopping centre, that would take all day. Woman: I agree the price comparison is easier online. You definitely get better deals. But what about clothes? I need to try things on. I have lost count of how many times I have ordered something online that looked perfect in the photo and then it arrived and looked terrible on me. Man: I have had that experience too, actually. But most companies offer free returns now, so it is not really a problem. You just send it back. Woman: Free returns create an enormous amount of waste though. All those delivery vans driving back and forth, all that packaging. It is terrible for the environment. Man: That is a fair point. I had not really considered the environmental impact. Woman: And then there is the social side. When I go to my local high street, I chat with the shop owners. I know them by name. That community connection is worth something. Man: I can see the value in that, but honestly I just do not have the time. Between work and the kids, online shopping at ten o clock at night is the only realistic option for me. Woman: I understand that. I suppose I am lucky that I work part-time so I can shop during the day. Man: The thing that really sold me on online shopping was the reviews. Before I buy anything, I read at least twenty reviews. You cannot get that kind of honest feedback in a shop. Woman: True, but some reviews are fake. Companies pay people to write positive reviews. Man: That does happen, but you learn to spot the fake ones after a while. Woman: I suppose we just have different priorities. For me it is about the experience and supporting local businesses. For you it is about time and convenience. Man: Exactly. And I think that is fine. There is room for both.",
+    its:[
+      {s:"1. Online price comparison is more efficient than shopping in person.",c:"both"},
+      {s:"2. Buying clothes online often leads to disappointment.",c:"woman"},
+      {s:"3. Free returns solve the problem of wrong online purchases.",c:"man"},
+      {s:"4. Online shopping deliveries harm the environment.",c:"woman"},
+      {s:"5. Customer reviews are a major advantage of online shopping.",c:"man"},
+      {s:"6. High street shopping has no advantages over online.",c:"man"}
+    ]},
+  {id:"l4",tt:"\uD83C\uDFA7 Part 4 \u2014 Short Extracts (MCQ)",ins:"\uD83D\uDD0A Listen and choose A, B, or C.",its:[
+    {au:"Woman: I went to that new zero-waste supermarket on London Road yesterday. Man: Oh, the one where you bring your own containers? What is it like? Woman: It is a completely different shopping experience. The shop is beautiful, really well designed, all the products are in big dispensers and you scoop out exactly how much you need. The staff are incredibly helpful and knowledgeable. Man: Is it more expensive? Woman: Some things are cheaper because you are not paying for packaging. Rice and pasta work out about the same as the supermarket. But the specialty items like olive oil and spices are definitely more expensive. Man: So is it worth it overall? Woman: Honestly, the prices are secondary. What struck me most was how much waste I normally create without even thinking about it. When you see your shopping in reusable containers instead of plastic bags, it really changes your perspective. I felt genuinely guilty about all the plastic I have used over the years.",q:"What had the biggest impact on the woman?",o:["A) The beautiful design of the shop","B) Realising how much waste she normally creates \u267B\uFE0F","C) The helpful and knowledgeable staff"],c:1,e:"Shop is beautiful and staff great BUT what STRUCK HER MOST was realising how much waste she creates. Changed her perspective."},
+    {au:"Man: My daughter has become obsessed with baking. She watches these competition shows on television and then tries to recreate the recipes. Last weekend she attempted a three-tier wedding cake. Woman: A wedding cake! How did that go? Man: Well, the bottom tier collapsed, the icing looked like it had been applied during an earthquake, and the fondant flowers were more like fondant blobs. But here is the thing. She spent eight hours on it, completely focused, no phone, no screens. She problem-solved when things went wrong, she measured ingredients precisely, she learned about temperatures and timings. And when it was finished, she was so proud. Woman: Did it taste good at least? Man: It tasted absolutely amazing. That was the surprise. Despite looking like a disaster, the flavour was incredible. She has real talent for flavour combinations. Woman: What has she learned from the experience? Man: I think the most important thing she has learned is that failure is not the end. The cake looked terrible but tasted wonderful. She has started to understand that perfection is not the goal. Trying your best and learning from mistakes is what matters.",q:"What does the father value most about his daughter's baking?",o:["A) She has a talent for creating good flavours","B) The life lessons she is learning from the process \uD83C\uDF93","C) She spends less time looking at screens"],c:1,e:"Screen-free time and flavour talent are mentioned BUT he says the MOST IMPORTANT thing is learning that failure is not the end. Life lessons from the process."},
+    {au:"Woman: Have you noticed how many meal kit delivery services there are now? I have been trying different ones for the last six months. Man: Are they worth the money? Woman: That is the interesting question. On paper, they seem expensive. About eight pounds per portion compared to maybe four pounds if you bought the ingredients yourself. But when I actually tracked my spending, I realised I was saving money. Man: How is that possible? Woman: Because when I do a normal supermarket shop, I buy things I do not need. A recipe calls for half a bunch of coriander, so I buy the whole bunch and the rest goes in the bin. With meal kits, everything is pre-measured. I throw away almost nothing. Man: That makes sense actually. Woman: And the time saving is enormous. No planning, no shopping, no recipe searching. I come home, open the box, and everything is there with step-by-step instructions. Man: Any downsides? Woman: The packaging is my biggest complaint. Every ingredient comes in its own little plastic bag. For a company that markets itself as sustainable, the amount of single-use plastic is shocking.",q:"Why does the woman actually save money with meal kits?",o:["A) The portions are smaller so she eats less","B) She wastes less food because ingredients are pre-measured \uD83D\uDCCF","C) The meal kits use cheaper ingredients than shops"],c:1,e:"Portions are not smaller and ingredients are not cheaper. She saves because pre-measured ingredients mean almost zero food waste compared to buying full bunches/packs."},
+    {au:"Man: I have started doing all my grocery shopping at six o clock in the morning. Woman: Six in the morning? Why so early? Man: Originally it was just to avoid the crowds. I hate queuing and fighting for parking spaces. But I have discovered there are other benefits I did not expect. Woman: Like what? Man: Well, the reduced section is incredible first thing. Products that are reaching their best before date get marked down overnight. I have been getting things at a quarter of the original price. Last week I got a whole salmon for two pounds. Woman: That is amazing value. Man: And the fruit and vegetables have just been put out, so they are at their freshest. No bruised apples or wilted lettuce. Everything looks perfect. Woman: Any downsides? Man: The bread. The bakery section does not start baking until seven, so there is no fresh bread. I have to make a separate trip if I want that. But honestly, the reduced prices more than make up for it. The real reason I keep going back though is the peace and quiet. The shop is almost empty. I put my headphones in, listen to a podcast, and it is the most relaxing part of my day.",q:"What is the man's main reason for continuing to shop early?",o:["A) The heavily discounted products","B) The freshness of the fruit and vegetables","C) The peaceful and relaxing experience \uD83C\uDF05"],c:2,e:"Discounts are great and fresh produce is a bonus BUT the REAL REASON he keeps going back is the peace and quiet. Most relaxing part of his day."},
+    {au:"Woman: I took a food tour in Istanbul last month. Three hours walking through the old city, stopping at different stalls and restaurants to try local dishes. Man: That sounds incredible. What was the highlight? Woman: Honestly, every stop was memorable. We had freshly baked simit from a street vendor, incredible borek from a tiny shop that has been there for a hundred years, and the best baklava I have ever tasted. Man: What made the tour better than just exploring on your own? Woman: The guide. She was a local food writer who knew the history behind every dish. She explained how Ottoman cuisine influenced the food, why certain spices are used in certain neighbourhoods, the cultural significance of tea culture. Without her, I would have just been eating. With her, I was understanding an entire culture through its food. Man: Would you recommend food tours in general? Woman: Without hesitation. The cost was about forty pounds which sounds a lot, but you get so much food you do not need to eat for the rest of the day. And the knowledge you gain is priceless.",q:"What made the biggest difference to the woman's experience?",o:["A) The quality and variety of the food","B) The guide's cultural knowledge and storytelling \uD83D\uDCDA","C) The affordable price of the tour"],c:1,e:"Food was incredible and price was good BUT what made it better than exploring alone was THE GUIDE. Cultural knowledge and history turned eating into understanding a culture."}
+  ]}
+]},
+reading: {t:"Reading",tm:35,parts:[
+  {id:"r1",tt:"\uD83D\uDCF0 Part 1 \u2014 Short Texts",ins:"\uD83D\uDCD6 Read each text and choose A, B, or C.",its:[
+    {tx:'<div class="prompt-box"><div class="from-line">FROM: The Olive Tree Restaurant</div><div class="from-line">TO: All Loyalty Members</div><br>We are changing our loyalty scheme from 1st June. Instead of collecting stamps for a free main course, you will now earn points on every visit. Points can be redeemed for starters, mains, desserts, or drinks. Your existing stamps will be automatically converted to points. No action is required.</div>',q:"What is changing about the loyalty scheme?",o:["A) Members need to register again","B) Points replace stamps and offer more choice","C) The restaurant is ending its loyalty programme"],c:1,e:"Stamps becoming points. More redemption options. No re-registration needed. Programme continues."},
+    {tx:'<div class="prompt-box"><strong>Staff Kitchen Notice</strong><br><br>Please label all food left in the shared fridge with your name and date. Anything unlabelled or more than three days old will be thrown away every Friday afternoon. The microwave must be cleaned after each use \u2014 the inside is currently in a disgusting state. Thank you for your cooperation.</div>',q:"What is the main purpose of this notice?",o:["A) To announce the fridge is being replaced","B) To set rules about the shared kitchen","C) To ask staff to stop using the microwave"],c:1,e:"Rules: label food, 3-day limit, clean microwave. Not replacing fridge or banning microwave."},
+    {tx:'<div class="prompt-box" style="background:#d4edda;border-color:#b8d4be">Hi Karen, I tried that recipe you sent me for the chocolate brownies. They turned out brilliantly, everyone loved them! The only thing I changed was adding a pinch of sea salt on top before baking, which gave them an amazing sweet-salty contrast. Next time I might try adding some chilli powder too. Thanks so much for sharing it! Beth</div>',q:"What is Beth telling Karen?",o:["A) The recipe did not work as expected","B) She successfully made the brownies with a small change","C) She wants Karen to try a different recipe"],c:1,e:"Turned out brilliantly. Only change was adding sea salt. Thanks for sharing. Successful with modification."},
+    {tx:'<div class="prompt-box"><strong>Weekend Farmers Market \u2014 New Location!</strong><br>Starting this Saturday, the farmers market is moving from the car park to Victoria Park. Same vendors, same great produce, but with more space, a children\u2019s play area, and live music. Free entry. Dogs welcome on leads. Parking available on adjacent streets.</div>',q:"What has changed about the farmers market?",o:["A) It now charges an entry fee","B) It has moved to a new location","C) It has different vendors and products"],c:1,e:"New location (Victoria Park instead of car park). Same vendors and produce. Free entry."},
+    {tx:'<div class="prompt-box">David,<br>The dishwasher has broken down again. The repair man says it is not worth fixing this time \u2014 the motor has gone. I have looked online and there is a good deal on a similar model for three hundred pounds with free delivery. Can you check the measurements though? The gap in the kitchen is quite narrow and I am not sure a standard size will fit. We need to decide quickly because the offer ends on Thursday.<br>Sarah</div>',q:"What does Sarah want David to do?",o:["A) Call the repair man to fix the dishwasher","B) Check whether the new dishwasher will fit","C) Find a cheaper dishwasher online"],c:1,e:"Not worth repairing. She found one online. Wants David to check measurements because gap is narrow."},
+    {tx:'<div class="prompt-box" style="background:#d4edda;border-color:#b8d4be">I finally cancelled my subscription to that meal delivery service. The food was good and the convenience was great, but I realised I was spending almost double what I would in the supermarket. When I sat down and calculated the monthly cost, it was shocking. I also noticed my cooking skills were getting worse because I was just following instructions rather than actually learning. I have decided to teach myself to cook properly instead.</div>',q:"Why did the writer cancel the subscription?",o:["A) The food quality was poor","B) It was too expensive and not teaching them to cook","C) The delivery service was unreliable"],c:1,e:"Food was good and delivery convenient. Cancelled because of cost (double supermarket) and declining cooking skills."}
+  ]},
+  {id:"r2",tt:"\uD83D\uDCDA Part 2 \u2014 Multiple Matching",ins:"\uD83D\uDD0D Read about four cooking courses. Then match each person (1\u20136) to the best course (A\u2013D).",
+    txs:[
+      {l:"A \u2014 Knife Skills Masterclass",t:"A three-hour intensive workshop focusing on professional cutting techniques. Learn to dice, julienne, and fillet like a chef. Suitable for confident home cooks who want to improve their speed and precision. Small groups of maximum six. All knives and ingredients provided. Runs on the first Saturday of each month. Certificate awarded on completion."},
+      {l:"B \u2014 Baking for Beginners",t:"A relaxed six-week course covering bread, cakes, pastries, and biscuits. No experience necessary. Each week focuses on a different baking skill, building confidence gradually. Classes run on Wednesday evenings from six thirty to eight thirty. All ingredients and equipment provided. Take home everything you bake. Maximum twelve students per class."},
+      {l:"C \u2014 World Street Food",t:"A fun Saturday afternoon workshop exploring street food from around the globe. Each month features a different country. Previous themes include Mexican tacos, Japanese ramen, and Indian samosas. Suitable for all levels. A great social event with eating together at the end. Recipes and a small ingredient kit provided to recreate dishes at home."},
+      {l:"D \u2014 Plant-Based Cooking",t:"An eight-week course teaching delicious vegan meals from scratch. Covers nutrition, protein sources, and flavour building without animal products. Ideal for vegans, vegetarians, or anyone wanting to eat less meat. Classes run on Monday evenings. Includes a recipe book and nutritional guide. Previous cooking experience is helpful but not essential."}
+    ],
+    qs:[
+      {q:"1. Marta has never baked before and wants a gentle introduction on weekday evenings.",c:"B",e:"Baking for Beginners, no experience needed, Wednesday evenings, builds confidence gradually."},
+      {q:"2. Kenji is a good home cook who wants to improve his professional technique in one session.",c:"A",e:"Knife Skills Masterclass, one 3-hour session, for confident cooks, professional techniques."},
+      {q:"3. Sofia recently became vegan and wants to learn how to get enough protein from plants.",c:"D",e:"Plant-Based Cooking covers nutrition and protein sources for vegans."},
+      {q:"4. Tom enjoys trying food from different cultures and wants a fun social cooking experience.",c:"C",e:"World Street Food explores different countries, social event, eating together."},
+      {q:"5. Anna wants a formal qualification she can add to her CV.",c:"A",e:"Knife Skills awards a certificate on completion."},
+      {q:"6. Raj wants to reduce his meat consumption but still enjoy flavourful meals.",c:"D",e:"Plant-Based Cooking is for anyone wanting to eat less meat, focuses on flavour building."}
+    ]},
+  {id:"r3",tt:"\uD83D\uDCC4 Part 3 \u2014 Gapped Text",ins:"\u2702\uFE0F Six sentences are missing. Choose A\u2013G for each gap. One sentence is extra.",
+    passage:"The way we buy food is undergoing a quiet revolution. While supermarkets still dominate grocery shopping, a growing number of consumers are looking for alternatives that are better for the environment, their health, and their local communities. [GAP_1]\n\nOne of the most visible changes is the rise of farmers markets. These weekly events, where local producers sell directly to the public, have become a feature of towns and cities across the country. [GAP_2] Shoppers are drawn by the freshness of the produce and the opportunity to meet the people who grow their food.\n\nAnother trend is the growth of organic box delivery schemes. [GAP_3] The contents change weekly depending on what is in season, which encourages people to cook with ingredients they might not normally buy.\n\nZero-waste shops represent perhaps the most radical departure from conventional retail. [GAP_4] This eliminates packaging waste entirely and allows customers to buy exactly the quantity they need, reducing food waste as well.\n\n[GAP_5] Critics argue that organic and locally produced food is simply too expensive for many families, particularly during a cost-of-living crisis.\n\nDespite these challenges, the direction of change is clear. [GAP_6] The question is not whether our food system will change, but how quickly and how fairly the benefits will be shared.",
+    sents:[
+      "A) Customers bring their own containers and fill them from bulk dispensers of grains, pasta, oils, and other staples.",
+      "B) These services deliver boxes of seasonal, locally grown fruit and vegetables directly to customers' doors each week.",
+      "C) Consumers are increasingly demanding transparency about where their food comes from and how it is produced.",
+      "D) However, these alternatives are not without their challenges, particularly when it comes to affordability.",
+      "E) This shift is driven by growing awareness of the environmental cost of industrial food production.",
+      "F) Their popularity has grown steadily, with the number in Britain increasing from around two hundred to over eight hundred in twenty years.",
+      "G) Supermarkets have responded by introducing their own ranges of organic and locally sourced products."
+    ],
+    gaps:[{g:1,c:4},{g:2,c:5},{g:3,c:1},{g:4,c:0},{g:5,c:3},{g:6,c:2}]
+  },
+  {id:"r4",tt:"\uD83D\uDCF0 Part 4 \u2014 Long Text",ins:"\uD83D\uDCD6 Read the article. For questions 1\u20134, choose A, B, or C.",
+    pas:{ti:"The Hidden Cost of Food Waste",tx:"Every year, approximately one third of all food produced globally is wasted. In Britain alone, households throw away around six and a half million tonnes of food annually, of which almost five million tonnes is food that could have been eaten. The financial cost to the average family is estimated at over seven hundred pounds per year.\n\nThe environmental impact is equally staggering. When food decomposes in landfill, it produces methane, a greenhouse gas that is approximately eighty times more potent than carbon dioxide over a twenty-year period. If food waste were a country, it would be the third largest emitter of greenhouse gases in the world, behind only China and the United States.\n\nThe causes of household food waste are well understood. Buying too much, particularly during promotional offers such as buy one get one free deals, is the biggest single factor. Poor meal planning, confusion over date labels, and cooking too much also contribute significantly. Interestingly, research shows that people who consider themselves environmentally conscious waste just as much food as those who do not.\n\nSeveral initiatives are tackling the problem. Food redistribution apps connect shops and restaurants with consumers who can buy surplus food at reduced prices. Community fridges, where people can leave food they do not need for others to take, have appeared in hundreds of neighbourhoods. Some supermarkets have removed best before dates from fruit and vegetables, encouraging customers to use their own judgement.\n\nExperts argue that the most effective solution is the simplest one. Planning meals for the week, writing a shopping list, and sticking to it can reduce household food waste by up to sixty per cent. Learning to use leftovers creatively and understanding that a slightly bruised apple is perfectly safe to eat are small changes that collectively make an enormous difference."},
+    qs:[
+      {q:"How much edible food do British households waste each year?",o:["A) six and a half million tonnes","B) approximately five million tonnes \uD83D\uDDD1","C) seven hundred pounds worth"],c:1,e:"6.5 million tonnes total but almost 5 million tonnes is food that COULD HAVE BEEN EATEN. 700 pounds is financial cost per family."},
+      {q:"Why is food waste compared to a country?",o:["A) To show how much land it occupies in landfill","B) To illustrate its enormous greenhouse gas emissions \uD83C\uDF0D","C) To compare food prices across different nations"],c:1,e:"If food waste were a country it would be third largest greenhouse gas emitter. Illustrating scale of emissions."},
+      {q:"What surprising finding does the research reveal?",o:["A) Environmentally conscious people waste just as much food \uD83E\uDD14","B) Young people waste more food than older generations","C) Promotional offers actually reduce food waste"],c:0,e:"People who consider themselves environmentally conscious waste just as much as those who do not. Surprising finding."},
+      {q:"What do experts say is the most effective way to reduce food waste?",o:["A) Using food redistribution apps","B) Removing best before dates from products","C) Planning meals and making shopping lists \uD83D\uDCDD"],c:2,e:"Most effective solution is simplest: plan meals, write shopping list, stick to it. Can reduce waste by 60%."}
+    ]}
+]},
+writing: {t:"Writing",tm:45,parts:[
+  {id:"w1",tt:"\u2709\uFE0F Part 1 \u2014 Email (80\u2013130 words)",ins:"\uD83D\uDCE7 Read the email from the restaurant manager. Then write a reply including the three notes.",
+    inputEmail:{from:"Mr Garcia, Restaurant Manager",subject:"Customer Feedback",
+      body:"Dear Customer,\n\nThank you for dining with us recently. We are always looking to improve and would appreciate your feedback.",
+      note1:{text:"How would you rate the overall quality of your meal?",note:"Give your opinion and explain why ..."},
+      note2:{text:"Is there anything we could do to improve our service?",note:"Suggest one improvement ..."},
+      note3:{text:"Would you recommend our restaurant to friends and family?",note:"Yes/No and say why ..."}
+    },
+    wr:{mn:80,mx:130},
+    model:"Dear Mr Garcia,\n\nThank you for asking for my feedback. Overall, I would rate the quality of my meal as excellent. The flavours were authentic and the ingredients were clearly very fresh. The presentation was also beautiful.\n\nOne area for improvement would be the waiting time between courses. We waited over twenty minutes for our main course, which felt too long when the restaurant was not particularly busy.\n\nI would absolutely recommend your restaurant to friends and family. The atmosphere is lovely, the staff are friendly, and the food is outstanding. The waiting time was the only issue, and I am confident that can be easily resolved.\n\nBest regards,\nSedat\n[112 words]"},
+  {id:"w2e",tt:"\u270D\uFE0F Part 2 \u2014 Essay (100\u2013160 words)",ins:"\uD83D\uDCDD You have had a class discussion about food and health. Your teacher now wants you to write an essay.",
+    pr:"The title of the essay is:\n\nShould governments introduce a tax on unhealthy food to improve public health?\n\nWrite an essay discussing both views and give your opinion.",
+    wr:{mn:100,mx:160},
+    model:"The question of whether governments should tax unhealthy food is a subject of considerable debate. There are strong arguments on both sides.\n\nSupports of a tax argue that it would discourage people from buying products high in sugar, salt, and fat. Countries that have introduced sugar taxes, such as Mexico and the UK, have seen a measurable decrease in consumption. The revenue generated could be used to fund health education and subsidise healthy food.\n\nHowever, opponents argue that such a tax unfairly affects low-income families, who spend a larger proportion of their income on food. They also point out that people should have the freedom to choose what they eat without government interference.\n\nIn my opinion, a moderate tax combined with education and subsidies for healthy alternatives is the most balanced approach.\n[138 words]"},
+  {id:"w2a",tt:"\uD83D\uDCF0 Part 2 \u2014 Article (100\u2013160 words)",ins:"\uD83D\uDCDD You have seen the following advert in an online magazine for English language students. Write your article.",
+    pr:"A dish that reminds me of home\n\nWrite an article about a dish or meal that is special to you. Why is it important? What memories does it bring back? Would you recommend it to others?\n\nThe best articles will be published next month.",
+    wr:{mn:100,mx:160},
+    model:"The Taste of Home: My Mother's Lentil Soup\n\nIf you asked me to choose one dish that represents home, it would be my mother's lentil soup without hesitation. She makes it with red lentils, onions, carrots, and a generous amount of cumin and lemon juice.\n\nThis simple soup carries so many memories. Growing up, it was the first thing we ate when the weather turned cold. My mother would have it ready when we came home from school, and the whole house would smell incredible. Even now, whenever I make it in my own kitchen, I am instantly transported back to those winter afternoons.\n\nI would strongly recommend trying Turkish lentil soup. It is inexpensive, nutritious, and remarkably easy to make. But more than that, it has the power to make any kitchen feel like home.\n[142 words]"}
+]}
+};
+
+/* ════════ STATE ════════ */
+var S={scr:"welcome",pi:0,ans:{},wt:{},sub:{},ts:0,tint:null,ton:false,sp:{ph:"idle",cd:0,iv:null,cq:0},lc:{},pa:null,sm:{}};
+var EL=document.getElementById("app");
+
+function stTmr(m){clearInterval(S.tint);S.ts=m*60;S.ton=true;S.tint=setInterval(function(){if(S.ts>0){S.ts--;var e=document.querySelector(".tmr");if(e){var mm=Math.floor(S.ts/60),ss=S.ts%60;e.textContent="\u23F1 "+String(mm).padStart(2,"0")+":"+String(ss).padStart(2,"0");e.className="tmr"+(S.ts<120?" w":"");}}else{clearInterval(S.tint);S.ton=false;}},1000);}
+function ft(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");}
+function ky(p,q){return p+"_"+q;}
+function sa(m,p,q,v){if(!S.ans[m])S.ans[m]={};S.ans[m][ky(p,q)]=v;}
+function ga(m,p,q){return S.ans[m]?S.ans[m][ky(p,q)]:undefined;}
+function wc(t){return t&&t.trim()?t.trim().split(/\s+/).length:0;}
+function clr(){if(S.sp.iv)clearInterval(S.sp.iv);SR.stop();S.sp={ph:"idle",cd:0,iv:null,cq:0};}
+
+function R(noScroll){
+var sy=window.scrollY;
+var mc=document.querySelector(".mc");
+var h_hdr=rH();
+var h_body="";
+if(S.scr==="welcome")h_body=rW();else if(S.scr==="speaking")h_body=rSp();else if(S.scr==="listening")h_body=rLi();else if(S.scr==="reading")h_body=rRd();else if(S.scr==="writing")h_body=rWr();else if(S.scr==="results")h_body=rRs();
+/* If .mc already exists, only update its content + header — avoids full DOM destruction */
+if(mc&&noScroll!==false){
+  var hdr=document.querySelector(".hdr");
+  if(hdr){var tmp=document.createElement("div");tmp.innerHTML=h_hdr;var newHdr=tmp.querySelector(".hdr");if(newHdr)hdr.parentNode.replaceChild(newHdr,hdr);}
+  mc.innerHTML=h_body;
+  bind();
+  window.scrollTo(0,sy);
+}else{
+  EL.innerHTML=h_hdr+'<div class="mc">'+h_body+"</div>";
+  bind();
+  if(noScroll===false)window.scrollTo(0,0);
+  else window.scrollTo(0,sy);
+}
+}
+
+/* Lightweight timer update — only changes the timer text, no full DOM rewrite */
+function updateTimer(){
+  var el=document.getElementById("sp-timer");
+  if(el){
+    el.textContent=(S.sp.ph==="speaking"?"\uD83D\uDD34 ":"\u23F1 ")+S.sp.cd+"s";
+    if(S.sp.cd<=5&&S.sp.ph==="speaking")el.className="stm rc";
+  }
+}
+
+function rH(){var ms=["speaking","listening","reading","writing"],ic={speaking:"\uD83C\uDFA4",listening:"\uD83C\uDFA7",reading:"\uD83D\uDCD6",writing:"\u270D\uFE0F"},nm={speaking:"Speaking",listening:"Listening",reading:"Reading",writing:"Writing"};
+return'<div class="hdr"><div class="ht"><div class="la"><div class="li">OTE</div><div class="lt"><h1>Oxford Test of English</h1><span>B2 \u2014 Mock Test 6</span></div></div><div>'+(S.ton?'<div class="tmr'+(S.ts<120?" w":"")+'">\u23F1 '+ft(S.ts)+'</div>':"")+'</div></div><div class="mn">'+ms.map(function(m){return'<div class="mt'+(S.scr===m?" ac":"")+'" data-mod="'+m+'">'+ic[m]+" "+nm[m]+(S.sub[m]?'<span class="tb">\u2713</span>':"")+"</div>";}).join("")+"</div></div>";}
+
+function rW(){return'<div style="text-align:center;padding:40px 14px;animation:fi .6s"><h2 style="font-family:DM Serif Display,serif;font-size:30px;color:var(--nv);margin-bottom:8px">\uD83D\uDCD8 Mock Test 6</h2><p style="color:var(--tm);font-size:15px;max-width:520px;margin:0 auto 10px">\uD83C\uDFA7 Listening dinle \u2022 \uD83C\uDFA4 Speaking kaydet \u2022 \uD83D\uDCD6 Reading \u00E7\u00F6z \u2022 \u270D\uFE0F Writing yaz<br><br>Ger\u00E7ek OTE B2 format\u0131nda interaktif mock test!</p><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:400px;margin:18px auto"><div style="background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);border-radius:8px;padding:10px;font-size:12px">\uD83D\uDDE3\uFE0F <strong>Speaking</strong><br>Mikrofon kayd\u0131 + zamanlay\u0131c\u0131</div><div style="background:rgba(46,205,167,.08);border:1px solid rgba(46,205,167,.2);border-radius:8px;padding:10px;font-size:12px">\uD83C\uDFA7 <strong>Listening</strong><br>Sesli dinleme + soru \u00E7\u00F6zme</div><div style="background:rgba(74,144,217,.08);border:1px solid rgba(74,144,217,.2);border-radius:8px;padding:10px;font-size:12px">\uD83D\uDCD6 <strong>Reading</strong><br>6 k\u0131sa metin, e\u015Fle\u015Ftirme, bo\u015Fluk</div><div style="background:rgba(232,114,92,.08);border:1px solid rgba(232,114,92,.2);border-radius:8px;padding:10px;font-size:12px">\u270D\uFE0F <strong>Writing</strong><br>Email + Essay/Article</div></div><div style="display:inline-block;background:linear-gradient(135deg,var(--gd),#c4942f);color:#fff;padding:5px 16px;border-radius:20px;font-weight:600;font-size:13px;margin-bottom:20px">\uD83C\uDFAF Hedef: 116+</div><br><button class="bp" data-go="speaking">\uD83D\uDE80 S\u0131nava Ba\u015Fla</button></div>';}
+
+function mkAP(id,lab,tit){var c=S.lc[id]||0,pg=S.pa===id;return'<div class="ap"><button class="plb'+(pg?" pg":"")+'" data-au="'+id+'"'+(c>=1?" disabled":"")+'><svg viewBox="0 0 24 24"><path d="'+(pg?"M6 4h4v16H6V4zm8 0h4v16h-4V4z":"M8 5v14l11-7z")+'"/></svg></button><div class="ai"><div class="alab">'+lab+'</div><div class="atit">'+tit+'</div><div class="awv'+(pg?" pg":"")+'"><span style="height:8px"></span><span style="height:14px"></span><span style="height:6px"></span><span style="height:18px"></span><span style="height:10px"></span></div><div class="lcnt">\u25B6 '+c+'/2</div></div></div>';}
+function mkMA(k,m){if(!m)return"";var s=S.sm[k];return'<button class="matg" data-ma="'+k+'">\uD83D\uDCDD '+(s?"Gizle":"Model Cevap")+"</button>"+(s?'<div class="mabx"><h4>\uD83D\uDCDD Model Answer</h4><div>'+m+"</div></div>":"");}
+function mkVM(p){var sp=S.sp,rk="vm_"+S.pi,h='<div style="text-align:center;margin:12px 0">';if(sp.ph==="idle")h+='<button class="rb" data-vms data-pr="'+p.pr+'" data-sk="'+p.sk+'">\u25B6 Haz\u0131rl\u0131k ('+p.pr+"s)</button>";else if(sp.ph==="prep")h+='<div class="stm" id="sp-timer">\u23F1 '+sp.cd+"s</div>";else if(sp.ph==="speaking")h+='<div class="stm rc" id="sp-timer">\uD83D\uDD34 '+sp.cd+"s</div>";else if(sp.ph==="done")h+='<div style="color:var(--ok);font-weight:600">\u2705 Tamamland\u0131!</div>'+(REC.has(rk)?'<div style="margin-top:8px"><p style="font-size:11px;color:var(--tlt);margin-bottom:4px">\uD83C\uDFA4 Kayd\u0131n\u0131z\u0131 dinleyin:</p><audio controls src="'+REC.get(rk)+'" style="max-width:280px;height:36px"></audio></div>':'');return h+"</div>";}
+function mkQ(m,pi,qi,qt,os,co,ex,sb,an){var h='<div class="qc"><div class="qn">Q'+(qi+1)+'</div><div class="qt">'+qt+'</div><div class="ol">';for(var i=0;i<os.length;i++){var c="ob";if(an===i)c+=" se";if(sb&&i===co)c+=" co";if(sb&&an===i&&i!==co)c+=" wr";h+='<div class="'+c+'" data-m="'+m+'" data-p="'+pi+'" data-q="'+qi+'" data-o="'+i+'"><span class="olet">'+String.fromCharCode(65+i)+"</span><span>"+os[i].substring(3)+"</span></div>";}h+="</div>";if(sb)h+='<div class="eb"><strong>\u2713</strong> '+ex+"</div>";return h+"</div>";}
+function mkNv(mod){var ps=DATA[mod].parts;return'<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190 \u00D6nceki</button>':'<button class="bs" data-a="hm">\uD83C\uDFE0 Geri</button>')+'<div>'+(S.pi<ps.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="'+mod+'">\u2705 Tamamla</button>')+"</div></div>";}
+
+/* ═══ SPEAKING ═══ */
+function rSp(){var p=DATA.speaking.parts[S.pi],h='<div class="qs"><div class="ph c1"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+/* Mic activation banner — click once, stays active for all questions */
+if(!REC.ready){h+='<div style="background:rgba(232,114,92,.08);border:1px solid rgba(232,114,92,.2);border-radius:10px;padding:14px;margin-bottom:14px;text-align:center"><p style="font-size:13px;color:var(--nv);margin-bottom:8px">\uD83C\uDFA4 Ses kayd\u0131 i\u00E7in mikrofonu etkinle\u015Ftirin</p><button class="rb" style="background:var(--tl)" data-micinit>\uD83D\uDD0A Mikrofonu A\u00E7</button></div>';}
+else{h+='<div style="background:rgba(46,205,167,.06);border:1px solid rgba(46,205,167,.15);border-radius:8px;padding:8px 14px;margin-bottom:14px;text-align:center;font-size:11px;color:var(--tl)">\u2705 Mikrofon aktif</div>';}
+var partKey="sp_part_"+S.pi;
+/* Part 1 & Part 4: Question-based with single recording per part */
+if(p.qs){var qs=p.qs,cq=S.sp.cq;
+for(var i=0;i<qs.length;i++){var act=i===cq,dn=i<cq;
+h+='<div class="spb" style="opacity:'+(dn?.5:act?1:.6)+'"><div>'+(dn?"\u2705":"\uD83C\uDFA4")+"</div><h4>Q"+(i+1)+"</h4><p style='color:var(--tm);font-size:13px'>"+qs[i].q+"</p>"+(act?'<div class="stm'+(S.sp.ph==="speaking"?" rc":"")+'" id="sp-timer">'+(S.sp.ph==="speaking"?"\uD83D\uDD34 ":"\u23F1 ")+S.sp.cd+"s</div><br>"+(S.sp.ph==="idle"?'<button class="rb" data-spq="'+i+'">\uD83D\uDD0A Dinle & Cevapla</button>':"")+(S.sp.ph==="speaking"&&SR.active?'<div style="margin-top:8px;padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div>':""):"")+"</div>";}
+/* After all questions done: single record & playback for the whole part */
+if(cq>=qs.length){h+='<p style="text-align:center;color:var(--ok);font-weight:600;padding:14px">\u2705 Tamamland\u0131!</p>';
+h+='<div style="text-align:center;padding:12px;background:rgba(46,205,167,.05);border:1px solid rgba(46,205,167,.2);border-radius:12px;margin:10px 0">';
+h+='<p style="font-size:13px;font-weight:600;color:var(--nv);margin-bottom:8px">\uD83C\uDFA4 Kendinizi kaydedin ve dinleyin</p>';
+h+='<p style="font-size:11px;color:var(--tlt);margin-bottom:10px">Sorular\u0131 tekrar okuyup cevaplar\u0131n\u0131z\u0131 ba\u015Ftan sona kaydedin</p>';
+if(!REC.recording){h+='<button class="rb" style="background:var(--tl)" data-recpart="'+partKey+'">\uD83D\uDD34 Kayda Ba\u015Fla</button>';}
+else{h+='<button class="rb" style="background:var(--cr)" data-recstop="'+partKey+'">\u23F9 Kayd\u0131 Durdur</button>';}
+if(REC.has(partKey)){h+='<div style="margin-top:10px"><audio controls src="'+REC.get(partKey)+'" style="max-width:300px;height:36px"></audio></div>';}
+h+='</div>';}
+h+=mkMA("sp_"+p.id,p.model);}
+/* Part 2: Voicemail with scenario */
+if(p.sc){h+='<div class="qc"><div class="qt">'+p.sc+'</div><ul class="bl">'+p.bul.map(function(b){return"<li>"+b+"</li>";}).join("")+"</ul></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+/* Part 2: Voicemail reply (has audio to listen first) */
+if(p.au&&!p.qs){h+=mkAP("vm_"+p.id,"Voicemail","\uD83D\uDCE9 Mesaj\u0131 dinleyin")+'<div class="qc"><div class="qt">\uD83D\uDCDD Yan\u0131t b\u0131rak\u0131n:</div><ul class="bl">'+p.bul.map(function(b){return"<li>"+b+"</li>";}).join("")+"</ul></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+/* Part 3: Topic with photo options */
+if(p.tp){h+='<div class="spb"><h4>\uD83C\uDFD9\uFE0F '+p.tp+'</h4><p style="font-size:12px;color:var(--tm);margin-bottom:8px">\uD83D\uDC47 Choose two:</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;max-width:420px;margin:0 auto">'+p.opts.map(function(o,i){return'<div style="background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);border-radius:7px;padding:8px;font-size:12px">'+(i+1)+". "+o+"</div>";}).join("")+"</div></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+h+=mkNv("speaking")+"</div>";return h;}
+
+/* ═══ LISTENING ═══ */
+function rLi(){var p=DATA.listening.parts[S.pi],h='<div class="qs"><div class="ph c2"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.its){for(var i=0;i<p.its.length;i++){var it=p.its[i],sb=S.sub[p.id],a=ga("listening",S.pi,i);if(it.au)h+=mkAP("li_"+p.id+"_"+i,"Audio "+(i+1),(it.q||it.s||"").substring(0,40));if(it.pics){var pics=it.pics.split("|");h+='<div style="display:flex;gap:8px;margin:8px 0 12px;justify-content:center">'+pics.map(function(pic,pi){return'<div style="background:var(--cw);border:2px solid var(--bd);border-radius:12px;padding:14px 20px;text-align:center;flex:1;max-width:120px"><div style="font-size:36px;margin-bottom:4px">'+pic+'</div><div style="font-size:11px;font-weight:600;color:var(--nv)">'+String.fromCharCode(65+pi)+'</div></div>';}).join("")+'</div>';}if(it.o)h+=mkQ("listening",S.pi,i,it.q,it.o,it.c,it.e,sb,a);else{var opts=["woman","man","both"],cls=sb?(a===it.c?" co":" wr"):"",res=sb?'<span style="font-size:10px;color:'+(a===it.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===it.c?"\u2713":"\u2717 "+it.c)+"</span>":"";
+h+='<div class="mi"><span class="mlab">'+(i+1)+'.</span><span style="flex:2;font-size:12px">'+it.s+'</span><select class="msel'+cls+'" data-m="listening" data-p="'+S.pi+'" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+opts.map(function(o){return'<option value="'+o+'"'+(a===o?" selected":"")+">"+o.charAt(0).toUpperCase()+o.slice(1)+"</option>";}).join("")+"</select>"+res+"</div>";}}}
+if(p.qs){if(p.au)h+=mkAP("li_"+p.id,"Monologue",p.tt);for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub[p.id],a=ga("listening",S.pi,i);h+=mkQ("listening",S.pi,i,q.q,q.o,q.c,q.e,sb,a);}}
+if(p.au&&p.its&&p.its[0]&&!p.its[0].au)h=h.replace('</div><!--ap-->','');/* matching already has main audio */
+if(p.au&&p.its&&p.its[0]&&!p.its[0].au){/* need main audio for matching */var idx=h.indexOf('<div class="mi">');if(idx>-1)h=h.substring(0,idx)+mkAP("li_"+p.id,"Conversation",p.tt)+h.substring(idx);}
+h+='<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190</button>':'<button class="bs" data-a="hm">\u2190 Geri</button>')+'<div>'+(!S.sub[p.id]?'<button class="bp" data-a="chk" data-pid="'+p.id+'">Kontrol</button> ':"")+(S.pi<DATA.listening.parts.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="listening">Tamamla \u2192</button>')+"</div></div></div>";return h;}
+
+/* ═══ READING ═══ */
+function rRd(){var p=DATA.reading.parts[S.pi],h='<div class="qs"><div class="ph"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.id==="r1"){for(var i=0;i<p.its.length;i++){var it=p.its[i],sb=S.sub.r1,a=ga("reading",0,i);h+='<div class="pb">'+it.tx+'</div>'+mkQ("reading",0,i,it.q,it.o,it.c,it.e,sb,a);}}
+if(p.id==="r2"){h+='<div class="pb scroll">'+p.txs.map(function(t){return"<h4>"+t.l+"</h4><p style='margin-bottom:14px;font-size:12px'>"+t.t+"</p>";}).join("")+"</div>";for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub.r2,a=ga("reading",1,i);var opts=p.txs.map(function(t){return t.l.charAt(0);});h+='<div class="mi"><span class="mlab">'+(i+1)+'.</span><span style="flex:2;font-size:12px">'+q.q.substring(3)+'</span><select class="msel'+(sb?(a===q.c?" co":" wr"):"")+'" data-m="reading" data-p="1" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+opts.map(function(o){return'<option value="'+o+'"'+(a===o?" selected":"")+">"+o+"</option>";}).join("")+"</select>"+(sb?'<span style="font-size:10px;color:'+(a===q.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===q.c?"\u2713":"\u2717 "+q.c)+"</span>":"")+"</div>";}}
+if(p.id==="r3"){h+='<div class="pb scroll"><p style="font-size:12px;line-height:1.9">'+p.passage.replace(/\[GAP_(\d)\]/g,'<strong style="color:var(--bl)">[Gap $1]</strong>').replace(/\n/g,"<br>")+'</p></div><div class="qc"><div class="qn">Sentences</div><div style="font-size:12px;color:var(--tm);line-height:1.8">'+p.sents.map(function(s){return"<div>"+s+"</div>";}).join("")+"</div></div>";for(var i=0;i<p.gaps.length;i++){var g=p.gaps[i],sb=S.sub.r3,a=ga("reading",2,i);h+='<div class="mi"><span class="mlab">Gap '+g.g+'</span><select class="msel'+(sb?(a===g.c?" co":" wr"):"")+'" data-m="reading" data-p="2" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+p.sents.map(function(_,si){return'<option value="'+si+'"'+(a===si?" selected":"")+">"+String.fromCharCode(65+si)+"</option>";}).join("")+"</select>"+(sb?'<span style="font-size:10px;color:'+(a===g.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===g.c?"\u2713":"\u2717 "+String.fromCharCode(65+g.c))+"</span>":"")+"</div>";}}
+if(p.id==="r4"){h+='<div class="pb scroll"><h4>'+p.pas.ti+"</h4>"+p.pas.tx.split("\n").map(function(x){return'<p style="margin-bottom:8px;font-size:12px">'+x+"</p>";}).join("")+"</div>";for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub.r4,a=ga("reading",3,i);h+=mkQ("reading",3,i,q.q,q.o,q.c,q.e,sb,a);}}
+h+='<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190</button>':'<button class="bs" data-a="hm">\u2190 Geri</button>')+'<div>'+(!S.sub[p.id]?'<button class="bp" data-a="chk" data-pid="'+p.id+'">Kontrol</button> ':"")+(S.pi<DATA.reading.parts.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="reading">Tamamla \u2192</button>')+"</div></div></div>";return h;}
+
+/* ═══ WRITING ═══ */
+function rWr(){var p=DATA.writing.parts[S.pi],wk="w_"+S.pi;
+var h='<div class="qs"><div class="ph c4"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.inputEmail){var e=p.inputEmail;h+='<div class="prompt-box"><div class="from-line">FROM: '+e.from+'</div><div class="from-line">SUBJECT: '+e.subject+'</div><br><p>'+e.body+'</p><br>';h+='<p>'+e.note1.text+'</p><p class="note">'+e.note1.note+'</p><br>';h+='<p>'+e.note2.text+'</p><p class="note">'+e.note2.note+'</p><br>';h+='<p>'+e.note3.text+'</p><p class="note">'+e.note3.note+'</p><br><p>Best wishes,<br>'+e.from.split(",")[0]+'</p></div>';}
+if(p.pr&&!p.inputEmail){h+='<div class="qc"><div class="qt" style="white-space:pre-line">'+p.pr+"</div></div>";}
+h+='<div class="qc"><textarea class="wta" data-wp="'+wk+'" placeholder="Write your response here...">'+(S.wt[wk]||"")+'</textarea><div class="wcnt" id="wc_'+wk+'">'+wc(S.wt[wk]||"")+' / '+p.wr.mn+'\u2013'+p.wr.mx+' words</div></div>';
+h+=mkMA("wr_"+wk,p.model);
+h+=mkNv("writing")+"</div>";return h;}
+
+/* ═══ RESULTS ═══ */
+function rRs(){var rc=0,rt=0,lc=0,lt=0,ru=0,lu=0;
+DATA.reading.parts.forEach(function(p,pi){if(p.its)p.its.forEach(function(it,i){rt++;var a=ga("reading",pi,i);if(a===undefined||a===null)ru++;else if(a===it.c)rc++;});if(p.qs)p.qs.forEach(function(q,i){rt++;var a=ga("reading",pi,i);if(a===undefined||a===null)ru++;else if(a===q.c)rc++;});if(p.gaps)p.gaps.forEach(function(g,i){rt++;var a=ga("reading",2,i);if(a===undefined||a===null)ru++;else if(a===g.c)rc++;});});
+DATA.listening.parts.forEach(function(p,pi){if(p.its)p.its.forEach(function(it,i){lt++;var a=ga("listening",pi,i);if(a===undefined||a===null||a==="")lu++;else if(it.o){if(a===it.c)lc++;}else{if(a===it.c)lc++;}});if(p.qs)p.qs.forEach(function(q,i){lt++;var a=ga("listening",pi,i);if(a===undefined||a===null)lu++;else if(a===q.c)lc++;});});
+var ra=rt-ru,la=lt-lu;/* answered counts */
+var rp=ra>0?Math.round(rc/ra*100):0,lp=la>0?Math.round(lc/la*100):0;
+var rScore=ra>0?Math.round(80+(rc/rt)*60):0,lScore=la>0?Math.round(80+(lc/lt)*60):0;
+var tw=0,wp=0;for(var k in S.wt){tw+=wc(S.wt[k]);wp++;}
+var wInRange=0;DATA.writing.parts.forEach(function(p,pi){var wk="w_"+pi,w=wc(S.wt[wk]||"");if(w>=p.wr.mn&&w<=p.wr.mx)wInRange++;});
+var spDone=0;for(var k in REC.store)if(k.indexOf("sp_")===0||k.indexOf("vm_")===0)spDone++;
+var avg=(rScore>0&&lScore>0)?Math.round((rScore+lScore)/2):(rScore>0?rScore:(lScore>0?lScore:0));
+var estTotal=avg;
+var lvl=estTotal>=121?"B2+":estTotal>=111?"B2":estTotal>=101?"B1+":estTotal>0?"B1":"--";
+var hit=estTotal>=116;var hitB2=estTotal>=111;
+var noData=(ru===rt&&lu===lt);
+function sc(v){return v>=121?"var(--tl)":v>=116?"var(--ok)":v>=111?"var(--bl)":v>=101?"var(--gd)":"var(--cr)";}
+return'<div style="animation:fi .6s"><div class="rh"><h2>\uD83C\uDFC6 Sonu\u00E7lar</h2>'+
+(noData?'<div style="padding:20px"><p style="font-size:16px;opacity:.9">\u26A0\uFE0F Hi\u00E7bir soru cevaplanmad\u0131</p><p style="font-size:12px;opacity:.7;margin-top:6px">Puan hesaplamak i\u00E7in Reading ve Listening sorular\u0131n\u0131 cevaplay\u0131n</p></div>':
+'<div class="scr" style="border-color:'+(hit?"var(--ok)":"var(--gd)")+'"><div class="sn">'+estTotal+'</div><div class="slb">'+lvl+'</div></div>'+
+'<p style="font-size:13px;opacity:.8">\uD83C\uDFAF Hedef: 116+ '+(hit?"\u2705 Tebrikler!":hitB2?"\u2705 B2 ge\u00E7tiniz!":"\u26A0\uFE0F Daha \u00E7al\u0131\u015Fmal\u0131s\u0131n\u0131z")+'</p>')+
+'</div>'+
+'<div class="rg">'+
+'<div class="rcd"><h4>\uD83D\uDCD6 Reading</h4>'+(ru===rt?'<div class="rsco" style="color:var(--tlt)">--</div><p style="font-size:11px;color:var(--cr)">Cevaplanmad\u0131</p>':
+'<div class="rsco" style="color:'+sc(rScore)+'">'+rScore+'</div><p style="font-size:11px;color:var(--tlt)">'+rc+'/'+rt+' do\u011Fru'+(ru>0?' ('+ru+' bo\u015F)':'')+'</p><div class="rbr"><div class="rbf" style="width:'+Math.round(rc/rt*100)+'%;background:'+sc(rScore)+'"></div></div>')+'</div>'+
+'<div class="rcd"><h4>\uD83C\uDFA7 Listening</h4>'+(lu===lt?'<div class="rsco" style="color:var(--tlt)">--</div><p style="font-size:11px;color:var(--cr)">Cevaplanmad\u0131</p>':
+'<div class="rsco" style="color:'+sc(lScore)+'">'+lScore+'</div><p style="font-size:11px;color:var(--tlt)">'+lc+'/'+lt+' do\u011Fru'+(lu>0?' ('+lu+' bo\u015F)':'')+'</p><div class="rbr"><div class="rbf" style="width:'+Math.round(lc/lt*100)+'%;background:'+sc(lScore)+'"></div></div>')+'</div>'+
+'<div class="rcd"><h4>\uD83C\uDFA4 Speaking</h4><div class="rsco">'+(spDone>0?spDone+" kay\u0131t":"--")+'</div><p style="font-size:11px;color:var(--tlt)">'+(spDone>0?"Kay\u0131tlar\u0131n\u0131z\u0131 dinleyin":"Hen\u00FCz kay\u0131t yok")+'</p></div>'+
+'<div class="rcd"><h4>\u270D\uFE0F Writing</h4><div class="rsco">'+(tw>0?tw+" kelime":"--")+'</div><p style="font-size:11px;color:var(--tlt)">'+(tw>0?wInRange+'/'+DATA.writing.parts.length+' hedef aral\u0131kta':"Hen\u00FCz yaz\u0131lmad\u0131")+'</p></div>'+
+'</div>'+
+(!noData?
+'<div style="background:var(--cw);border-radius:var(--r);padding:18px;border:1px solid var(--bd);margin-bottom:16px">'+
+'<h4 style="font-size:12px;color:var(--nv);margin-bottom:10px">\uD83D\uDCCA OTE B2 Puan Skalas\u0131</h4>'+
+'<div style="position:relative;height:32px;background:linear-gradient(to right,var(--cr) 0%,var(--gd) 35%,var(--bl) 52%,var(--ok) 60%,var(--tl) 68%,var(--tl) 100%);border-radius:6px;margin-bottom:6px">'+
+'<div style="position:absolute;left:'+Math.min(Math.max((estTotal-80)/60*100,0),100)+'%;top:-4px;transform:translateX(-50%)"><div style="width:3px;height:40px;background:var(--nv);border-radius:2px"></div><div style="font-size:9px;font-weight:700;color:var(--nv);text-align:center;margin-top:2px">'+estTotal+'</div></div>'+
+'</div>'+
+'<div style="display:flex;justify-content:space-between;font-size:9px;color:var(--tlt)"><span>80 (B1)</span><span>101 (B1+)</span><span>111 (B2)</span><span>116 \uD83C\uDFAF</span><span>121 (B2+)</span><span>140</span></div>'+
+'</div>'+
+'<div class="tips"><h4>\uD83D\uDCA1 \u00D6neriler:</h4><ul>'+
+(rScore>0&&rScore<111?'<li>\uD83D\uDCD6 Reading: Daha fazla pratik gerekli. \u00D6nce sorular\u0131 oku, sonra metne bak.</li>':rScore>=111&&rScore<121?'<li>\uD83D\uDCD6 Reading: \u0130yi! Detay sorular\u0131na dikkat.</li>':rScore>=121?'<li>\uD83D\uDCD6 Reading: M\u00FCkemmel! \uD83C\uDF1F</li>':'')+
+(lScore>0&&lScore<111?'<li>\uD83C\uDFA7 Listening: Not tutma prati\u011Fi yap. Tricky sorulara dikkat.</li>':lScore>=111&&lScore<121?'<li>\uD83C\uDFA7 Listening: \u0130yi! Son karar\u0131 yakala.</li>':lScore>=121?'<li>\uD83C\uDFA7 Listening: M\u00FCkemmel! \uD83C\uDF1F</li>':'')+
+'<li>\uD83C\uDFA4 Speaking: Model cevaplarla kar\u015F\u0131la\u015Ft\u0131r\u0131n.</li>'+
+'<li>\u270D\uFE0F Writing: Kelime say\u0131s\u0131na dikkat edin.</li></ul></div>'+
+'<div style="background:linear-gradient(135deg,rgba(212,168,67,.06),rgba(212,168,67,.02));border:1px solid rgba(212,168,67,.2);border-radius:var(--r);padding:18px;margin-top:12px">'+
+'<h4 style="font-size:13px;font-weight:600;color:var(--nv);margin-bottom:8px">\uD83C\uDFAF Hedef Analizi (116+)</h4>'+
+'<div style="font-size:12px;color:var(--tm);line-height:1.8">'+
+(rScore>=116?'\u2705 Reading hedefte ('+rScore+')':rScore>0?'\u274C Reading: +'+(116-rScore)+' puan gerekli':'\u26A0\uFE0F Reading: cevaplanmad\u0131')+'<br>'+
+(lScore>=116?'\u2705 Listening hedefte ('+lScore+')':lScore>0?'\u274C Listening: +'+(116-lScore)+' puan gerekli':'\u26A0\uFE0F Listening: cevaplanmad\u0131')+'<br>'+
+'\uD83D\uDCDD Speaking & Writing: Model cevaplar\u0131 inceleyin.'+
+'</div></div>':'')+
+'<div class="nf"><button class="bs" data-a="hm">\uD83C\uDFE0 Ba\u015F</button><button class="bp" data-a="rst">\uD83D\uDD04 Tekrar</button></div></div>';
+}
+
+
+/* ═══ EVENTS ═══ */
+function bind(){var i;
+document.querySelectorAll(".mt").forEach(function(t){t.onclick=function(){TTS.stop();clr();S.scr=t.dataset.mod;S.pi=0;stTmr(DATA[S.scr].tm);R();};});
+document.querySelectorAll("[data-go]").forEach(function(e){e.onclick=function(){S.scr=e.dataset.go;S.pi=0;clr();stTmr(DATA[S.scr].tm);R();};});
+document.querySelectorAll(".ob[data-m]").forEach(function(b){b.onclick=function(){var m=b.dataset.m,p=+b.dataset.p,q=+b.dataset.q,o=+b.dataset.o;var pid=DATA[m].parts[S.pi].id;if(S.sub[pid])return;sa(m,p,q,o);R();};});
+document.querySelectorAll(".msel[data-m]").forEach(function(s){s.onchange=function(){var m=s.dataset.m,p=+s.dataset.p,q=+s.dataset.q,v=s.value;if(m==="reading"&&p===2)v=(v===""?undefined:+v);sa(m,p,q,v);};});
+document.querySelectorAll(".plb[data-au]").forEach(function(b){b.onclick=function(){var id=b.dataset.au;if(S.pa===id){TTS.stop();S.pa=null;R();return;}var c=S.lc[id]||0;if(c>=1)return;S.lc[id]=1;S.pa=id;R();var tx="";
+if(id.indexOf("vm_")===0){var pid=id.substring(3);DATA.speaking.parts.forEach(function(p){if(p.id===pid&&p.au)tx=p.au;});TTS.say(tx,function(){S.pa=null;R();});}
+else{
+if(id.indexOf("li_l2")===0)tx=DATA.listening.parts[1].au;
+else if(id.indexOf("li_l3")===0)tx=DATA.listening.parts[2].au;
+else if(id.indexOf("li_l1")===0){var idx=+id.split("_")[2];tx=DATA.listening.parts[0].its[idx].au;}
+else if(id.indexOf("li_l4")===0){var idx=+id.split("_")[2];tx=DATA.listening.parts[3].its[idx].au;}
+/* Auto 2x play for listening - like real exam */
+TTS.say2x(tx,function(){S.pa=null;S.lc[id]=2;R();});}};});
+document.querySelectorAll("[data-spq]").forEach(function(b){b.onclick=function(){var idx=+b.dataset.spq,p=DATA.speaking.parts[S.pi],q=p.qs[idx];SR.stop();TTS.say(q.q,function(){setTimeout(function(){BEEP.play(880,0.35,function(){setTimeout(function(){S.sp.ph="speaking";S.sp.cd=q.t;/* Update timer element directly instead of full R() */var el=document.getElementById("sp-timer");if(el){el.className="stm rc";el.textContent="\uD83D\uDD34 "+q.t+"s";}try{REC.start("sp_"+S.pi+"_q"+idx);}catch(e){}if(SR.supported){try{SR.start(function(txt){});}catch(e){}}S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);SR.stop();REC.stop();S.sp.cq++;S.sp.ph="idle";R();}else updateTimer();},1000);},100);});},300);S.sp.ph="listening";R();});};});
+document.querySelectorAll("[data-sprec]").forEach(function(b){b.onclick=function(){if(SR.active){SR.stop();R();return;}SR.start(function(){R();});R();};});
+document.querySelectorAll("[data-vms]").forEach(function(b){b.onclick=function(){var pr=+b.dataset.pr,sk=+b.dataset.sk;S.sp.ph="prep";S.sp.cd=pr;SR.stop();R();S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);S.sp.ph="speaking";S.sp.cd=sk;/* Update UI without full rewrite */var el=document.getElementById("sp-timer");if(el){el.className="stm rc";el.textContent="\uD83D\uDD34 "+sk+"s";}try{REC.start("vm_"+S.pi);}catch(e){}if(SR.supported){try{SR.start(function(){});}catch(e){}}S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);SR.stop();REC.stop();S.sp.ph="done";R();}else updateTimer();},1000);}else updateTimer();},1000);};});
+document.querySelectorAll("[data-recpart]").forEach(function(b){b.onclick=function(){var key=b.dataset.recpart;REC.start(key,function(ok){if(ok){b.textContent="\u23F9 Kayd\u0131 Durdur";b.style.background="var(--cr)";b.removeAttribute("data-recpart");b.setAttribute("data-recstop",key);/* Rebind stop handler */b.onclick=function(){REC.stop();setTimeout(R,600);};}});};});
+document.querySelectorAll("[data-recstop]").forEach(function(b){b.onclick=function(){REC.stop();setTimeout(R,600);};});
+document.querySelectorAll("[data-micinit]").forEach(function(b){b.onclick=function(){REC.init();/* Wait for permission then refresh */setTimeout(function(){R();},1500);};});
+document.querySelectorAll("[data-ma]").forEach(function(b){b.onclick=function(){S.sm[b.dataset.ma]=!S.sm[b.dataset.ma];R();};});
+document.querySelectorAll("[data-a]").forEach(function(b){b.onclick=function(){var a=b.dataset.a;
+if(a==="hm"){TTS.stop();clr();clearInterval(S.tint);S.ton=false;S.scr="welcome";R(false);}
+if(a==="np"){S.pi++;clr();R(false);}
+if(a==="pp"){S.pi--;clr();R(false);}
+if(a==="chk"){S.sub[b.dataset.pid]=true;R();}
+if(a==="fn"){var m=b.dataset.mod;S.sub[m]=true;TTS.stop();clr();clearInterval(S.tint);S.ton=false;var o=["speaking","listening","reading","writing"],idx=o.indexOf(m);if(idx<3){S.scr=o[idx+1];S.pi=0;stTmr(DATA[o[idx+1]].tm);}else S.scr="results";R(false);}
+if(a==="rst"){TTS.stop();clr();clearInterval(S.tint);S.scr="welcome";S.ans={};S.wt={};S.sub={};S.pi=0;S.ton=false;S.lc={};S.pa=null;S.sm={};R(false);}
+};});
+document.querySelectorAll(".wta").forEach(function(t){t.oninput=function(){var wk=t.dataset.wp;S.wt[wk]=t.value;var w=wc(t.value),p=DATA.writing.parts[S.pi],el=document.getElementById("wc_"+wk);if(el){var c="var(--tlt)";if(w>=p.wr.mn&&w<=p.wr.mx)c="var(--ok)";else if(w>p.wr.mx)c="var(--cr)";el.style.color=c;el.textContent=w+" / "+p.wr.mn+"\u2013"+p.wr.mx+" words";}};});
+}
+R();
+</script>
+</body>
+</html>

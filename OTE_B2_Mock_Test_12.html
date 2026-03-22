@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OTE B2 Mock Test 12</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--nv:#002147;--bl:#4A90D9;--tl:#2ECDA7;--gd:#D4A843;--cr:#E8725C;--bg:#F7F4EF;--tm:#4A4A6A;--tlt:#8888A0;--cw:#FFF;--ok:#2ECD6F;--er:#E85C5C;--bd:#E0DDD6;--r:12px;--rs:8px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:#1A1A2E;min-height:100vh;line-height:1.6}
+.hdr{background:linear-gradient(135deg,var(--nv),#001333 60%,#0a3060);color:#fff;position:sticky;top:0;z-index:100;box-shadow:0 4px 20px rgba(0,0,0,.3)}
+.ht{display:flex;align-items:center;justify-content:space-between;padding:12px 24px}
+.la{display:flex;align-items:center;gap:10px}
+.li{width:38px;height:38px;background:var(--gd);border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:18px;color:var(--nv);font-weight:700}
+.lt h1{font-family:'DM Serif Display',serif;font-size:17px;font-weight:400}
+.lt span{font-size:10px;opacity:.7;letter-spacing:1px;text-transform:uppercase}
+.tmr{background:rgba(255,255,255,.1);padding:6px 12px;border-radius:var(--rs);font-family:'JetBrains Mono',monospace;font-size:13px}
+.tmr.w{color:var(--cr);animation:pu 1s infinite}
+@keyframes pu{0%,100%{opacity:1}50%{opacity:.6}}
+.mn{display:flex;padding:0 24px;border-top:1px solid rgba(255,255,255,.08);overflow-x:auto}
+.mt{padding:9px 18px;cursor:pointer;font-size:11px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;color:rgba(255,255,255,.5);border-bottom:3px solid transparent;transition:.3s;display:flex;align-items:center;gap:5px;white-space:nowrap}
+.mt:hover{color:rgba(255,255,255,.8)}.mt.ac{color:#fff;border-bottom-color:var(--gd)}
+.tb{font-size:9px;background:var(--tl);color:var(--nv);padding:2px 6px;border-radius:10px}
+.mc{max-width:960px;margin:0 auto;padding:24px 18px 80px}
+@keyframes fi{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.qs{animation:fi .4s}
+.ph{background:var(--cw);border-radius:var(--r);padding:20px 22px;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd);border-left:4px solid var(--bl)}
+.ph.c2{border-left-color:var(--tl)}.ph.c1{border-left-color:var(--gd)}.ph.c4{border-left-color:var(--cr)}
+.ph h3{font-family:'DM Serif Display',serif;font-size:19px;color:var(--nv);margin-bottom:3px}
+.ph p{color:var(--tm);font-size:12px}
+.pb{background:var(--cw);border-radius:var(--r);padding:20px;margin-bottom:16px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd);font-size:13px;line-height:1.8}
+.pb h4{font-family:'DM Serif Display',serif;font-size:15px;margin-bottom:8px;color:var(--nv)}
+.pb.scroll{max-height:300px;overflow-y:auto}
+.inbox{background:#f0f0ea;border:1px solid #d0cfc8;border-radius:8px;padding:16px;margin:10px 0;font-size:13px;line-height:1.7;font-style:italic;color:#333}
+.inbox strong{font-style:normal}
+.qc{background:var(--cw);border-radius:var(--r);padding:18px 22px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd)}
+.qn{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--bl);font-weight:500;margin-bottom:5px;text-transform:uppercase;letter-spacing:1px}
+.qt{font-size:13px;font-weight:500;margin-bottom:12px}
+.ol{display:flex;flex-direction:column;gap:6px}
+.ob{display:flex;align-items:center;gap:9px;padding:9px 12px;border:2px solid var(--bd);border-radius:var(--rs);background:var(--bg);cursor:pointer;transition:.25s;font-size:12px;text-align:left}
+.ob:hover{border-color:var(--bl);background:rgba(74,144,217,.05)}
+.ob.se{border-color:var(--bl);background:rgba(74,144,217,.08);font-weight:500}
+.ob.co{border-color:var(--ok);background:rgba(46,205,111,.08)}
+.ob.wr{border-color:var(--er);background:rgba(232,92,92,.08)}
+.olet{width:24px;height:24px;border-radius:50%;background:var(--cw);border:2px solid var(--bd);display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;flex-shrink:0;transition:.25s}
+.ob.se .olet{background:var(--bl);border-color:var(--bl);color:#fff}
+.ob.co .olet{background:var(--ok);border-color:var(--ok);color:#fff}
+.ob.wr .olet{background:var(--er);border-color:var(--er);color:#fff}
+.eb{background:rgba(74,144,217,.06);border:1px solid rgba(74,144,217,.15);border-radius:var(--rs);padding:10px 14px;margin-top:8px;font-size:12px;color:var(--tm)}
+.eb strong{color:var(--bl)}
+.ap{background:linear-gradient(135deg,rgba(46,205,167,.06),rgba(74,144,217,.06));border:1px solid rgba(46,205,167,.2);border-radius:var(--r);padding:14px 18px;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.plb{width:42px;height:42px;border-radius:50%;background:var(--tl);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.3s;flex-shrink:0}
+.plb:hover{transform:scale(1.08)}.plb.pg{background:var(--cr)}.plb:disabled{opacity:.4;cursor:not-allowed;transform:none!important}
+.plb svg{width:16px;height:16px;fill:#fff}
+.ai{flex:1}.alab{font-size:10px;color:var(--tlt);text-transform:uppercase;letter-spacing:1px}.atit{font-size:12px;font-weight:600}
+.awv{height:24px;display:flex;align-items:center;gap:2px;margin-top:3px}
+.awv span{width:3px;background:var(--tl);border-radius:2px;opacity:.4}
+.awv.pg span{animation:wv .8s ease-in-out infinite alternate}
+.awv span:nth-child(2){animation-delay:.1s}.awv span:nth-child(3){animation-delay:.2s}.awv span:nth-child(4){animation-delay:.3s}
+@keyframes wv{from{height:5px}to{height:20px}}
+.lcnt{font-size:9px;color:var(--tlt);margin-top:2px}
+.spb{background:linear-gradient(135deg,rgba(212,168,67,.08),rgba(212,168,67,.02));border:1px solid rgba(212,168,67,.2);border-radius:var(--r);padding:22px;text-align:center;margin-bottom:14px}
+.spb h4{font-family:'DM Serif Display',serif;font-size:16px;color:var(--nv);margin-bottom:4px}
+.stm{display:inline-flex;align-items:center;gap:5px;background:rgba(212,168,67,.12);padding:6px 14px;border-radius:20px;font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--gd);margin:8px 0}
+.stm.rc{background:rgba(232,92,92,.12);color:var(--cr);animation:pu 1s infinite}
+.rb{display:inline-flex;align-items:center;gap:7px;background:var(--cr);color:#fff;padding:9px 20px;border-radius:24px;border:none;font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;cursor:pointer;transition:.3s;margin-top:5px}
+.rb:hover{transform:scale(1.04)}
+.bl{text-align:left;max-width:440px;margin:8px auto 0;list-style:none}.bl li{padding:2px 0 2px 16px;font-size:12px;color:var(--tm);position:relative}.bl li::before{content:'\2022';position:absolute;left:2px;color:var(--gd);font-weight:700}
+.mi{display:flex;align-items:center;gap:9px;padding:9px 12px;background:var(--bg);border:1px solid var(--bd);border-radius:var(--rs);margin-bottom:7px;flex-wrap:wrap}
+.mlab{font-weight:600;font-size:12px;color:var(--nv);min-width:28px}
+.msel{padding:6px 9px;border:2px solid var(--bd);border-radius:6px;font-family:'Source Sans 3',sans-serif;font-size:12px;background:#fff;cursor:pointer;outline:none}
+.msel:focus{border-color:var(--bl)}.msel.co{border-color:var(--ok);background:rgba(46,205,111,.06)}.msel.wr{border-color:var(--er);background:rgba(232,92,92,.06)}
+.wta{width:100%;min-height:180px;padding:14px;border:2px solid var(--bd);border-radius:var(--rs);font-family:'Source Sans 3',sans-serif;font-size:13px;line-height:1.7;background:var(--cw);resize:vertical;outline:none;transition:border-color .3s}
+.wta:focus{border-color:var(--bl)}
+.wcnt{text-align:right;font-size:11px;color:var(--tlt);margin-top:5px;font-family:'JetBrains Mono',monospace}
+.nf{display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding-top:18px;border-top:1px solid var(--bd);gap:10px;flex-wrap:wrap}
+.bp{display:inline-flex;align-items:center;gap:7px;background:var(--nv);color:#fff;padding:11px 26px;border-radius:var(--rs);border:none;font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;cursor:pointer;transition:.3s}
+.bp:hover{background:#001333;transform:translateY(-1px)}
+.bs{display:inline-flex;align-items:center;gap:7px;background:0 0;color:var(--nv);padding:9px 18px;border-radius:var(--rs);border:2px solid var(--bd);font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;cursor:pointer;transition:.3s}
+.bs:hover{border-color:var(--nv)}
+.rh{background:linear-gradient(135deg,var(--nv),#0a3060);border-radius:var(--r);padding:36px 22px;text-align:center;color:#fff;margin-bottom:22px}
+.rh h2{font-family:'DM Serif Display',serif;font-size:26px;margin-bottom:5px}
+.scr{width:100px;height:100px;border-radius:50%;background:rgba(255,255,255,.1);border:4px solid var(--gd);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:16px auto}
+.scr .sn{font-family:'DM Serif Display',serif;font-size:30px}.scr .slb{font-size:10px;opacity:.7;text-transform:uppercase;letter-spacing:1px}
+.rg{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:22px}
+.rcd{background:var(--cw);border-radius:var(--r);padding:16px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd)}
+.rcd h4{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--tlt);margin-bottom:5px}
+.rcd .rsco{font-family:'DM Serif Display',serif;font-size:22px;color:var(--nv)}
+.rbr{height:4px;background:#EDE8E0;border-radius:3px;margin-top:8px;overflow:hidden}.rbf{height:100%;border-radius:3px;transition:width 1s}
+.matg{display:inline-flex;align-items:center;gap:6px;background:rgba(46,205,167,.1);color:var(--tl);padding:7px 16px;border-radius:20px;border:1px solid rgba(46,205,167,.2);font-size:12px;font-weight:600;cursor:pointer;transition:.3s;margin-top:10px}
+.matg:hover{background:rgba(46,205,167,.2)}
+.mabx{background:rgba(46,205,167,.05);border:1px solid rgba(46,205,167,.2);border-radius:var(--r);padding:18px;margin-top:12px}
+.mabx h4{font-size:13px;font-weight:600;color:var(--tl);margin-bottom:8px}
+.mabx div{font-size:13px;color:var(--tm);line-height:1.7;white-space:pre-line}
+.tips{background:var(--cw);border-radius:var(--r);padding:16px;border:1px solid var(--bd);margin-top:12px}
+.tips h4{font-size:12px;font-weight:600;color:var(--nv);margin-bottom:6px}
+.tips ul{list-style:none}.tips ul li{padding:2px 0 2px 14px;font-size:12px;color:var(--tm);position:relative}.tips ul li::before{content:'\2713';position:absolute;left:0;color:var(--tl);font-weight:700}
+.prompt-box{background:#f5f3ed;border:1px solid #d8d5cc;border-radius:var(--r);padding:20px;margin:12px 0;font-size:13px;line-height:1.8}
+.prompt-box .from-line{font-weight:600;margin-bottom:4px;font-size:12px;color:var(--nv)}
+.prompt-box .note{color:var(--gd);font-weight:600;font-style:italic;font-size:13px;margin:4px 0}
+@media(max-width:640px){.rg{grid-template-columns:1fr}.ht{padding:8px 12px}.mn{padding:0 12px}.mc{padding:14px 10px 60px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+"use strict";
+
+/* ═══ BEEP SOUND ═══ */
+var BEEP={
+  ctx:null,
+  play:function(freq,dur,cb){
+    try{
+      if(!this.ctx)this.ctx=new(window.AudioContext||window.webkitAudioContext)();
+      var o=this.ctx.createOscillator(),g=this.ctx.createGain();
+      o.connect(g);g.connect(this.ctx.destination);
+      o.frequency.value=freq||880;o.type="sine";
+      g.gain.setValueAtTime(0.3,this.ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.01,this.ctx.currentTime+(dur||0.3));
+      o.start();o.stop(this.ctx.currentTime+(dur||0.3));
+      o.onended=function(){if(cb)cb();};
+    }catch(e){if(cb)setTimeout(cb,400);}
+  }
+};
+
+/* ═══ AUDIO RECORDER — single persistent mic stream ═══ */
+var REC={
+  stream:null, mr:null, chunks:[], recording:false, store:{}, curKey:null, ready:false,
+  /* Call once on page load — gets mic permission and keeps stream alive */
+  init:function(){
+    var s=this;
+    if(s.ready)return;
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)return;
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      s.stream=stream;s.ready=true;
+    }).catch(function(){s.ready=false;});
+  },
+  start:function(key,onReady){
+    var s=this;
+    if(s.recording){if(onReady)onReady(false);return;}
+    s.chunks=[];s.curKey=key||"_default";
+    if(!s.ready||!s.stream||!s.stream.active){
+      /* Stream lost — try to get it back once */
+      if(!navigator.mediaDevices)return;
+      navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+        s.stream=stream;s.ready=true;
+        s._rec(onReady);
+      }).catch(function(){if(onReady)onReady(false);});
+      return;
+    }
+    s._rec(onReady);
+  },
+  _rec:function(onReady){
+    var s=this;
+    try{
+      if(s.mr&&s.mr.state!=="inactive"){try{s.mr.stop();}catch(e){}}
+      s.mr=new MediaRecorder(s.stream);
+      s.mr.ondataavailable=function(e){if(e.data&&e.data.size>0)s.chunks.push(e.data);};
+      s.mr.onstop=function(){
+        if(s.chunks.length>0){
+          var blob=new Blob(s.chunks,{type:"audio/webm"});
+          s.store[s.curKey]=URL.createObjectURL(blob);
+        }
+        s.recording=false;
+      };
+      s.mr.start();
+      s.recording=true;
+      if(onReady)onReady(true);
+    }catch(e){
+      s.recording=false;
+      if(onReady)onReady(false);
+    }
+  },
+  stop:function(){
+    this.recording=false;
+    if(this.mr&&this.mr.state==="recording"){try{this.mr.stop();}catch(e){}}
+  },
+  has:function(key){return!!this.store[key||"_default"];},
+  get:function(key){return this.store[key||"_default"]||null;}
+};
+
+var TTS = {
+  sy: window.speechSynthesis, vcF: null, vcM: null, active: false,
+  queue: [], qIdx: 0, playCount: 0, resumeTimer: null,
+  load: function(){
+    var s=this;
+    var fn=function(){
+      var v=s.sy.getVoices();
+      var gbV=v.filter(function(x){return x.lang==="en-GB";});
+      var enV=v.filter(function(x){return x.lang.indexOf("en")===0;});
+      var pool=gbV.length>=2?gbV:enV;
+      var fN=["Google UK English Female","Microsoft Hazel Online","Hazel","Microsoft Libby Online","Libby","Samantha","Karen","Moira","Fiona","Victoria","Zira","Jenny","Female"];
+      var mN=["Google UK English Male","Microsoft Ryan Online","Ryan","Microsoft George Online","George","Daniel","James","David","Oliver","Thomas","Male"];
+      s.vcF=null;s.vcM=null;
+      for(var i=0;i<fN.length&&!s.vcF;i++){var nm=fN[i];s.vcF=pool.find(function(x){return x.name.indexOf(nm)>-1;});}
+      for(var i=0;i<mN.length&&!s.vcM;i++){var nm=mN[i];s.vcM=pool.find(function(x){return x.name.indexOf(nm)>-1;});}
+      if(!s.vcF&&pool.length>0)s.vcF=pool[0];
+      if(!s.vcM&&pool.length>1)s.vcM=pool[1];
+      else if(!s.vcM)s.vcM=s.vcF;
+    };
+    fn();
+    if(s.sy.onvoiceschanged!==undefined)s.sy.onvoiceschanged=fn;
+    setTimeout(fn,300);setTimeout(fn,1000);setTimeout(fn,2500);
+  },
+  /* Split text into individual sentences — short utterances prevent Chrome cutoff */
+  splitSents: function(t){
+    var sents=t.match(/[^.!?]+[.!?]+/g);
+    if(!sents)return[t];
+    var out=[];
+    for(var i=0;i<sents.length;i++){
+      var s=sents[i].trim();
+      if(s)out.push(s);
+    }
+    return out.length?out:[t];
+  },
+  /* Parse dialogue — each speaker turn split into sentence pairs, same voice */
+  parseDialogue: function(t){
+    var segs=[];var s=this;
+    var parts=t.split(/(Woman:|Man:|Female:|Male:|Lecturer:|Student:|Shop assistant:|Receptionist:|Manager:|Announcer:)/i);
+    var role="narrator";
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i].trim();if(!p)continue;
+      var low=p.toLowerCase().replace(/[: ]/g,"");
+      if(low==="woman"||low==="female"||low==="shopassistant"||low==="student"||low==="receptionist"||low==="announcer"){role="woman";}
+      else if(low==="man"||low==="male"||low==="lecturer"||low==="manager"){role="man";}
+      else{
+        /* Split each turn into sentence pairs — prevents Chrome cutoff on long turns */
+        var chunks=s.splitSents(p);
+        for(var j=0;j<chunks.length;j++){segs.push({role:role,text:chunks[j]});}
+      }
+    }
+    if(segs.length===0)segs.push({role:"narrator",text:t});
+    return segs;
+  },
+  splitMono: function(t){
+    return this.splitSents(t);
+  },
+  /* Build utterances and push them ALL into Chrome's native queue at once.
+     Chrome handles the sequencing internally — no setTimeout gaps, no manual management.
+     Only the LAST utterance gets the callback. */
+  say: function(t,cb){
+    this.stop();
+    var s=this;s.active=true;
+    var isDlg=/Woman:|Man:|Female:|Male:|Lecturer:|Student:|Receptionist:|Manager:/i.test(t);
+    var segs;
+    if(!isDlg){
+      segs=s.splitMono(t).map(function(c){return{role:"narrator",text:c};});
+    }else{
+      segs=s.parseDialogue(t);
+    }
+    s.qIdx=0;s.queue=segs;s._cb=cb;
+    /* Chrome resume hack + stuck detection every 200ms */
+    s.resumeTimer=setInterval(function(){
+      if(!s.active)return;
+      if(s.sy.paused){s.sy.resume();}
+      /* Stuck detection: if not speaking, not paused, not pending — something died */
+      if(!s.sy.speaking&&!s.sy.paused&&!s.sy.pending&&s.active){
+        s.active=false;s.cleanup();if(s._cb)s._cb();
+      }
+    },200);
+    /* Queue ALL utterances into speechSynthesis at once */
+    for(var i=0;i<segs.length;i++){
+      var seg=segs[i];
+      var u=new SpeechSynthesisUtterance(seg.text);
+      if(seg.role==="woman"){
+        if(s.vcF)u.voice=s.vcF;
+        u.pitch=1.1;u.rate=1.08;
+      }else if(seg.role==="man"){
+        if(s.vcM)u.voice=s.vcM;
+        u.pitch=0.85;u.rate=1.05;
+      }else{
+        if(s.vcF)u.voice=s.vcF;
+        u.pitch=1.0;u.rate=1.05;
+      }
+      if(i===segs.length-1){
+        u.onend=function(){s.active=false;s.cleanup();if(cb)cb();};
+        u.onerror=function(){s.active=false;s.cleanup();if(cb)cb();};
+      }
+      s.sy.speak(u);
+    }
+  },
+  cleanup: function(){
+    clearInterval(this.resumeTimer);this.resumeTimer=null;
+  },
+  say2x: function(t,cb){
+    var s=this;var count=0;
+    var doPlay=function(){
+      count++;
+      s.sy.cancel();
+      s.say(t,function(){
+        if(count<2){setTimeout(function(){doPlay();},1200);}
+        else{if(cb)cb();}
+      });
+    };
+    doPlay();
+  },
+  stop: function(){
+    this.sy.cancel();this.active=false;
+    this.queue=[];this.qIdx=0;
+    this.cleanup();
+  }
+};
+TTS.load();
+/* Request mic permission once on page load */
+REC.init();
+
+/* ═══ SPEECH RECOGNITION ═══ */
+var SR={
+  supported:!!(window.SpeechRecognition||window.webkitSpeechRecognition),
+  rec:null,active:false,text:"",timer:null,secs:0,
+  start:function(cb){
+    if(!this.supported)return;
+    var C=window.SpeechRecognition||window.webkitSpeechRecognition;
+    this.rec=new C();this.rec.continuous=true;this.rec.interimResults=true;this.rec.lang="en-GB";
+    this.text="";this.secs=0;this.active=true;var s=this;
+    this.rec.onresult=function(e){var f="",it="";for(var i=e.resultIndex;i<e.results.length;i++){if(e.results[i].isFinal)f+=e.results[i][0].transcript+" ";else it+=e.results[i][0].transcript;}s.text=f+it;if(cb)cb(s.text);};
+    this.rec.onerror=function(){s.active=false;};
+    this.rec.onend=function(){if(s.active)try{s.rec.start();}catch(e){}};
+    try{this.rec.start();this.timer=setInterval(function(){s.secs++;},1000);}catch(e){this.active=false;}
+  },
+  stop:function(){this.active=false;if(this.rec)try{this.rec.stop();}catch(e){}clearInterval(this.timer);},
+  ft:function(){return String(Math.floor(this.secs/60)).padStart(2,"0")+":"+String(this.secs%60).padStart(2,"0");}
+};
+
+/* ════════ EXAM DATA ════════ */
+var DATA = {
+speaking: {t:"Speaking",tm:15,parts:[
+  {id:"s1",tt:"\uD83C\uDFA4 Part 1 \u2014 Interview",ins:"Answer 8 questions. 10s for Q1\u20132, 20s for Q3\u20138. \uD83D\uDD0A Listen then speak!",qs:[
+    {q:"What is your full name?",t:10},{q:"Do you live in a house or a flat?",t:10},
+    {q:"Describe the area where you live.",t:20},{q:"What is the most important thing for you when choosing a place to live?",t:20},
+    {q:"How do you usually travel around your city?",t:20},{q:"Do you think cities are becoming too crowded? Why?",t:20},
+    {q:"Describe a room in your home that you particularly like.",t:20},{q:"How do you think public transport will change in the next twenty years?",t:20}],
+    model:"Q4: The most important thing for me is location. I want to be close to my workplace, shops, and public transport. A beautiful house in the middle of nowhere would be frustrating because I would spend too much time commuting. I also value natural light and a quiet neighbourhood.\nQ6: Yes, I think many cities are becoming overcrowded. The population keeps growing but infrastructure does not always keep pace. This leads to problems like traffic congestion, expensive housing, and overcrowded public transport. I think cities need better planning and more investment in suburban areas."},
+  {id:"s2",tt:"\uD83D\uDCF1 Part 2 \u2014 Voicemail 1",ins:"Leave a voicemail. 20s prep, 40s speak. \uD83C\uDFA4",
+    sc:"You have been living in a rented flat for six months. There are several maintenance problems that have not been fixed. Leave a voicemail for your landlord.",
+    bul:["Say who you are and which property you rent","Describe the maintenance problems","Say what action you expect and by when"],pr:20,sk:40,
+    model:"Hello, this is Sedat Coskun, the tenant at Flat 3, fifteen Oxford Road. I am calling because there are several maintenance issues that I reported over a month ago and nothing has been done. The bathroom tap has been leaking constantly, which is wasting water and increasing my bills. The heating in the bedroom does not work properly, and with winter approaching this is becoming urgent. I also noticed damp appearing on the kitchen wall near the window. I would appreciate it if you could arrange for a plumber and a heating engineer to visit within the next two weeks. If these issues are not addressed, I may need to contact the tenants' association. Thank you."},
+  {id:"s3",tt:"\uD83D\uDCF1 Part 2 \u2014 Voicemail 2",ins:"Listen to the voicemail, then reply. 20s prep, 40s speak. \uD83C\uDFA4",
+    au:"Hi, it is your neighbour Claire. I am thinking about setting up a neighbourhood watch scheme for our street. There have been a few break-ins recently and I think we need to do something. I am planning to hold a meeting at my house next Thursday evening at seven to discuss it. Could you come? Also, do you have any ideas about how we could make the street safer? Let me know what you think.",
+    bul:["Say whether you can attend and why","Give your ideas for improving safety","Offer any practical help you can provide"],pr:20,sk:40,
+    model:"Hi Claire, thank you for taking the initiative on this. I would be happy to attend the meeting on Thursday. Neighbourhood watch is an excellent idea and long overdue. For improving safety, I think we should start with better lighting. The street lamps at our end of the road have not been working for months. We should report them to the council. I also think a WhatsApp group would be useful for sharing alerts quickly. I am happy to help set that up. Another idea is asking the local police to do more regular patrols. I can write a formal request if that would help. See you on Thursday."},
+  {id:"s4",tt:"\uD83C\uDFA4 Part 3 \u2014 Talk",ins:"Choose 2 of the 4 topics. Talk about the advantages and disadvantages. 30s prep, 60s speak.",
+    tp:"Your English class is discussing different ways of travelling around a city.",opts:["Public buses","Private cars","Bicycles","Electric scooters"],pr:30,sk:60,
+    model:"I would choose public buses and bicycles. Buses are essential for city transport because they can carry many passengers at once, reducing traffic congestion. They are also affordable and accessible to everyone, including elderly people and those with disabilities. However, buses are often unreliable, especially during peak hours. Delays and overcrowding make the experience unpleasant. Bicycles are fantastic for short journeys. They are free to run, good for your health, and produce no pollution. Many cities have invested in cycle lanes, making them safer. On the other hand, cycling is not practical in bad weather, and safety remains a concern on busy roads without dedicated lanes. I think a combination of both is the best solution for most city dwellers."},
+  {id:"s5",tt:"\u2753 Part 4 \u2014 Follow-up Questions",ins:"Answer 6 questions about your talk. 30s each. \uD83C\uDFA4",qs:[
+    {q:"Should cities ban cars from the centre?",t:30},
+    {q:"Is owning a home more important than renting?",t:30},
+    {q:"How can cities become more environmentally friendly?",t:30},
+    {q:"Do you think working from home reduces traffic problems?",t:30},
+    {q:"What makes a neighbourhood a good place to live?",t:30},
+    {q:"Will flying cars ever become a reality?",t:30}],
+    model:"Q1: I think gradually restricting cars from city centres is a good idea, as long as public transport alternatives are in place. Cities like Oslo and Madrid have shown that pedestrianised centres improve air quality and make the city more enjoyable. But a complete ban overnight would cause chaos.\nQ5: A good neighbourhood needs safety, green spaces, friendly neighbours, and access to shops and public transport. Schools and healthcare facilities are important for families. But most importantly, a sense of community where people look out for each other makes the biggest difference."}
+]},
+listening: {t:"Listening",tm:30,parts:[
+  {id:"l1",tt:"\uD83C\uDFA7 Part 1 \u2014 Listen & Choose Picture",ins:"\uD83D\uDD0A Listen and choose the correct picture (A, B, or C).",its:[
+    {au:"Man: We need to do something about getting to work. Driving is costing us a fortune in petrol and parking. Woman: I know. What about taking the train? It goes straight to the station near your office. Man: The train is great but the monthly pass is almost three hundred pounds. That is actually more than driving. Woman: Really? What about cycling? You are always saying you want more exercise. Man: My route goes along the dual carriageway. No cycle lane and the traffic is terrifying. Woman: Fair enough. Actually, what about a car share? There are three other people from our office who live nearby. If you split the costs four ways, it would be under fifty pounds a month. Man: That is brilliant. And we could take turns driving. I will message them tonight.",q:"1. How will the man get to work?",o:["A) \uD83D\uDE86 By train","B) \uD83D\uDEB2 By bicycle","C) \uD83D\uDE97 Car sharing"],c:2,e:"All three discussed. Train too expensive. Cycling too dangerous. Car share splits costs four ways, under 50 pounds.",pics:"\uD83D\uDE86|\uD83D\uDEB2|\uD83D\uDE97"},
+    {au:"Woman: I am looking for a new flat. There is a lovely one-bedroom apartment in the city centre. Great views, modern kitchen, walking distance to everything. Man: Sounds perfect. What is the rent? Woman: Eleven hundred pounds a month. Man: That is quite steep. What are the other options? Woman: There is a two-bedroom flat in the suburbs for seven hundred. It is bigger but the commute is forty-five minutes by bus. Man: That is a long commute. Is there anything in between? Woman: Actually yes. A one-bedroom flat in Riverside, fifteen minutes from the centre by tram. Eight hundred and fifty pounds, and it has a balcony overlooking the river. Man: That sounds like the best of both worlds. Close enough to town but affordable. Woman: I think so too. I am going to book a viewing.",q:"2. Which flat will the woman view?",o:["A) \uD83C\uDFD9 City centre apartment","B) \uD83C\uDF33 Suburban two-bedroom","C) \uD83C\uDF09 Riverside with balcony"],c:2,e:"All three discussed. City centre too expensive. Suburbs too far. Riverside is affordable, close, has balcony.",pics:"\uD83C\uDFD9|\uD83C\uDF33|\uD83C\uDF09"},
+    {au:"Man: The living room needs redecorating. I was thinking of putting up wallpaper. Something with a nice pattern. Woman: Wallpaper is beautiful but it is a nightmare to hang properly. Remember when we tried in the bedroom? It took three days and still had bubbles. Man: That is true. Plain paint then? We could do it in a weekend. Woman: Paint is easy but plain walls can look a bit boring in a large room like ours. Man: What about a feature wall? We paint three walls in a neutral colour and do one wall in something bold. Maybe a dark green or navy blue. Woman: Oh, I love that idea. A dark green feature wall with the cream sofa in front of it would look stunning. And we could add some framed prints. Man: Perfect. Let us go to the paint shop this weekend.",q:"3. What will they do with the living room?",o:["A) \uD83C\uDFA8 Hang patterned wallpaper","B) \uD83D\uDD33 Paint everything plain","C) \uD83D\uDFE9 Create a feature wall"],c:2,e:"All three discussed. Wallpaper too difficult. Plain paint too boring. Feature wall is bold, easy, and would look stunning.",pics:"\uD83C\uDFA8|\uD83D\uDD33|\uD83D\uDFE9"},
+    {au:"Woman: The council is asking residents what they want built on the old factory site. A shopping centre would bring jobs and shops. Man: We have enough shops. What we really lack is green space. A park would be wonderful. Woman: A park would be nice in summer but it rains most of the year here. It would just turn into a muddy field. Man: Good point. What about a community sports centre? Indoor facilities that people can use year-round. Swimming pool, gym, indoor courts. Woman: That would be amazing. And it would give teenagers somewhere to go in the evenings instead of hanging around the streets. Man: Exactly. Plus it would improve public health. I am going to vote for the sports centre. Woman: Me too.",q:"4. What do they want built on the old factory site?",o:["A) \uD83D\uDED2 Shopping centre","B) \uD83C\uDF33 Public park","C) \uD83C\uDFCA Sports centre"],c:2,e:"All three discussed. Shopping centre not needed (enough shops). Park impractical in rain. Sports centre is year-round, useful for teenagers, improves health.",pics:"\uD83D\uDED2|\uD83C\uDF33|\uD83C\uDFCA"},
+    {au:"Man: I want to make the house more energy efficient. Solar panels would be great for reducing electricity bills. Woman: Solar panels are effective but the initial cost is about eight thousand pounds. That is a huge investment. Man: You are right. What about insulating the loft? Woman: We had that done two years ago actually. Did you forget? Man: Oh yes. Well what about replacing the old single-glazed windows with double glazing? Woman: Now that would make a real difference. The bedrooms are freezing in winter because of those old windows. And double glazing would also reduce noise from the main road. Man: And it is about three thousand pounds for the whole house, which is much more manageable than solar panels. Woman: Let us get some quotes this week.",q:"5. What will they do to improve energy efficiency?",o:["A) \u2600\uFE0F Install solar panels","B) \uD83E\uDDF1 Insulate the loft","C) \uD83D\uDEAA Replace windows with double glazing"],c:2,e:"All three discussed. Solar panels too expensive. Loft already done. Double glazing reduces cold and noise, affordable at 3000 pounds.",pics:"\u2600\uFE0F|\uD83E\uDDF1|\uD83D\uDEAA"}
+  ]},
+  {id:"l2",tt:"\uD83D\uDCDD Part 2 \u2014 Monologue (Note Completion)",ins:"\uD83C\uDFA7 Listen to a city planner giving a public consultation talk about a new housing development. Choose A, B, or C.",
+    au:"Good evening and thank you all for coming to tonight's consultation. My name is Helen Walker and I am the lead planner for the Riverside Development Project. I want to explain what we are proposing and hear your concerns. The development will consist of three hundred new homes on the site of the former Riverside Industrial Estate. The mix will be approximately sixty per cent apartments and forty per cent family houses. Thirty per cent of all homes will be classified as affordable housing, meaning they will be sold or rented at below market rates. Construction is scheduled to begin in March next year and will be completed in phases over approximately three years. The first residents are expected to move in eighteen months from now. We have been very conscious of the transport impact. The development will include a new bus route connecting the site to the town centre and train station, running every fifteen minutes during peak hours and every thirty minutes at other times. We are also building a dedicated cycle path along the riverbank to the station. Parking will be limited to one space per house and half a space per apartment. This is deliberate. We want to encourage sustainable transport rather than car dependency. Green space has been a priority in our design. Twenty per cent of the total site area will be public green space, including a children's playground, a community garden, and a riverside walking path. We are also preserving the existing mature oak trees along the northern boundary. I should mention that we have received some objections about increased traffic on River Road. In response, we are proposing a new roundabout at the junction with the high street, which our traffic modelling suggests will reduce congestion rather than increase it. We are now open for questions.",
+    qs:[
+      {q:"What percentage of homes will be affordable?",o:["A) twenty per cent","B) thirty per cent \uD83C\uDFE0","C) forty per cent"],c:1,e:"Thirty per cent classified as affordable housing."},
+      {q:"The first residents will move in:",o:["A) in March next year","B) in eighteen months \uD83D\uDCC5","C) in three years"],c:1,e:"Construction begins March. First residents eighteen months from now. Full completion three years."},
+      {q:"Buses will run every fifteen minutes:",o:["A) all day long","B) during peak hours only \uD83D\uDE8C","C) on weekdays only"],c:1,e:"Every fifteen minutes during peak hours. Every thirty minutes at other times."},
+      {q:"Parking is deliberately limited to:",o:["A) encourage people to use sustainable transport \uD83D\uDEB2","B) keep construction costs down","C) comply with new government regulations"],c:0,e:"Deliberate: encourage sustainable transport rather than car dependency."},
+      {q:"The traffic concern is being addressed with:",o:["A) a speed limit reduction","B) a new roundabout \uD83D\uDD04","C) a one-way system"],c:1,e:"New roundabout at junction with high street. Traffic modelling suggests it will reduce congestion."}
+    ]},
+  {id:"l3",tt:"\uD83D\uDC6B Part 3 \u2014 Matching Opinions",ins:"\uD83C\uDFA7 Listen to a man and a woman discussing renting versus buying a home. Match the opinions.",
+    au:"Man: I have been renting for fifteen years now and honestly I am happy with it. I do not understand this obsession with buying property. Woman: I used to think the same way until I bought my flat three years ago. Now I cannot imagine going back to renting. Man: What changed your mind? Woman: Security mainly. When you rent, your landlord can decide to sell the property and you have to move. That happened to me twice. It is incredibly stressful, especially if you have children. Man: I can see that. But buying ties you down. If I get a job offer in another city, I can give one month's notice and move. If you own, you have to sell first, which could take months. Woman: That is true. The flexibility of renting is definitely an advantage. I do miss being able to move easily. Man: And the costs of buying are enormous. Stamp duty, solicitor fees, surveys, mortgage arrangement fees. I calculated it cost my brother about fifteen thousand pounds just in fees when he bought his house, on top of the deposit. Woman: The upfront costs are painful, I agree. But long term, your mortgage payments are building equity. My rent was going into my landlord's pocket. Now the same money is building something that is mine. Man: Fair point. But what about maintenance? When my boiler broke last month, I called my landlord and he replaced it. Cost me nothing. If you own, that is four thousand pounds out of your own pocket. Woman: That is the downside, absolutely. I had to replace my roof last year and it was expensive. But I can decorate how I want, have pets, make any changes without asking permission. That freedom is worth a lot to me. Man: I do hate asking permission to put up a shelf. You have a point there. Woman: I think the truth is there is no universally right answer. It depends on your circumstances, your priorities, and where you are in life. Man: Agreed. For now, renting suits me perfectly. But I might change my mind when I start a family.",
+    its:[
+      {s:"1. Renting offers more flexibility to move easily.",c:"both"},
+      {s:"2. Buying a home provides long-term financial security.",c:"woman"},
+      {s:"3. The upfront costs of buying are very high.",c:"both"},
+      {s:"4. Maintenance costs are a disadvantage of owning.",c:"both"},
+      {s:"5. Being able to personalise your home matters.",c:"woman"},
+      {s:"6. The right choice depends on personal circumstances.",c:"both"}
+    ]},
+  {id:"l4",tt:"\uD83C\uDFA7 Part 4 \u2014 Short Extracts (MCQ)",ins:"\uD83D\uDD0A Listen and choose A, B, or C.",its:[
+    {au:"Woman: We moved from London to a small village in Devon last year. Everyone said we were crazy to leave the city. Man: How has it been? Woman: The first three months were honestly quite difficult. I missed the convenience of having everything on my doorstep. In London, I could get a takeaway at midnight or buy milk at three in the morning. Here, if you forget something, you have a twenty-minute drive to the nearest shop. Man: That sounds frustrating. Woman: It was at first. But gradually something changed. I started planning ahead, cooking from scratch, and actually talking to my neighbours. In London, I lived next to the same person for six years and never learned their name. Here, everyone knows everyone. The community feeling is extraordinary. Man: Any regrets? Woman: Not one. My stress levels have dropped dramatically, the children play outside every day, and we have a quality of life we could never have afforded in London. The thing I value most, though, is time. Without the commute, I have gained two hours every day. That is two hours with my children that I was spending on a crowded train.",q:"What does the woman value most about village life?",o:["A) The lower cost of living","B) The strong community feeling","C) Having more time with her family \u23F0"],c:2,e:"Community is wonderful and cost is lower BUT what she values MOST is time. Two extra hours daily with children instead of commuting."},
+    {au:"Man: The council has just introduced a congestion charge for driving into the city centre. Five pounds every time you enter between seven and six. Woman: What do you think of it? Man: I was furious at first. I drive into town for work every day. That is twenty-five pounds a week, over a thousand pounds a year. Woman: That is a lot of money. Man: It is. But here is what I did not expect. After the first month, the traffic reduced so much that my journey time dropped from forty-five minutes to twenty. The streets are noticeably cleaner and quieter. And I started taking the bus twice a week to save money, which I actually enjoy because I can read on the way. Woman: So you have changed your mind about it? Man: Completely. I went from being the loudest opponent to grudgingly admitting it works. The air quality data the council published last week showed a twenty-eight per cent reduction in pollution in the centre. My daughter has asthma and her symptoms have improved noticeably since it started. That matters more than the five pounds.",q:"What ultimately changed the man's opinion about the congestion charge?",o:["A) His shorter commute time","B) The money he saves taking the bus","C) His daughter's improved health due to cleaner air \uD83C\uDF3F"],c:2,e:"Shorter commute and bus savings are benefits BUT what MATTERS MORE than the money is his daughter's asthma improving from cleaner air."},
+    {au:"Woman: I have been living in a tiny house for two years now. It is only twenty-five square metres. Man: Twenty-five square metres? How do you fit everything in? Woman: Very carefully! Everything has multiple functions. My sofa converts into a bed, my dining table folds into the wall, and I have storage built into every possible space, including under the stairs and above the doors. Man: Do you not feel cramped? Woman: I thought I would but actually the opposite happened. When you have less space, you own fewer things. I got rid of about eighty per cent of my possessions when I moved in. And I felt an incredible sense of freedom. All that stuff I was storing, I did not need any of it. Man: What about having people over? Woman: That is the one real sacrifice. I can have one guest comfortably, two at a push. Dinner parties are out of the question. We meet at restaurants instead. Man: Would you ever go back to a normal-sized home? Woman: The thing is, my tiny house costs me only three hundred pounds a month in total. Mortgage, bills, everything. That means I only need to work three days a week. The other four days I spend on my art, my garden, and my relationships. That trade-off is worth more to me than a spare bedroom I would never use.",q:"What does the woman value most about tiny house living?",o:["A) The clever multi-functional furniture","B) Owning fewer possessions","C) The financial freedom to work less \uD83D\uDCB0"],c:2,e:"Multi-functional furniture is clever and less stuff feels freeing BUT the trade-off she values MOST is low costs meaning only 3 days work. Financial freedom."},
+    {au:"Man: Our street has just been completely redesigned by the council. They have removed half the parking spaces and replaced them with trees, benches, and wider pavements. Woman: I bet some people were angry about losing their parking. Man: Absolutely furious at first. There was a petition against it with over two hundred signatures. I signed it myself actually. Woman: So what happened? Man: Well, the first thing we noticed was that children started playing outside again. The street used to be a rat run with cars speeding through. Now it is calm and safe. Parents bring their kids out after school and they play on the wider pavements. Woman: That is lovely. Man: Then the trees started to grow and provide shade in summer. People began sitting on the benches and talking to each other. A couple on our street started a book exchange box on one of the new planters. Woman: It sounds like the street has become a community space rather than just a road. Man: Exactly. And here is the thing that surprised me most. Property values on our street have increased by about twelve per cent since the redesign. It turns out people will pay more to live on a beautiful, quiet street. I feel embarrassed that I signed that petition.",q:"What surprised the man most about the street redesign?",o:["A) Children started playing outside again","B) Neighbours began talking to each other more","C) Property values increased significantly \uD83D\uDCC8"],c:2,e:"Children playing and community building are great changes BUT what SURPRISED HIM MOST was the 12% property value increase. He feels embarrassed he opposed it."},
+    {au:"Woman: I have been experimenting with growing food on my balcony. I live on the fourth floor of an apartment block so I do not have a garden. Man: What can you actually grow on a balcony? Woman: Much more than you would think. I have tomatoes, herbs, lettuce, strawberries, and even some chilli peppers. All in pots and containers. Man: That is impressive. Is it worth the effort? Woman: In terms of saving money, honestly, probably not. The soil, pots, and seeds cost more than buying the vegetables from a shop. And the yield is quite small. Man: So why bother? Woman: Because it has completely changed how I experience my flat. Before, the balcony was just somewhere I hung the washing. Now it is my favourite room. I sit out there every morning with my coffee, checking on my plants. It has given me a connection to nature that I was completely missing in the city. My mental health has improved noticeably since I started. The lettuce is a bonus, not the point.",q:"What is the main benefit of balcony gardening for the woman?",o:["A) Saving money on vegetables","B) Having fresh organic produce","C) Connecting with nature and improving wellbeing \uD83C\uDF3F"],c:2,e:"Not saving money (costs more than shop). Fresh produce is a bonus. MAIN benefit is connection to nature and mental health improvement."}
+  ]}
+]},
+reading: {t:"Reading",tm:35,parts:[
+  {id:"r1",tt:"\uD83D\uDCF0 Part 1 \u2014 Short Texts",ins:"\uD83D\uDCD6 Read each text and choose A, B, or C.",its:[
+    {tx:'<div class="prompt-box"><div class="from-line">FROM: Riverside Property Management</div><div class="from-line">TO: All Tenants</div><br>Annual fire safety inspections will take place during the week of 15th\u201319th January. An engineer will need access to every flat for approximately thirty minutes. If you are unable to be home during working hours, please leave a key with a neighbour or contact us to arrange an alternative time.</div>',q:"What must tenants arrange?",o:["A) Payment for the fire safety inspection","B) Access to their flat during the inspection week","C) A meeting with the property manager"],c:1,e:"Engineer needs access to every flat. Leave key with neighbour or arrange alternative time. No payment mentioned."},
+    {tx:'<div class="prompt-box"><strong>Building Noticeboard</strong><br><br>The lift will be out of service for maintenance from Monday 4th to Wednesday 6th March. During this period, please use the stairs. We apologise for the inconvenience, particularly to residents on higher floors. If you have a medical condition that makes using stairs difficult, please contact the building manager by Friday 1st March so we can make arrangements.</div>',q:"Who should contact the building manager?",o:["A) All residents on higher floors","B) Residents who have difficulty using stairs","C) Anyone who wants to complain about the maintenance"],c:1,e:"Those with medical conditions making stairs difficult should contact manager. Not all higher-floor residents or complainants."},
+    {tx:'<div class="prompt-box" style="background:#d4edda;border-color:#b8d4be">Hi Emma, the estate agent called about the flat on Park Lane. Unfortunately someone else made a higher offer and the landlord has accepted it. I know you really liked that one but there is another flat coming onto the market next week on the same street. The agent said she can arrange an early viewing before it is advertised. Shall I ask her? James</div>',q:"Why is James writing to Emma?",o:["A) To tell her they got the flat on Park Lane","B) To suggest viewing a different flat","C) To recommend a new estate agent"],c:1,e:"Park Lane flat lost to higher offer. But another flat coming on same street. Suggesting early viewing."},
+    {tx:'<div class="prompt-box"><strong>New Bus Route 47 \u2014 Starting 1st April</strong><br>Connecting Riverside Estate to the town centre and train station. Runs every 15 minutes during peak hours (7\u20139am, 5\u20137pm) and every 30 minutes at other times. First bus 6:15am, last bus 11:30pm. Weekly passes available for \u00A318. Free travel for under-fives.</div>',q:"How often does the bus run at midday?",o:["A) Every fifteen minutes","B) Every thirty minutes","C) Every forty-five minutes"],c:1,e:"Every 15 minutes during peak only (7-9am, 5-7pm). Midday is not peak so every 30 minutes."},
+    {tx:'<div class="prompt-box">Rachel,<br>I spoke to the council about the planning application for the house extension. They said we need to submit drawings showing the exact dimensions and materials. The deadline is the 30th of this month. My brother is an architect and has offered to draw up the plans for free, but he needs the measurements by this Friday. Could you measure the garden and the back wall this evening?<br>Tom</div>',q:"What does Tom need Rachel to do?",o:["A) Submit the planning application to the council","B) Take measurements of the garden and back wall","C) Contact his brother about drawing the plans"],c:1,e:"Brother will draw plans but needs measurements by Friday. Tom asks Rachel to measure garden and back wall tonight."},
+    {tx:'<div class="prompt-box" style="background:#d4edda;border-color:#b8d4be">We have been in our new house for three months now and the one thing I absolutely love is the location. We can walk to the school, the park, the shops, and the station in under ten minutes. What I did not expect, though, was how noisy it would be. We are on a main road and the traffic starts at five thirty in the morning. We are looking into double glazing but it is expensive. For now, earplugs are my best friend.</div>',q:"What is the writer's main complaint?",o:["A) The house is too far from local amenities","B) The noise from traffic on the main road","C) The cost of the double glazing"],c:1,e:"Location is loved (walking distance to everything). Problem is noise from main road traffic starting at 5:30am. Double glazing cost is secondary."}
+  ]},
+  {id:"r2",tt:"\uD83D\uDCDA Part 2 \u2014 Multiple Matching",ins:"\uD83D\uDD0D Read about four housing options. Then match each person (1\u20136) to the best option (A\u2013D).",
+    txs:[
+      {l:"A \u2014 City Centre Studio",t:"A modern, fully furnished studio flat on the eighth floor of a new building. Open-plan living with a fitted kitchen, double bed, and built-in storage. Shared gym and rooftop terrace. Five-minute walk to the business district and train station. Bills included in the rent of nine hundred pounds per month. Minimum twelve-month lease. No pets."},
+      {l:"B \u2014 Suburban Family House",t:"A three-bedroom semi-detached house with front and back gardens. Close to two primary schools and a secondary school. Quiet residential street with off-street parking. Local shops within walking distance. Unfurnished. Nine hundred and fifty pounds per month plus bills. Pets welcome. Available for long-term let."},
+      {l:"C \u2014 Shared Victorian House",t:"A large bedroom in a shared four-bedroom Victorian house. Communal kitchen, living room, and garden. Current housemates are three young professionals aged twenty-five to thirty. Five hundred pounds per month including bills and WiFi. Flexible six-month lease. Close to university campus and nightlife. No couples."},
+      {l:"D \u2014 Rural Cottage",t:"A charming two-bedroom stone cottage in a village twelve miles from the nearest town. Wood-burning stove, original features, large garden. Very quiet and peaceful location. Broadband available but mobile signal is limited. Seven hundred pounds per month. Minimum eighteen-month lease. A car is essential."}
+    ],
+    qs:[
+      {q:"1. Yuki is a young professional who wants affordable city living and to meet new people.",c:"C",e:"Shared house, young professionals, 500 pounds with bills, close to nightlife."},
+      {q:"2. The Martinez family has two children and needs space near good schools.",c:"B",e:"Three bedrooms, near schools, gardens, quiet street, family-friendly."},
+      {q:"3. Anna works long hours in the financial district and wants to walk to work.",c:"A",e:"Studio five minutes from business district, bills included, gym and terrace."},
+      {q:"4. Tom is a writer who needs isolation and quiet to focus on his book.",c:"D",e:"Rural cottage, very quiet, large garden, peaceful. Ideal for focused work."},
+      {q:"5. Lisa has a dog and needs outdoor space.",c:"B",e:"Front and back gardens, pets welcome. Other options either no pets or no garden."},
+      {q:"6. Sam has just started university and wants a short flexible lease near campus.",c:"C",e:"Six-month flexible lease, close to university campus, affordable."}
+    ]},
+  {id:"r3",tt:"\uD83D\uDCC4 Part 3 \u2014 Gapped Text",ins:"\u2702\uFE0F Six sentences are missing. Choose A\u2013G for each gap. One sentence is extra.",
+    passage:"The concept of the fifteen-minute city has gained significant attention in urban planning circles in recent years. The idea is simple: everything a person needs for daily life, including work, shops, schools, healthcare, and leisure, should be reachable within a fifteen-minute walk or cycle ride from their home. [GAP_1]\n\nThe concept was popularised by Professor Carlos Moreno of the Sorbonne University in Paris. [GAP_2] Since then, the idea has been adopted or explored by cities including Melbourne, Barcelona, and Edinburgh.\n\nProponents argue that the fifteen-minute city offers solutions to multiple problems simultaneously. [GAP_3] Fewer car journeys mean lower emissions and better air quality. Walkable neighbourhoods encourage physical activity and reduce isolation.\n\nThe practical implementation requires significant changes to how cities are designed and governed. [GAP_4] It also means ensuring that affordable housing is available in areas with good amenities, rather than pushing lower-income residents to the outskirts.\n\n[GAP_5] Some have described the concept as an attack on personal freedom, arguing that it would restrict where people can drive. However, supporters point out that the goal is to improve choice, not to limit movement.\n\nDespite the controversies, the core principle of bringing services closer to where people live is difficult to argue against. [GAP_6] Whether or not the fifteen-minute city becomes a widespread reality, the conversation it has started about how we design our communities is valuable in itself.",
+    sents:[
+      "A) He first proposed it in 2016, but it gained international attention during the pandemic when lockdowns forced people to rely on their immediate neighbourhoods.",
+      "B) It means investing in local high streets, building mixed-use developments, and decentralising services that are currently concentrated in city centres.",
+      "C) The idea challenges decades of car-centric urban planning that has separated residential areas from commercial and industrial zones.",
+      "D) It reduces traffic congestion and commuting time, improves access to services, and strengthens local economies.",
+      "E) The concept has not been without controversy, particularly online where conspiracy theories have spread.",
+      "F) Pilot projects in several cities have already shown measurable improvements in resident satisfaction and local business revenue.",
+      "G) Many cities have already achieved this for some neighbourhoods but struggle to extend it to less affluent areas."
+    ],
+    gaps:[{g:1,c:2},{g:2,c:0},{g:3,c:3},{g:4,c:1},{g:5,c:4},{g:6,c:5}]
+  },
+  {id:"r4",tt:"\uD83D\uDCF0 Part 4 \u2014 Long Text",ins:"\uD83D\uDCD6 Read the article. For questions 1\u20134, choose A, B, or C.",
+    pas:{ti:"The Return of the High Street",tx:"For the past two decades, British high streets have been in decline. The rise of online shopping, out-of-town retail parks, and increasing business rates have forced thousands of independent shops to close. At its worst point in 2020, one in seven high street shops stood empty, and many commentators predicted the death of the traditional town centre.\n\nHowever, a surprising revival is now underway. Across the country, empty shops are being transformed into community spaces, independent businesses, and mixed-use developments that combine retail, housing, and leisure under one roof. The high street is not dying, it is evolving.\n\nThe key to this transformation has been a shift in purpose. The most successful revived high streets have stopped trying to compete with online retailers on price and convenience. Instead, they offer something the internet cannot: experience. A coffee shop where the barista knows your name. A bookshop that hosts author readings and children's story time. A butcher who can tell you exactly which farm your meat came from.\n\nLocal authorities have also played a role, often by reducing business rates for independent shops, pedestrianising streets, and investing in public spaces. The town of Altrincham in Greater Manchester is frequently cited as a model. Once described as a ghost town, it has been transformed through a combination of a popular food market, independent retailers, and community events into one of the most vibrant town centres in the north of England.\n\nThe challenge remains affordability. While wealthy areas can attract artisan bakeries and boutique clothing shops, less affluent communities often lack the spending power to sustain independent businesses. Bridging this gap, ensuring that high street revival benefits all communities and not just prosperous ones, is the defining challenge of the next decade."},
+    qs:[
+      {q:"What was the situation on British high streets at their worst?",o:["A) All independent shops had closed permanently","B) About one in seven shops was empty \uD83C\uDFDA","C) Online shopping had completely replaced physical shops"],c:1,e:"One in seven high street shops stood empty at worst point in 2020. Not all closed and online didn't completely replace them."},
+      {q:"How are successful high streets competing with online retail?",o:["A) By offering lower prices than internet shops","B) By providing experiences that online cannot match \u2615","C) By selling exclusive products not available online"],c:1,e:"Stopped competing on price. Offer EXPERIENCE: personal service, events, provenance. Things internet cannot provide."},
+      {q:"Altrincham is mentioned as an example of:",o:["A) a town that failed to save its high street","B) successful transformation through markets and independent shops \uD83C\uDF1F","C) a place where only expensive shops have survived"],c:1,e:"Was a ghost town. Transformed by food market, independents, community events. Now one of most vibrant centres."},
+      {q:"What does the article identify as the biggest remaining challenge?",o:["A) Convincing people to stop shopping online","B) Ensuring revival benefits all communities, not just wealthy ones \u2696\uFE0F","C) Finding enough independent business owners"],c:1,e:"Wealthy areas attract artisan shops but less affluent lack spending power. DEFINING CHALLENGE: bridging this gap."}
+    ]}
+]},
+writing: {t:"Writing",tm:45,parts:[
+  {id:"w1",tt:"\u2709\uFE0F Part 1 \u2014 Email (80\u2013130 words)",ins:"\uD83D\uDCE7 Read the email from the building manager. Then write a reply including the three notes.",
+    inputEmail:{from:"Mr Thompson, Building Manager",subject:"Improvements to communal areas",
+      body:"Dear Resident,\n\nWe are planning some improvements to the communal areas of the building and would like your input.",
+      note1:{text:"Which area do you think needs improving the most? (entrance hall, stairways, garden, or car park)",note:"Choose one and explain why ..."},
+      note2:{text:"We are considering adding a shared bicycle storage room. Would you use this?",note:"Say yes or no and explain ..."},
+      note3:{text:"Are there any other improvements you would like to suggest?",note:"Make a suggestion and explain the benefit ..."}
+    },
+    wr:{mn:80,mx:130},
+    model:"Dear Mr Thompson,\n\nThank you for asking for our input. I believe the entrance hall needs the most improvement. It is the first thing visitors see and currently it looks quite tired and unwelcoming. Fresh paint and better lighting would make an enormous difference.\n\nI would definitely use a shared bicycle storage room. I currently keep my bike in my flat, which takes up valuable space. A secure communal storage area would be very convenient.\n\nI would also like to suggest installing a parcel delivery box in the entrance. Many of us receive online deliveries and packages are often left in the rain when we are not home. A secure box would solve this problem.\n\nBest regards,\nSedat\n[118 words]"},
+  {id:"w2e",tt:"\u270D\uFE0F Part 2 \u2014 Essay (100\u2013160 words)",ins:"\uD83D\uDCDD You have had a class discussion about city living. Your teacher now wants you to write an essay.",
+    pr:"The title of the essay is:\n\nIs it better to live in a city or in the countryside?\n\nWrite an essay discussing both views and give your opinion.",
+    wr:{mn:100,mx:160},
+    model:"The question of whether city or countryside living is better has been debated for generations. Both options have clear advantages and disadvantages.\n\nCity living offers convenience, career opportunities, and a vibrant social life. Everything is within easy reach, from shops and restaurants to cultural events and healthcare. Public transport makes it possible to live without a car. For young professionals in particular, cities provide networking opportunities and a dynamic lifestyle.\n\nHowever, the countryside offers space, peace, and a closer connection to nature. The cost of living is often lower, and communities tend to be stronger. For families with children, the countryside provides a safer environment with more room to play.\n\nIn my opinion, the ideal solution is living in a small town or suburb that combines the advantages of both. Close enough to the city for work and culture, but quiet enough to enjoy a peaceful life.\n[152 words]"},
+  {id:"w2a",tt:"\uD83D\uDCF0 Part 2 \u2014 Article (100\u2013160 words)",ins:"\uD83D\uDCDD You have seen the following advert in an online magazine for English language students. Write your article.",
+    pr:"The place where I feel most at home\n\nWrite an article about a place that makes you feel at home. It does not have to be your actual home. Why is this place special to you? What makes it feel like home? Would other people enjoy it too?\n\nThe best articles will be published next month.",
+    wr:{mn:100,mx:160},
+    model:"My Corner of the World: The University Library\n\nThe place where I feel most at home is not actually my home. It is the third floor of the university library, specifically the desk by the window overlooking the courtyard.\n\nI have spent thousands of hours at that desk over the years. I have written essays, read countless papers, and prepared for exams there. The warm lighting, the quiet hum of other students working, and the smell of old books create an atmosphere that I find deeply comforting.\n\nWhat makes it feel like home is the familiarity. I know exactly where everything is. The librarians recognise me. Other regular students nod in acknowledgement. It is a community of people who share the same purpose.\n\nI would recommend finding your own special workspace to anyone. Having a place that is just for focused work can transform your productivity and wellbeing.\n[153 words]"}
+]}
+};
+
+/* ════════ STATE ════════ */
+var S={scr:"welcome",pi:0,ans:{},wt:{},sub:{},ts:0,tint:null,ton:false,sp:{ph:"idle",cd:0,iv:null,cq:0},lc:{},pa:null,sm:{}};
+var EL=document.getElementById("app");
+
+function stTmr(m){clearInterval(S.tint);S.ts=m*60;S.ton=true;S.tint=setInterval(function(){if(S.ts>0){S.ts--;var e=document.querySelector(".tmr");if(e){var mm=Math.floor(S.ts/60),ss=S.ts%60;e.textContent="\u23F1 "+String(mm).padStart(2,"0")+":"+String(ss).padStart(2,"0");e.className="tmr"+(S.ts<120?" w":"");}}else{clearInterval(S.tint);S.ton=false;}},1000);}
+function ft(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");}
+function ky(p,q){return p+"_"+q;}
+function sa(m,p,q,v){if(!S.ans[m])S.ans[m]={};S.ans[m][ky(p,q)]=v;}
+function ga(m,p,q){return S.ans[m]?S.ans[m][ky(p,q)]:undefined;}
+function wc(t){return t&&t.trim()?t.trim().split(/\s+/).length:0;}
+function clr(){if(S.sp.iv)clearInterval(S.sp.iv);SR.stop();S.sp={ph:"idle",cd:0,iv:null,cq:0};}
+
+function R(noScroll){
+var sy=window.scrollY;
+var mc=document.querySelector(".mc");
+var h_hdr=rH();
+var h_body="";
+if(S.scr==="welcome")h_body=rW();else if(S.scr==="speaking")h_body=rSp();else if(S.scr==="listening")h_body=rLi();else if(S.scr==="reading")h_body=rRd();else if(S.scr==="writing")h_body=rWr();else if(S.scr==="results")h_body=rRs();
+/* If .mc already exists, only update its content + header — avoids full DOM destruction */
+if(mc&&noScroll!==false){
+  var hdr=document.querySelector(".hdr");
+  if(hdr){var tmp=document.createElement("div");tmp.innerHTML=h_hdr;var newHdr=tmp.querySelector(".hdr");if(newHdr)hdr.parentNode.replaceChild(newHdr,hdr);}
+  mc.innerHTML=h_body;
+  bind();
+  window.scrollTo(0,sy);
+}else{
+  EL.innerHTML=h_hdr+'<div class="mc">'+h_body+"</div>";
+  bind();
+  if(noScroll===false)window.scrollTo(0,0);
+  else window.scrollTo(0,sy);
+}
+}
+
+/* Lightweight timer update — only changes the timer text, no full DOM rewrite */
+function updateTimer(){
+  var el=document.getElementById("sp-timer");
+  if(el){
+    el.textContent=(S.sp.ph==="speaking"?"\uD83D\uDD34 ":"\u23F1 ")+S.sp.cd+"s";
+    if(S.sp.cd<=5&&S.sp.ph==="speaking")el.className="stm rc";
+  }
+}
+
+function rH(){var ms=["speaking","listening","reading","writing"],ic={speaking:"\uD83C\uDFA4",listening:"\uD83C\uDFA7",reading:"\uD83D\uDCD6",writing:"\u270D\uFE0F"},nm={speaking:"Speaking",listening:"Listening",reading:"Reading",writing:"Writing"};
+return'<div class="hdr"><div class="ht"><div class="la"><div class="li">OTE</div><div class="lt"><h1>Oxford Test of English</h1><span>B2 \u2014 Mock Test 6</span></div></div><div>'+(S.ton?'<div class="tmr'+(S.ts<120?" w":"")+'">\u23F1 '+ft(S.ts)+'</div>':"")+'</div></div><div class="mn">'+ms.map(function(m){return'<div class="mt'+(S.scr===m?" ac":"")+'" data-mod="'+m+'">'+ic[m]+" "+nm[m]+(S.sub[m]?'<span class="tb">\u2713</span>':"")+"</div>";}).join("")+"</div></div>";}
+
+function rW(){return'<div style="text-align:center;padding:40px 14px;animation:fi .6s"><h2 style="font-family:DM Serif Display,serif;font-size:30px;color:var(--nv);margin-bottom:8px">\uD83D\uDCD8 Mock Test 6</h2><p style="color:var(--tm);font-size:15px;max-width:520px;margin:0 auto 10px">\uD83C\uDFA7 Listening dinle \u2022 \uD83C\uDFA4 Speaking kaydet \u2022 \uD83D\uDCD6 Reading \u00E7\u00F6z \u2022 \u270D\uFE0F Writing yaz<br><br>Ger\u00E7ek OTE B2 format\u0131nda interaktif mock test!</p><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:400px;margin:18px auto"><div style="background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);border-radius:8px;padding:10px;font-size:12px">\uD83D\uDDE3\uFE0F <strong>Speaking</strong><br>Mikrofon kayd\u0131 + zamanlay\u0131c\u0131</div><div style="background:rgba(46,205,167,.08);border:1px solid rgba(46,205,167,.2);border-radius:8px;padding:10px;font-size:12px">\uD83C\uDFA7 <strong>Listening</strong><br>Sesli dinleme + soru \u00E7\u00F6zme</div><div style="background:rgba(74,144,217,.08);border:1px solid rgba(74,144,217,.2);border-radius:8px;padding:10px;font-size:12px">\uD83D\uDCD6 <strong>Reading</strong><br>6 k\u0131sa metin, e\u015Fle\u015Ftirme, bo\u015Fluk</div><div style="background:rgba(232,114,92,.08);border:1px solid rgba(232,114,92,.2);border-radius:8px;padding:10px;font-size:12px">\u270D\uFE0F <strong>Writing</strong><br>Email + Essay/Article</div></div><div style="display:inline-block;background:linear-gradient(135deg,var(--gd),#c4942f);color:#fff;padding:5px 16px;border-radius:20px;font-weight:600;font-size:13px;margin-bottom:20px">\uD83C\uDFAF Hedef: 116+</div><br><button class="bp" data-go="speaking">\uD83D\uDE80 S\u0131nava Ba\u015Fla</button></div>';}
+
+function mkAP(id,lab,tit){var c=S.lc[id]||0,pg=S.pa===id;return'<div class="ap"><button class="plb'+(pg?" pg":"")+'" data-au="'+id+'"'+(c>=1?" disabled":"")+'><svg viewBox="0 0 24 24"><path d="'+(pg?"M6 4h4v16H6V4zm8 0h4v16h-4V4z":"M8 5v14l11-7z")+'"/></svg></button><div class="ai"><div class="alab">'+lab+'</div><div class="atit">'+tit+'</div><div class="awv'+(pg?" pg":"")+'"><span style="height:8px"></span><span style="height:14px"></span><span style="height:6px"></span><span style="height:18px"></span><span style="height:10px"></span></div><div class="lcnt">\u25B6 '+c+'/2</div></div></div>';}
+function mkMA(k,m){if(!m)return"";var s=S.sm[k];return'<button class="matg" data-ma="'+k+'">\uD83D\uDCDD '+(s?"Gizle":"Model Cevap")+"</button>"+(s?'<div class="mabx"><h4>\uD83D\uDCDD Model Answer</h4><div>'+m+"</div></div>":"");}
+function mkVM(p){var sp=S.sp,rk="vm_"+S.pi,h='<div style="text-align:center;margin:12px 0">';if(sp.ph==="idle")h+='<button class="rb" data-vms data-pr="'+p.pr+'" data-sk="'+p.sk+'">\u25B6 Haz\u0131rl\u0131k ('+p.pr+"s)</button>";else if(sp.ph==="prep")h+='<div class="stm" id="sp-timer">\u23F1 '+sp.cd+"s</div>";else if(sp.ph==="speaking")h+='<div class="stm rc" id="sp-timer">\uD83D\uDD34 '+sp.cd+"s</div>";else if(sp.ph==="done")h+='<div style="color:var(--ok);font-weight:600">\u2705 Tamamland\u0131!</div>'+(REC.has(rk)?'<div style="margin-top:8px"><p style="font-size:11px;color:var(--tlt);margin-bottom:4px">\uD83C\uDFA4 Kayd\u0131n\u0131z\u0131 dinleyin:</p><audio controls src="'+REC.get(rk)+'" style="max-width:280px;height:36px"></audio></div>':'');return h+"</div>";}
+function mkQ(m,pi,qi,qt,os,co,ex,sb,an){var h='<div class="qc"><div class="qn">Q'+(qi+1)+'</div><div class="qt">'+qt+'</div><div class="ol">';for(var i=0;i<os.length;i++){var c="ob";if(an===i)c+=" se";if(sb&&i===co)c+=" co";if(sb&&an===i&&i!==co)c+=" wr";h+='<div class="'+c+'" data-m="'+m+'" data-p="'+pi+'" data-q="'+qi+'" data-o="'+i+'"><span class="olet">'+String.fromCharCode(65+i)+"</span><span>"+os[i].substring(3)+"</span></div>";}h+="</div>";if(sb)h+='<div class="eb"><strong>\u2713</strong> '+ex+"</div>";return h+"</div>";}
+function mkNv(mod){var ps=DATA[mod].parts;return'<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190 \u00D6nceki</button>':'<button class="bs" data-a="hm">\uD83C\uDFE0 Geri</button>')+'<div>'+(S.pi<ps.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="'+mod+'">\u2705 Tamamla</button>')+"</div></div>";}
+
+/* ═══ SPEAKING ═══ */
+function rSp(){var p=DATA.speaking.parts[S.pi],h='<div class="qs"><div class="ph c1"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+/* Mic activation banner — click once, stays active for all questions */
+if(!REC.ready){h+='<div style="background:rgba(232,114,92,.08);border:1px solid rgba(232,114,92,.2);border-radius:10px;padding:14px;margin-bottom:14px;text-align:center"><p style="font-size:13px;color:var(--nv);margin-bottom:8px">\uD83C\uDFA4 Ses kayd\u0131 i\u00E7in mikrofonu etkinle\u015Ftirin</p><button class="rb" style="background:var(--tl)" data-micinit>\uD83D\uDD0A Mikrofonu A\u00E7</button></div>';}
+else{h+='<div style="background:rgba(46,205,167,.06);border:1px solid rgba(46,205,167,.15);border-radius:8px;padding:8px 14px;margin-bottom:14px;text-align:center;font-size:11px;color:var(--tl)">\u2705 Mikrofon aktif</div>';}
+var partKey="sp_part_"+S.pi;
+/* Part 1 & Part 4: Question-based with single recording per part */
+if(p.qs){var qs=p.qs,cq=S.sp.cq;
+for(var i=0;i<qs.length;i++){var act=i===cq,dn=i<cq;
+h+='<div class="spb" style="opacity:'+(dn?.5:act?1:.6)+'"><div>'+(dn?"\u2705":"\uD83C\uDFA4")+"</div><h4>Q"+(i+1)+"</h4><p style='color:var(--tm);font-size:13px'>"+qs[i].q+"</p>"+(act?'<div class="stm'+(S.sp.ph==="speaking"?" rc":"")+'" id="sp-timer">'+(S.sp.ph==="speaking"?"\uD83D\uDD34 ":"\u23F1 ")+S.sp.cd+"s</div><br>"+(S.sp.ph==="idle"?'<button class="rb" data-spq="'+i+'">\uD83D\uDD0A Dinle & Cevapla</button>':"")+(S.sp.ph==="speaking"&&SR.active?'<div style="margin-top:8px;padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div>':""):"")+"</div>";}
+/* After all questions done: single record & playback for the whole part */
+if(cq>=qs.length){h+='<p style="text-align:center;color:var(--ok);font-weight:600;padding:14px">\u2705 Tamamland\u0131!</p>';
+h+='<div style="text-align:center;padding:12px;background:rgba(46,205,167,.05);border:1px solid rgba(46,205,167,.2);border-radius:12px;margin:10px 0">';
+h+='<p style="font-size:13px;font-weight:600;color:var(--nv);margin-bottom:8px">\uD83C\uDFA4 Kendinizi kaydedin ve dinleyin</p>';
+h+='<p style="font-size:11px;color:var(--tlt);margin-bottom:10px">Sorular\u0131 tekrar okuyup cevaplar\u0131n\u0131z\u0131 ba\u015Ftan sona kaydedin</p>';
+if(!REC.recording){h+='<button class="rb" style="background:var(--tl)" data-recpart="'+partKey+'">\uD83D\uDD34 Kayda Ba\u015Fla</button>';}
+else{h+='<button class="rb" style="background:var(--cr)" data-recstop="'+partKey+'">\u23F9 Kayd\u0131 Durdur</button>';}
+if(REC.has(partKey)){h+='<div style="margin-top:10px"><audio controls src="'+REC.get(partKey)+'" style="max-width:300px;height:36px"></audio></div>';}
+h+='</div>';}
+h+=mkMA("sp_"+p.id,p.model);}
+/* Part 2: Voicemail with scenario */
+if(p.sc){h+='<div class="qc"><div class="qt">'+p.sc+'</div><ul class="bl">'+p.bul.map(function(b){return"<li>"+b+"</li>";}).join("")+"</ul></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+/* Part 2: Voicemail reply (has audio to listen first) */
+if(p.au&&!p.qs){h+=mkAP("vm_"+p.id,"Voicemail","\uD83D\uDCE9 Mesaj\u0131 dinleyin")+'<div class="qc"><div class="qt">\uD83D\uDCDD Yan\u0131t b\u0131rak\u0131n:</div><ul class="bl">'+p.bul.map(function(b){return"<li>"+b+"</li>";}).join("")+"</ul></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+/* Part 3: Topic with photo options */
+if(p.tp){h+='<div class="spb"><h4>\uD83C\uDFD9\uFE0F '+p.tp+'</h4><p style="font-size:12px;color:var(--tm);margin-bottom:8px">\uD83D\uDC47 Choose two:</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;max-width:420px;margin:0 auto">'+p.opts.map(function(o,i){return'<div style="background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);border-radius:7px;padding:8px;font-size:12px">'+(i+1)+". "+o+"</div>";}).join("")+"</div></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+h+=mkNv("speaking")+"</div>";return h;}
+
+/* ═══ LISTENING ═══ */
+function rLi(){var p=DATA.listening.parts[S.pi],h='<div class="qs"><div class="ph c2"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.its){for(var i=0;i<p.its.length;i++){var it=p.its[i],sb=S.sub[p.id],a=ga("listening",S.pi,i);if(it.au)h+=mkAP("li_"+p.id+"_"+i,"Audio "+(i+1),(it.q||it.s||"").substring(0,40));if(it.pics){var pics=it.pics.split("|");h+='<div style="display:flex;gap:8px;margin:8px 0 12px;justify-content:center">'+pics.map(function(pic,pi){return'<div style="background:var(--cw);border:2px solid var(--bd);border-radius:12px;padding:14px 20px;text-align:center;flex:1;max-width:120px"><div style="font-size:36px;margin-bottom:4px">'+pic+'</div><div style="font-size:11px;font-weight:600;color:var(--nv)">'+String.fromCharCode(65+pi)+'</div></div>';}).join("")+'</div>';}if(it.o)h+=mkQ("listening",S.pi,i,it.q,it.o,it.c,it.e,sb,a);else{var opts=["woman","man","both"],cls=sb?(a===it.c?" co":" wr"):"",res=sb?'<span style="font-size:10px;color:'+(a===it.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===it.c?"\u2713":"\u2717 "+it.c)+"</span>":"";
+h+='<div class="mi"><span class="mlab">'+(i+1)+'.</span><span style="flex:2;font-size:12px">'+it.s+'</span><select class="msel'+cls+'" data-m="listening" data-p="'+S.pi+'" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+opts.map(function(o){return'<option value="'+o+'"'+(a===o?" selected":"")+">"+o.charAt(0).toUpperCase()+o.slice(1)+"</option>";}).join("")+"</select>"+res+"</div>";}}}
+if(p.qs){if(p.au)h+=mkAP("li_"+p.id,"Monologue",p.tt);for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub[p.id],a=ga("listening",S.pi,i);h+=mkQ("listening",S.pi,i,q.q,q.o,q.c,q.e,sb,a);}}
+if(p.au&&p.its&&p.its[0]&&!p.its[0].au)h=h.replace('</div><!--ap-->','');/* matching already has main audio */
+if(p.au&&p.its&&p.its[0]&&!p.its[0].au){/* need main audio for matching */var idx=h.indexOf('<div class="mi">');if(idx>-1)h=h.substring(0,idx)+mkAP("li_"+p.id,"Conversation",p.tt)+h.substring(idx);}
+h+='<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190</button>':'<button class="bs" data-a="hm">\u2190 Geri</button>')+'<div>'+(!S.sub[p.id]?'<button class="bp" data-a="chk" data-pid="'+p.id+'">Kontrol</button> ':"")+(S.pi<DATA.listening.parts.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="listening">Tamamla \u2192</button>')+"</div></div></div>";return h;}
+
+/* ═══ READING ═══ */
+function rRd(){var p=DATA.reading.parts[S.pi],h='<div class="qs"><div class="ph"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.id==="r1"){for(var i=0;i<p.its.length;i++){var it=p.its[i],sb=S.sub.r1,a=ga("reading",0,i);h+='<div class="pb">'+it.tx+'</div>'+mkQ("reading",0,i,it.q,it.o,it.c,it.e,sb,a);}}
+if(p.id==="r2"){h+='<div class="pb scroll">'+p.txs.map(function(t){return"<h4>"+t.l+"</h4><p style='margin-bottom:14px;font-size:12px'>"+t.t+"</p>";}).join("")+"</div>";for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub.r2,a=ga("reading",1,i);var opts=p.txs.map(function(t){return t.l.charAt(0);});h+='<div class="mi"><span class="mlab">'+(i+1)+'.</span><span style="flex:2;font-size:12px">'+q.q.substring(3)+'</span><select class="msel'+(sb?(a===q.c?" co":" wr"):"")+'" data-m="reading" data-p="1" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+opts.map(function(o){return'<option value="'+o+'"'+(a===o?" selected":"")+">"+o+"</option>";}).join("")+"</select>"+(sb?'<span style="font-size:10px;color:'+(a===q.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===q.c?"\u2713":"\u2717 "+q.c)+"</span>":"")+"</div>";}}
+if(p.id==="r3"){h+='<div class="pb scroll"><p style="font-size:12px;line-height:1.9">'+p.passage.replace(/\[GAP_(\d)\]/g,'<strong style="color:var(--bl)">[Gap $1]</strong>').replace(/\n/g,"<br>")+'</p></div><div class="qc"><div class="qn">Sentences</div><div style="font-size:12px;color:var(--tm);line-height:1.8">'+p.sents.map(function(s){return"<div>"+s+"</div>";}).join("")+"</div></div>";for(var i=0;i<p.gaps.length;i++){var g=p.gaps[i],sb=S.sub.r3,a=ga("reading",2,i);h+='<div class="mi"><span class="mlab">Gap '+g.g+'</span><select class="msel'+(sb?(a===g.c?" co":" wr"):"")+'" data-m="reading" data-p="2" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+p.sents.map(function(_,si){return'<option value="'+si+'"'+(a===si?" selected":"")+">"+String.fromCharCode(65+si)+"</option>";}).join("")+"</select>"+(sb?'<span style="font-size:10px;color:'+(a===g.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===g.c?"\u2713":"\u2717 "+String.fromCharCode(65+g.c))+"</span>":"")+"</div>";}}
+if(p.id==="r4"){h+='<div class="pb scroll"><h4>'+p.pas.ti+"</h4>"+p.pas.tx.split("\n").map(function(x){return'<p style="margin-bottom:8px;font-size:12px">'+x+"</p>";}).join("")+"</div>";for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub.r4,a=ga("reading",3,i);h+=mkQ("reading",3,i,q.q,q.o,q.c,q.e,sb,a);}}
+h+='<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190</button>':'<button class="bs" data-a="hm">\u2190 Geri</button>')+'<div>'+(!S.sub[p.id]?'<button class="bp" data-a="chk" data-pid="'+p.id+'">Kontrol</button> ':"")+(S.pi<DATA.reading.parts.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="reading">Tamamla \u2192</button>')+"</div></div></div>";return h;}
+
+/* ═══ WRITING ═══ */
+function rWr(){var p=DATA.writing.parts[S.pi],wk="w_"+S.pi;
+var h='<div class="qs"><div class="ph c4"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.inputEmail){var e=p.inputEmail;h+='<div class="prompt-box"><div class="from-line">FROM: '+e.from+'</div><div class="from-line">SUBJECT: '+e.subject+'</div><br><p>'+e.body+'</p><br>';h+='<p>'+e.note1.text+'</p><p class="note">'+e.note1.note+'</p><br>';h+='<p>'+e.note2.text+'</p><p class="note">'+e.note2.note+'</p><br>';h+='<p>'+e.note3.text+'</p><p class="note">'+e.note3.note+'</p><br><p>Best wishes,<br>'+e.from.split(",")[0]+'</p></div>';}
+if(p.pr&&!p.inputEmail){h+='<div class="qc"><div class="qt" style="white-space:pre-line">'+p.pr+"</div></div>";}
+h+='<div class="qc"><textarea class="wta" data-wp="'+wk+'" placeholder="Write your response here...">'+(S.wt[wk]||"")+'</textarea><div class="wcnt" id="wc_'+wk+'">'+wc(S.wt[wk]||"")+' / '+p.wr.mn+'\u2013'+p.wr.mx+' words</div></div>';
+h+=mkMA("wr_"+wk,p.model);
+h+=mkNv("writing")+"</div>";return h;}
+
+/* ═══ RESULTS ═══ */
+function rRs(){var rc=0,rt=0,lc=0,lt=0,ru=0,lu=0;
+DATA.reading.parts.forEach(function(p,pi){if(p.its)p.its.forEach(function(it,i){rt++;var a=ga("reading",pi,i);if(a===undefined||a===null)ru++;else if(a===it.c)rc++;});if(p.qs)p.qs.forEach(function(q,i){rt++;var a=ga("reading",pi,i);if(a===undefined||a===null)ru++;else if(a===q.c)rc++;});if(p.gaps)p.gaps.forEach(function(g,i){rt++;var a=ga("reading",2,i);if(a===undefined||a===null)ru++;else if(a===g.c)rc++;});});
+DATA.listening.parts.forEach(function(p,pi){if(p.its)p.its.forEach(function(it,i){lt++;var a=ga("listening",pi,i);if(a===undefined||a===null||a==="")lu++;else if(it.o){if(a===it.c)lc++;}else{if(a===it.c)lc++;}});if(p.qs)p.qs.forEach(function(q,i){lt++;var a=ga("listening",pi,i);if(a===undefined||a===null)lu++;else if(a===q.c)lc++;});});
+var ra=rt-ru,la=lt-lu;/* answered counts */
+var rp=ra>0?Math.round(rc/ra*100):0,lp=la>0?Math.round(lc/la*100):0;
+var rScore=ra>0?Math.round(80+(rc/rt)*60):0,lScore=la>0?Math.round(80+(lc/lt)*60):0;
+var tw=0,wp=0;for(var k in S.wt){tw+=wc(S.wt[k]);wp++;}
+var wInRange=0;DATA.writing.parts.forEach(function(p,pi){var wk="w_"+pi,w=wc(S.wt[wk]||"");if(w>=p.wr.mn&&w<=p.wr.mx)wInRange++;});
+var spDone=0;for(var k in REC.store)if(k.indexOf("sp_")===0||k.indexOf("vm_")===0)spDone++;
+var avg=(rScore>0&&lScore>0)?Math.round((rScore+lScore)/2):(rScore>0?rScore:(lScore>0?lScore:0));
+var estTotal=avg;
+var lvl=estTotal>=121?"B2+":estTotal>=111?"B2":estTotal>=101?"B1+":estTotal>0?"B1":"--";
+var hit=estTotal>=116;var hitB2=estTotal>=111;
+var noData=(ru===rt&&lu===lt);
+function sc(v){return v>=121?"var(--tl)":v>=116?"var(--ok)":v>=111?"var(--bl)":v>=101?"var(--gd)":"var(--cr)";}
+return'<div style="animation:fi .6s"><div class="rh"><h2>\uD83C\uDFC6 Sonu\u00E7lar</h2>'+
+(noData?'<div style="padding:20px"><p style="font-size:16px;opacity:.9">\u26A0\uFE0F Hi\u00E7bir soru cevaplanmad\u0131</p><p style="font-size:12px;opacity:.7;margin-top:6px">Puan hesaplamak i\u00E7in Reading ve Listening sorular\u0131n\u0131 cevaplay\u0131n</p></div>':
+'<div class="scr" style="border-color:'+(hit?"var(--ok)":"var(--gd)")+'"><div class="sn">'+estTotal+'</div><div class="slb">'+lvl+'</div></div>'+
+'<p style="font-size:13px;opacity:.8">\uD83C\uDFAF Hedef: 116+ '+(hit?"\u2705 Tebrikler!":hitB2?"\u2705 B2 ge\u00E7tiniz!":"\u26A0\uFE0F Daha \u00E7al\u0131\u015Fmal\u0131s\u0131n\u0131z")+'</p>')+
+'</div>'+
+'<div class="rg">'+
+'<div class="rcd"><h4>\uD83D\uDCD6 Reading</h4>'+(ru===rt?'<div class="rsco" style="color:var(--tlt)">--</div><p style="font-size:11px;color:var(--cr)">Cevaplanmad\u0131</p>':
+'<div class="rsco" style="color:'+sc(rScore)+'">'+rScore+'</div><p style="font-size:11px;color:var(--tlt)">'+rc+'/'+rt+' do\u011Fru'+(ru>0?' ('+ru+' bo\u015F)':'')+'</p><div class="rbr"><div class="rbf" style="width:'+Math.round(rc/rt*100)+'%;background:'+sc(rScore)+'"></div></div>')+'</div>'+
+'<div class="rcd"><h4>\uD83C\uDFA7 Listening</h4>'+(lu===lt?'<div class="rsco" style="color:var(--tlt)">--</div><p style="font-size:11px;color:var(--cr)">Cevaplanmad\u0131</p>':
+'<div class="rsco" style="color:'+sc(lScore)+'">'+lScore+'</div><p style="font-size:11px;color:var(--tlt)">'+lc+'/'+lt+' do\u011Fru'+(lu>0?' ('+lu+' bo\u015F)':'')+'</p><div class="rbr"><div class="rbf" style="width:'+Math.round(lc/lt*100)+'%;background:'+sc(lScore)+'"></div></div>')+'</div>'+
+'<div class="rcd"><h4>\uD83C\uDFA4 Speaking</h4><div class="rsco">'+(spDone>0?spDone+" kay\u0131t":"--")+'</div><p style="font-size:11px;color:var(--tlt)">'+(spDone>0?"Kay\u0131tlar\u0131n\u0131z\u0131 dinleyin":"Hen\u00FCz kay\u0131t yok")+'</p></div>'+
+'<div class="rcd"><h4>\u270D\uFE0F Writing</h4><div class="rsco">'+(tw>0?tw+" kelime":"--")+'</div><p style="font-size:11px;color:var(--tlt)">'+(tw>0?wInRange+'/'+DATA.writing.parts.length+' hedef aral\u0131kta':"Hen\u00FCz yaz\u0131lmad\u0131")+'</p></div>'+
+'</div>'+
+(!noData?
+'<div style="background:var(--cw);border-radius:var(--r);padding:18px;border:1px solid var(--bd);margin-bottom:16px">'+
+'<h4 style="font-size:12px;color:var(--nv);margin-bottom:10px">\uD83D\uDCCA OTE B2 Puan Skalas\u0131</h4>'+
+'<div style="position:relative;height:32px;background:linear-gradient(to right,var(--cr) 0%,var(--gd) 35%,var(--bl) 52%,var(--ok) 60%,var(--tl) 68%,var(--tl) 100%);border-radius:6px;margin-bottom:6px">'+
+'<div style="position:absolute;left:'+Math.min(Math.max((estTotal-80)/60*100,0),100)+'%;top:-4px;transform:translateX(-50%)"><div style="width:3px;height:40px;background:var(--nv);border-radius:2px"></div><div style="font-size:9px;font-weight:700;color:var(--nv);text-align:center;margin-top:2px">'+estTotal+'</div></div>'+
+'</div>'+
+'<div style="display:flex;justify-content:space-between;font-size:9px;color:var(--tlt)"><span>80 (B1)</span><span>101 (B1+)</span><span>111 (B2)</span><span>116 \uD83C\uDFAF</span><span>121 (B2+)</span><span>140</span></div>'+
+'</div>'+
+'<div class="tips"><h4>\uD83D\uDCA1 \u00D6neriler:</h4><ul>'+
+(rScore>0&&rScore<111?'<li>\uD83D\uDCD6 Reading: Daha fazla pratik gerekli. \u00D6nce sorular\u0131 oku, sonra metne bak.</li>':rScore>=111&&rScore<121?'<li>\uD83D\uDCD6 Reading: \u0130yi! Detay sorular\u0131na dikkat.</li>':rScore>=121?'<li>\uD83D\uDCD6 Reading: M\u00FCkemmel! \uD83C\uDF1F</li>':'')+
+(lScore>0&&lScore<111?'<li>\uD83C\uDFA7 Listening: Not tutma prati\u011Fi yap. Tricky sorulara dikkat.</li>':lScore>=111&&lScore<121?'<li>\uD83C\uDFA7 Listening: \u0130yi! Son karar\u0131 yakala.</li>':lScore>=121?'<li>\uD83C\uDFA7 Listening: M\u00FCkemmel! \uD83C\uDF1F</li>':'')+
+'<li>\uD83C\uDFA4 Speaking: Model cevaplarla kar\u015F\u0131la\u015Ft\u0131r\u0131n.</li>'+
+'<li>\u270D\uFE0F Writing: Kelime say\u0131s\u0131na dikkat edin.</li></ul></div>'+
+'<div style="background:linear-gradient(135deg,rgba(212,168,67,.06),rgba(212,168,67,.02));border:1px solid rgba(212,168,67,.2);border-radius:var(--r);padding:18px;margin-top:12px">'+
+'<h4 style="font-size:13px;font-weight:600;color:var(--nv);margin-bottom:8px">\uD83C\uDFAF Hedef Analizi (116+)</h4>'+
+'<div style="font-size:12px;color:var(--tm);line-height:1.8">'+
+(rScore>=116?'\u2705 Reading hedefte ('+rScore+')':rScore>0?'\u274C Reading: +'+(116-rScore)+' puan gerekli':'\u26A0\uFE0F Reading: cevaplanmad\u0131')+'<br>'+
+(lScore>=116?'\u2705 Listening hedefte ('+lScore+')':lScore>0?'\u274C Listening: +'+(116-lScore)+' puan gerekli':'\u26A0\uFE0F Listening: cevaplanmad\u0131')+'<br>'+
+'\uD83D\uDCDD Speaking & Writing: Model cevaplar\u0131 inceleyin.'+
+'</div></div>':'')+
+'<div class="nf"><button class="bs" data-a="hm">\uD83C\uDFE0 Ba\u015F</button><button class="bp" data-a="rst">\uD83D\uDD04 Tekrar</button></div></div>';
+}
+
+
+/* ═══ EVENTS ═══ */
+function bind(){var i;
+document.querySelectorAll(".mt").forEach(function(t){t.onclick=function(){TTS.stop();clr();S.scr=t.dataset.mod;S.pi=0;stTmr(DATA[S.scr].tm);R();};});
+document.querySelectorAll("[data-go]").forEach(function(e){e.onclick=function(){S.scr=e.dataset.go;S.pi=0;clr();stTmr(DATA[S.scr].tm);R();};});
+document.querySelectorAll(".ob[data-m]").forEach(function(b){b.onclick=function(){var m=b.dataset.m,p=+b.dataset.p,q=+b.dataset.q,o=+b.dataset.o;var pid=DATA[m].parts[S.pi].id;if(S.sub[pid])return;sa(m,p,q,o);R();};});
+document.querySelectorAll(".msel[data-m]").forEach(function(s){s.onchange=function(){var m=s.dataset.m,p=+s.dataset.p,q=+s.dataset.q,v=s.value;if(m==="reading"&&p===2)v=(v===""?undefined:+v);sa(m,p,q,v);};});
+document.querySelectorAll(".plb[data-au]").forEach(function(b){b.onclick=function(){var id=b.dataset.au;if(S.pa===id){TTS.stop();S.pa=null;R();return;}var c=S.lc[id]||0;if(c>=1)return;S.lc[id]=1;S.pa=id;R();var tx="";
+if(id.indexOf("vm_")===0){var pid=id.substring(3);DATA.speaking.parts.forEach(function(p){if(p.id===pid&&p.au)tx=p.au;});TTS.say(tx,function(){S.pa=null;R();});}
+else{
+if(id.indexOf("li_l2")===0)tx=DATA.listening.parts[1].au;
+else if(id.indexOf("li_l3")===0)tx=DATA.listening.parts[2].au;
+else if(id.indexOf("li_l1")===0){var idx=+id.split("_")[2];tx=DATA.listening.parts[0].its[idx].au;}
+else if(id.indexOf("li_l4")===0){var idx=+id.split("_")[2];tx=DATA.listening.parts[3].its[idx].au;}
+/* Auto 2x play for listening - like real exam */
+TTS.say2x(tx,function(){S.pa=null;S.lc[id]=2;R();});}};});
+document.querySelectorAll("[data-spq]").forEach(function(b){b.onclick=function(){var idx=+b.dataset.spq,p=DATA.speaking.parts[S.pi],q=p.qs[idx];SR.stop();TTS.say(q.q,function(){setTimeout(function(){BEEP.play(880,0.35,function(){setTimeout(function(){S.sp.ph="speaking";S.sp.cd=q.t;/* Update timer element directly instead of full R() */var el=document.getElementById("sp-timer");if(el){el.className="stm rc";el.textContent="\uD83D\uDD34 "+q.t+"s";}try{REC.start("sp_"+S.pi+"_q"+idx);}catch(e){}if(SR.supported){try{SR.start(function(txt){});}catch(e){}}S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);SR.stop();REC.stop();S.sp.cq++;S.sp.ph="idle";R();}else updateTimer();},1000);},100);});},300);S.sp.ph="listening";R();});};});
+document.querySelectorAll("[data-sprec]").forEach(function(b){b.onclick=function(){if(SR.active){SR.stop();R();return;}SR.start(function(){R();});R();};});
+document.querySelectorAll("[data-vms]").forEach(function(b){b.onclick=function(){var pr=+b.dataset.pr,sk=+b.dataset.sk;S.sp.ph="prep";S.sp.cd=pr;SR.stop();R();S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);S.sp.ph="speaking";S.sp.cd=sk;/* Update UI without full rewrite */var el=document.getElementById("sp-timer");if(el){el.className="stm rc";el.textContent="\uD83D\uDD34 "+sk+"s";}try{REC.start("vm_"+S.pi);}catch(e){}if(SR.supported){try{SR.start(function(){});}catch(e){}}S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);SR.stop();REC.stop();S.sp.ph="done";R();}else updateTimer();},1000);}else updateTimer();},1000);};});
+document.querySelectorAll("[data-recpart]").forEach(function(b){b.onclick=function(){var key=b.dataset.recpart;REC.start(key,function(ok){if(ok){b.textContent="\u23F9 Kayd\u0131 Durdur";b.style.background="var(--cr)";b.removeAttribute("data-recpart");b.setAttribute("data-recstop",key);/* Rebind stop handler */b.onclick=function(){REC.stop();setTimeout(R,600);};}});};});
+document.querySelectorAll("[data-recstop]").forEach(function(b){b.onclick=function(){REC.stop();setTimeout(R,600);};});
+document.querySelectorAll("[data-micinit]").forEach(function(b){b.onclick=function(){REC.init();/* Wait for permission then refresh */setTimeout(function(){R();},1500);};});
+document.querySelectorAll("[data-ma]").forEach(function(b){b.onclick=function(){S.sm[b.dataset.ma]=!S.sm[b.dataset.ma];R();};});
+document.querySelectorAll("[data-a]").forEach(function(b){b.onclick=function(){var a=b.dataset.a;
+if(a==="hm"){TTS.stop();clr();clearInterval(S.tint);S.ton=false;S.scr="welcome";R(false);}
+if(a==="np"){S.pi++;clr();R(false);}
+if(a==="pp"){S.pi--;clr();R(false);}
+if(a==="chk"){S.sub[b.dataset.pid]=true;R();}
+if(a==="fn"){var m=b.dataset.mod;S.sub[m]=true;TTS.stop();clr();clearInterval(S.tint);S.ton=false;var o=["speaking","listening","reading","writing"],idx=o.indexOf(m);if(idx<3){S.scr=o[idx+1];S.pi=0;stTmr(DATA[o[idx+1]].tm);}else S.scr="results";R(false);}
+if(a==="rst"){TTS.stop();clr();clearInterval(S.tint);S.scr="welcome";S.ans={};S.wt={};S.sub={};S.pi=0;S.ton=false;S.lc={};S.pa=null;S.sm={};R(false);}
+};});
+document.querySelectorAll(".wta").forEach(function(t){t.oninput=function(){var wk=t.dataset.wp;S.wt[wk]=t.value;var w=wc(t.value),p=DATA.writing.parts[S.pi],el=document.getElementById("wc_"+wk);if(el){var c="var(--tlt)";if(w>=p.wr.mn&&w<=p.wr.mx)c="var(--ok)";else if(w>p.wr.mx)c="var(--cr)";el.style.color=c;el.textContent=w+" / "+p.wr.mn+"\u2013"+p.wr.mx+" words";}};});
+}
+R();
+</script>
+</body>
+</html>

@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OTE B2 Mock Test 7</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--nv:#002147;--bl:#4A90D9;--tl:#2ECDA7;--gd:#D4A843;--cr:#E8725C;--bg:#F7F4EF;--tm:#4A4A6A;--tlt:#8888A0;--cw:#FFF;--ok:#2ECD6F;--er:#E85C5C;--bd:#E0DDD6;--r:12px;--rs:8px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:#1A1A2E;min-height:100vh;line-height:1.6}
+.hdr{background:linear-gradient(135deg,var(--nv),#001333 60%,#0a3060);color:#fff;position:sticky;top:0;z-index:100;box-shadow:0 4px 20px rgba(0,0,0,.3)}
+.ht{display:flex;align-items:center;justify-content:space-between;padding:12px 24px}
+.la{display:flex;align-items:center;gap:10px}
+.li{width:38px;height:38px;background:var(--gd);border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:18px;color:var(--nv);font-weight:700}
+.lt h1{font-family:'DM Serif Display',serif;font-size:17px;font-weight:400}
+.lt span{font-size:10px;opacity:.7;letter-spacing:1px;text-transform:uppercase}
+.tmr{background:rgba(255,255,255,.1);padding:6px 12px;border-radius:var(--rs);font-family:'JetBrains Mono',monospace;font-size:13px}
+.tmr.w{color:var(--cr);animation:pu 1s infinite}
+@keyframes pu{0%,100%{opacity:1}50%{opacity:.6}}
+.mn{display:flex;padding:0 24px;border-top:1px solid rgba(255,255,255,.08);overflow-x:auto}
+.mt{padding:9px 18px;cursor:pointer;font-size:11px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;color:rgba(255,255,255,.5);border-bottom:3px solid transparent;transition:.3s;display:flex;align-items:center;gap:5px;white-space:nowrap}
+.mt:hover{color:rgba(255,255,255,.8)}.mt.ac{color:#fff;border-bottom-color:var(--gd)}
+.tb{font-size:9px;background:var(--tl);color:var(--nv);padding:2px 6px;border-radius:10px}
+.mc{max-width:960px;margin:0 auto;padding:24px 18px 80px}
+@keyframes fi{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.qs{animation:fi .4s}
+.ph{background:var(--cw);border-radius:var(--r);padding:20px 22px;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd);border-left:4px solid var(--bl)}
+.ph.c2{border-left-color:var(--tl)}.ph.c1{border-left-color:var(--gd)}.ph.c4{border-left-color:var(--cr)}
+.ph h3{font-family:'DM Serif Display',serif;font-size:19px;color:var(--nv);margin-bottom:3px}
+.ph p{color:var(--tm);font-size:12px}
+.pb{background:var(--cw);border-radius:var(--r);padding:20px;margin-bottom:16px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd);font-size:13px;line-height:1.8}
+.pb h4{font-family:'DM Serif Display',serif;font-size:15px;margin-bottom:8px;color:var(--nv)}
+.pb.scroll{max-height:300px;overflow-y:auto}
+.inbox{background:#f0f0ea;border:1px solid #d0cfc8;border-radius:8px;padding:16px;margin:10px 0;font-size:13px;line-height:1.7;font-style:italic;color:#333}
+.inbox strong{font-style:normal}
+.qc{background:var(--cw);border-radius:var(--r);padding:18px 22px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd)}
+.qn{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--bl);font-weight:500;margin-bottom:5px;text-transform:uppercase;letter-spacing:1px}
+.qt{font-size:13px;font-weight:500;margin-bottom:12px}
+.ol{display:flex;flex-direction:column;gap:6px}
+.ob{display:flex;align-items:center;gap:9px;padding:9px 12px;border:2px solid var(--bd);border-radius:var(--rs);background:var(--bg);cursor:pointer;transition:.25s;font-size:12px;text-align:left}
+.ob:hover{border-color:var(--bl);background:rgba(74,144,217,.05)}
+.ob.se{border-color:var(--bl);background:rgba(74,144,217,.08);font-weight:500}
+.ob.co{border-color:var(--ok);background:rgba(46,205,111,.08)}
+.ob.wr{border-color:var(--er);background:rgba(232,92,92,.08)}
+.olet{width:24px;height:24px;border-radius:50%;background:var(--cw);border:2px solid var(--bd);display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;flex-shrink:0;transition:.25s}
+.ob.se .olet{background:var(--bl);border-color:var(--bl);color:#fff}
+.ob.co .olet{background:var(--ok);border-color:var(--ok);color:#fff}
+.ob.wr .olet{background:var(--er);border-color:var(--er);color:#fff}
+.eb{background:rgba(74,144,217,.06);border:1px solid rgba(74,144,217,.15);border-radius:var(--rs);padding:10px 14px;margin-top:8px;font-size:12px;color:var(--tm)}
+.eb strong{color:var(--bl)}
+.ap{background:linear-gradient(135deg,rgba(46,205,167,.06),rgba(74,144,217,.06));border:1px solid rgba(46,205,167,.2);border-radius:var(--r);padding:14px 18px;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.plb{width:42px;height:42px;border-radius:50%;background:var(--tl);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.3s;flex-shrink:0}
+.plb:hover{transform:scale(1.08)}.plb.pg{background:var(--cr)}.plb:disabled{opacity:.4;cursor:not-allowed;transform:none!important}
+.plb svg{width:16px;height:16px;fill:#fff}
+.ai{flex:1}.alab{font-size:10px;color:var(--tlt);text-transform:uppercase;letter-spacing:1px}.atit{font-size:12px;font-weight:600}
+.awv{height:24px;display:flex;align-items:center;gap:2px;margin-top:3px}
+.awv span{width:3px;background:var(--tl);border-radius:2px;opacity:.4}
+.awv.pg span{animation:wv .8s ease-in-out infinite alternate}
+.awv span:nth-child(2){animation-delay:.1s}.awv span:nth-child(3){animation-delay:.2s}.awv span:nth-child(4){animation-delay:.3s}
+@keyframes wv{from{height:5px}to{height:20px}}
+.lcnt{font-size:9px;color:var(--tlt);margin-top:2px}
+.spb{background:linear-gradient(135deg,rgba(212,168,67,.08),rgba(212,168,67,.02));border:1px solid rgba(212,168,67,.2);border-radius:var(--r);padding:22px;text-align:center;margin-bottom:14px}
+.spb h4{font-family:'DM Serif Display',serif;font-size:16px;color:var(--nv);margin-bottom:4px}
+.stm{display:inline-flex;align-items:center;gap:5px;background:rgba(212,168,67,.12);padding:6px 14px;border-radius:20px;font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--gd);margin:8px 0}
+.stm.rc{background:rgba(232,92,92,.12);color:var(--cr);animation:pu 1s infinite}
+.rb{display:inline-flex;align-items:center;gap:7px;background:var(--cr);color:#fff;padding:9px 20px;border-radius:24px;border:none;font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;cursor:pointer;transition:.3s;margin-top:5px}
+.rb:hover{transform:scale(1.04)}
+.bl{text-align:left;max-width:440px;margin:8px auto 0;list-style:none}.bl li{padding:2px 0 2px 16px;font-size:12px;color:var(--tm);position:relative}.bl li::before{content:'\2022';position:absolute;left:2px;color:var(--gd);font-weight:700}
+.mi{display:flex;align-items:center;gap:9px;padding:9px 12px;background:var(--bg);border:1px solid var(--bd);border-radius:var(--rs);margin-bottom:7px;flex-wrap:wrap}
+.mlab{font-weight:600;font-size:12px;color:var(--nv);min-width:28px}
+.msel{padding:6px 9px;border:2px solid var(--bd);border-radius:6px;font-family:'Source Sans 3',sans-serif;font-size:12px;background:#fff;cursor:pointer;outline:none}
+.msel:focus{border-color:var(--bl)}.msel.co{border-color:var(--ok);background:rgba(46,205,111,.06)}.msel.wr{border-color:var(--er);background:rgba(232,92,92,.06)}
+.wta{width:100%;min-height:180px;padding:14px;border:2px solid var(--bd);border-radius:var(--rs);font-family:'Source Sans 3',sans-serif;font-size:13px;line-height:1.7;background:var(--cw);resize:vertical;outline:none;transition:border-color .3s}
+.wta:focus{border-color:var(--bl)}
+.wcnt{text-align:right;font-size:11px;color:var(--tlt);margin-top:5px;font-family:'JetBrains Mono',monospace}
+.nf{display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding-top:18px;border-top:1px solid var(--bd);gap:10px;flex-wrap:wrap}
+.bp{display:inline-flex;align-items:center;gap:7px;background:var(--nv);color:#fff;padding:11px 26px;border-radius:var(--rs);border:none;font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;cursor:pointer;transition:.3s}
+.bp:hover{background:#001333;transform:translateY(-1px)}
+.bs{display:inline-flex;align-items:center;gap:7px;background:0 0;color:var(--nv);padding:9px 18px;border-radius:var(--rs);border:2px solid var(--bd);font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;cursor:pointer;transition:.3s}
+.bs:hover{border-color:var(--nv)}
+.rh{background:linear-gradient(135deg,var(--nv),#0a3060);border-radius:var(--r);padding:36px 22px;text-align:center;color:#fff;margin-bottom:22px}
+.rh h2{font-family:'DM Serif Display',serif;font-size:26px;margin-bottom:5px}
+.scr{width:100px;height:100px;border-radius:50%;background:rgba(255,255,255,.1);border:4px solid var(--gd);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:16px auto}
+.scr .sn{font-family:'DM Serif Display',serif;font-size:30px}.scr .slb{font-size:10px;opacity:.7;text-transform:uppercase;letter-spacing:1px}
+.rg{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:22px}
+.rcd{background:var(--cw);border-radius:var(--r);padding:16px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd)}
+.rcd h4{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--tlt);margin-bottom:5px}
+.rcd .rsco{font-family:'DM Serif Display',serif;font-size:22px;color:var(--nv)}
+.rbr{height:4px;background:#EDE8E0;border-radius:3px;margin-top:8px;overflow:hidden}.rbf{height:100%;border-radius:3px;transition:width 1s}
+.matg{display:inline-flex;align-items:center;gap:6px;background:rgba(46,205,167,.1);color:var(--tl);padding:7px 16px;border-radius:20px;border:1px solid rgba(46,205,167,.2);font-size:12px;font-weight:600;cursor:pointer;transition:.3s;margin-top:10px}
+.matg:hover{background:rgba(46,205,167,.2)}
+.mabx{background:rgba(46,205,167,.05);border:1px solid rgba(46,205,167,.2);border-radius:var(--r);padding:18px;margin-top:12px}
+.mabx h4{font-size:13px;font-weight:600;color:var(--tl);margin-bottom:8px}
+.mabx div{font-size:13px;color:var(--tm);line-height:1.7;white-space:pre-line}
+.tips{background:var(--cw);border-radius:var(--r);padding:16px;border:1px solid var(--bd);margin-top:12px}
+.tips h4{font-size:12px;font-weight:600;color:var(--nv);margin-bottom:6px}
+.tips ul{list-style:none}.tips ul li{padding:2px 0 2px 14px;font-size:12px;color:var(--tm);position:relative}.tips ul li::before{content:'\2713';position:absolute;left:0;color:var(--tl);font-weight:700}
+.prompt-box{background:#f5f3ed;border:1px solid #d8d5cc;border-radius:var(--r);padding:20px;margin:12px 0;font-size:13px;line-height:1.8}
+.prompt-box .from-line{font-weight:600;margin-bottom:4px;font-size:12px;color:var(--nv)}
+.prompt-box .note{color:var(--gd);font-weight:600;font-style:italic;font-size:13px;margin:4px 0}
+@media(max-width:640px){.rg{grid-template-columns:1fr}.ht{padding:8px 12px}.mn{padding:0 12px}.mc{padding:14px 10px 60px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+"use strict";
+
+/* ═══ BEEP SOUND ═══ */
+var BEEP={
+  ctx:null,
+  play:function(freq,dur,cb){
+    try{
+      if(!this.ctx)this.ctx=new(window.AudioContext||window.webkitAudioContext)();
+      var o=this.ctx.createOscillator(),g=this.ctx.createGain();
+      o.connect(g);g.connect(this.ctx.destination);
+      o.frequency.value=freq||880;o.type="sine";
+      g.gain.setValueAtTime(0.3,this.ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.01,this.ctx.currentTime+(dur||0.3));
+      o.start();o.stop(this.ctx.currentTime+(dur||0.3));
+      o.onended=function(){if(cb)cb();};
+    }catch(e){if(cb)setTimeout(cb,400);}
+  }
+};
+
+/* ═══ AUDIO RECORDER — single persistent mic stream ═══ */
+var REC={
+  stream:null, mr:null, chunks:[], recording:false, store:{}, curKey:null, ready:false,
+  /* Call once on page load — gets mic permission and keeps stream alive */
+  init:function(){
+    var s=this;
+    if(s.ready)return;
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)return;
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      s.stream=stream;s.ready=true;
+    }).catch(function(){s.ready=false;});
+  },
+  start:function(key,onReady){
+    var s=this;
+    if(s.recording){if(onReady)onReady(false);return;}
+    s.chunks=[];s.curKey=key||"_default";
+    if(!s.ready||!s.stream||!s.stream.active){
+      /* Stream lost — try to get it back once */
+      if(!navigator.mediaDevices)return;
+      navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+        s.stream=stream;s.ready=true;
+        s._rec(onReady);
+      }).catch(function(){if(onReady)onReady(false);});
+      return;
+    }
+    s._rec(onReady);
+  },
+  _rec:function(onReady){
+    var s=this;
+    try{
+      if(s.mr&&s.mr.state!=="inactive"){try{s.mr.stop();}catch(e){}}
+      s.mr=new MediaRecorder(s.stream);
+      s.mr.ondataavailable=function(e){if(e.data&&e.data.size>0)s.chunks.push(e.data);};
+      s.mr.onstop=function(){
+        if(s.chunks.length>0){
+          var blob=new Blob(s.chunks,{type:"audio/webm"});
+          s.store[s.curKey]=URL.createObjectURL(blob);
+        }
+        s.recording=false;
+      };
+      s.mr.start();
+      s.recording=true;
+      if(onReady)onReady(true);
+    }catch(e){
+      s.recording=false;
+      if(onReady)onReady(false);
+    }
+  },
+  stop:function(){
+    this.recording=false;
+    if(this.mr&&this.mr.state==="recording"){try{this.mr.stop();}catch(e){}}
+  },
+  has:function(key){return!!this.store[key||"_default"];},
+  get:function(key){return this.store[key||"_default"]||null;}
+};
+
+var TTS = {
+  sy: window.speechSynthesis, vcF: null, vcM: null, active: false,
+  queue: [], qIdx: 0, playCount: 0, resumeTimer: null,
+  load: function(){
+    var s=this;
+    var fn=function(){
+      var v=s.sy.getVoices();
+      var gbV=v.filter(function(x){return x.lang==="en-GB";});
+      var enV=v.filter(function(x){return x.lang.indexOf("en")===0;});
+      var pool=gbV.length>=2?gbV:enV;
+      var fN=["Google UK English Female","Microsoft Hazel Online","Hazel","Microsoft Libby Online","Libby","Samantha","Karen","Moira","Fiona","Victoria","Zira","Jenny","Female"];
+      var mN=["Google UK English Male","Microsoft Ryan Online","Ryan","Microsoft George Online","George","Daniel","James","David","Oliver","Thomas","Male"];
+      s.vcF=null;s.vcM=null;
+      for(var i=0;i<fN.length&&!s.vcF;i++){var nm=fN[i];s.vcF=pool.find(function(x){return x.name.indexOf(nm)>-1;});}
+      for(var i=0;i<mN.length&&!s.vcM;i++){var nm=mN[i];s.vcM=pool.find(function(x){return x.name.indexOf(nm)>-1;});}
+      if(!s.vcF&&pool.length>0)s.vcF=pool[0];
+      if(!s.vcM&&pool.length>1)s.vcM=pool[1];
+      else if(!s.vcM)s.vcM=s.vcF;
+    };
+    fn();
+    if(s.sy.onvoiceschanged!==undefined)s.sy.onvoiceschanged=fn;
+    setTimeout(fn,300);setTimeout(fn,1000);setTimeout(fn,2500);
+  },
+  /* Split text into individual sentences — short utterances prevent Chrome cutoff */
+  splitSents: function(t){
+    var sents=t.match(/[^.!?]+[.!?]+/g);
+    if(!sents)return[t];
+    var out=[];
+    for(var i=0;i<sents.length;i++){
+      var s=sents[i].trim();
+      if(s)out.push(s);
+    }
+    return out.length?out:[t];
+  },
+  /* Parse dialogue — each speaker turn split into sentence pairs, same voice */
+  parseDialogue: function(t){
+    var segs=[];var s=this;
+    var parts=t.split(/(Woman:|Man:|Female:|Male:|Lecturer:|Student:|Shop assistant:|Receptionist:|Manager:|Announcer:)/i);
+    var role="narrator";
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i].trim();if(!p)continue;
+      var low=p.toLowerCase().replace(/[: ]/g,"");
+      if(low==="woman"||low==="female"||low==="shopassistant"||low==="student"||low==="receptionist"||low==="announcer"){role="woman";}
+      else if(low==="man"||low==="male"||low==="lecturer"||low==="manager"){role="man";}
+      else{
+        /* Split each turn into sentence pairs — prevents Chrome cutoff on long turns */
+        var chunks=s.splitSents(p);
+        for(var j=0;j<chunks.length;j++){segs.push({role:role,text:chunks[j]});}
+      }
+    }
+    if(segs.length===0)segs.push({role:"narrator",text:t});
+    return segs;
+  },
+  splitMono: function(t){
+    return this.splitSents(t);
+  },
+  /* Build utterances and push them ALL into Chrome's native queue at once.
+     Chrome handles the sequencing internally — no setTimeout gaps, no manual management.
+     Only the LAST utterance gets the callback. */
+  say: function(t,cb){
+    this.stop();
+    var s=this;s.active=true;
+    var isDlg=/Woman:|Man:|Female:|Male:|Lecturer:|Student:|Receptionist:|Manager:/i.test(t);
+    var segs;
+    if(!isDlg){
+      segs=s.splitMono(t).map(function(c){return{role:"narrator",text:c};});
+    }else{
+      segs=s.parseDialogue(t);
+    }
+    s.qIdx=0;s.queue=segs;s._cb=cb;
+    /* Chrome resume hack + stuck detection every 200ms */
+    s.resumeTimer=setInterval(function(){
+      if(!s.active)return;
+      if(s.sy.paused){s.sy.resume();}
+      /* Stuck detection: if not speaking, not paused, not pending — something died */
+      if(!s.sy.speaking&&!s.sy.paused&&!s.sy.pending&&s.active){
+        s.active=false;s.cleanup();if(s._cb)s._cb();
+      }
+    },200);
+    /* Queue ALL utterances into speechSynthesis at once */
+    for(var i=0;i<segs.length;i++){
+      var seg=segs[i];
+      var u=new SpeechSynthesisUtterance(seg.text);
+      if(seg.role==="woman"){
+        if(s.vcF)u.voice=s.vcF;
+        u.pitch=1.1;u.rate=1.08;
+      }else if(seg.role==="man"){
+        if(s.vcM)u.voice=s.vcM;
+        u.pitch=0.85;u.rate=1.05;
+      }else{
+        if(s.vcF)u.voice=s.vcF;
+        u.pitch=1.0;u.rate=1.05;
+      }
+      if(i===segs.length-1){
+        u.onend=function(){s.active=false;s.cleanup();if(cb)cb();};
+        u.onerror=function(){s.active=false;s.cleanup();if(cb)cb();};
+      }
+      s.sy.speak(u);
+    }
+  },
+  cleanup: function(){
+    clearInterval(this.resumeTimer);this.resumeTimer=null;
+  },
+  say2x: function(t,cb){
+    var s=this;var count=0;
+    var doPlay=function(){
+      count++;
+      s.sy.cancel();
+      s.say(t,function(){
+        if(count<2){setTimeout(function(){doPlay();},1200);}
+        else{if(cb)cb();}
+      });
+    };
+    doPlay();
+  },
+  stop: function(){
+    this.sy.cancel();this.active=false;
+    this.queue=[];this.qIdx=0;
+    this.cleanup();
+  }
+};
+TTS.load();
+/* Request mic permission early so it is ready when needed */
+REC.init();
+
+/* ═══ SPEECH RECOGNITION ═══ */
+var SR={
+  supported:!!(window.SpeechRecognition||window.webkitSpeechRecognition),
+  rec:null,active:false,text:"",timer:null,secs:0,
+  start:function(cb){
+    if(!this.supported)return;
+    var C=window.SpeechRecognition||window.webkitSpeechRecognition;
+    this.rec=new C();this.rec.continuous=true;this.rec.interimResults=true;this.rec.lang="en-GB";
+    this.text="";this.secs=0;this.active=true;var s=this;
+    this.rec.onresult=function(e){var f="",it="";for(var i=e.resultIndex;i<e.results.length;i++){if(e.results[i].isFinal)f+=e.results[i][0].transcript+" ";else it+=e.results[i][0].transcript;}s.text=f+it;if(cb)cb(s.text);};
+    this.rec.onerror=function(){s.active=false;};
+    this.rec.onend=function(){if(s.active)try{s.rec.start();}catch(e){}};
+    try{this.rec.start();this.timer=setInterval(function(){s.secs++;},1000);}catch(e){this.active=false;}
+  },
+  stop:function(){this.active=false;if(this.rec)try{this.rec.stop();}catch(e){}clearInterval(this.timer);},
+  ft:function(){return String(Math.floor(this.secs/60)).padStart(2,"0")+":"+String(this.secs%60).padStart(2,"0");}
+};
+
+/* ════════ EXAM DATA ════════ */
+var DATA = {
+speaking: {t:"Speaking",tm:15,parts:[
+  {id:"s1",tt:"\uD83C\uDFA4 Part 1 \u2014 Interview",ins:"Answer 8 questions. 10s for Q1\u20132, 20s for Q3\u20138. \uD83D\uDD0A Listen then speak!",qs:[
+    {q:"What is your full name?",t:10},{q:"Where are you from?",t:10},
+    {q:"What do you do to stay healthy?",t:20},{q:"Tell me about a sport or physical activity you enjoy.",t:20},
+    {q:"Do you think technology has made people less active? Why?",t:20},{q:"How has your daily routine changed because of smartphones?",t:20},
+    {q:"Describe a time when technology helped you solve a problem.",t:20},{q:"What health advice would you give to a teenager today?",t:20}],
+    model:"Q3: I try to stay healthy by walking at least thirty minutes every day and eating plenty of fruit and vegetables. I also drink two litres of water and try to get eight hours of sleep. I believe consistency is more important than intensity.\nQ5: I think technology has made some people less active because they spend hours on social media and streaming services. However, fitness apps and smartwatches have also motivated many people to exercise more. It depends on how you use technology."},
+  {id:"s2",tt:"\uD83D\uDCF1 Part 2 \u2014 Voicemail 1",ins:"Leave a voicemail. 20s prep, 40s speak. \uD83C\uDFA4",
+    sc:"You recently joined a new gym but you have been unhappy with some aspects of the service. Leave a voicemail for the gym manager.",
+    bul:["Say who you are and when you joined","Explain what the problems are","Suggest what they could do to improve"],pr:20,sk:40,
+    model:"Hello, my name is Sedat Coskun and I joined Riverside Fitness about three weeks ago. I am calling because I have experienced a couple of issues that I think you should know about. First, the changing rooms are often not cleaned properly, especially during peak hours in the evening. Second, two of the treadmills on the first floor have been out of order since I joined and nobody seems to be fixing them. I would suggest more frequent cleaning and perhaps a maintenance schedule that is visible to members. I enjoy the gym overall and hope these small improvements can be made. Thank you."},
+  {id:"s3",tt:"\uD83D\uDCF1 Part 2 \u2014 Voicemail 2",ins:"Listen to the voicemail, then reply. 20s prep, 40s speak. \uD83C\uDFA4",
+    au:"Hi, it is your friend Alex. I have decided to do a charity marathon in September and I am looking for people to join my team. The marathon is ten kilometres through the city centre. We would need to start training soon, maybe three times a week. There is an entry fee of twenty-five pounds which goes straight to the children's hospital. Do you fancy joining? Let me know what you think, and if the training schedule works for you.",
+    bul:["Say whether you want to join and why","Ask about the training plan","Mention any concerns"],pr:20,sk:40,
+    model:"Hey Alex, that sounds like a fantastic idea. I would love to join your team. Running for a children's hospital is a wonderful cause. I have a couple of questions though. What days are you thinking for training? I work late on Wednesdays so that would not suit me. Also, is there a minimum fitness level required or can complete beginners join too? My only concern is the entry fee deadline. When is the last day to register? I want to make sure I do not miss it. Count me in and let me know the details."},
+  {id:"s4",tt:"\uD83C\uDFA4 Part 3 \u2014 Talk",ins:"Choose 2 of the 4 topics. Talk about the advantages and disadvantages. 30s prep, 60s speak.",
+    tp:"Your English class is discussing ways to improve mental health.",opts:["Regular exercise","Meditation and mindfulness","Spending time in nature","Limiting screen time"],pr:30,sk:60,
+    model:"I would choose regular exercise and limiting screen time. Exercise is widely recognised as one of the best ways to improve mental health. It releases endorphins which boost your mood and reduces anxiety. However, some people find it hard to start exercising when they are already feeling low, so motivation can be a barrier. Limiting screen time is also beneficial because excessive social media use has been linked to feelings of inadequacy and loneliness. On the other hand, technology also connects people and provides access to mental health resources. The key is finding a healthy balance rather than cutting out screens entirely."},
+  {id:"s5",tt:"\u2753 Part 4 \u2014 Follow-up Questions",ins:"Answer 6 questions about your talk. 30s each. \uD83C\uDFA4",qs:[
+    {q:"Do you think schools should teach students about mental health?",t:30},
+    {q:"Why do you think stress has increased in modern life?",t:30},
+    {q:"What role does social media play in people's mental health?",t:30},
+    {q:"Do you think working from home is good or bad for mental health?",t:30},
+    {q:"How can employers support their workers' wellbeing?",t:30},
+    {q:"What is more important: physical health or mental health?",t:30}],
+    model:"Q3: Social media can be both positive and negative for mental health. On one hand, it helps people stay connected and find support communities. On the other hand, constant comparison with others and cyberbullying can be very damaging, especially for young people.\nQ6: I think physical and mental health are equally important because they are closely connected. If you are physically unwell, it affects your mood. If you are stressed or anxious, it can lead to physical symptoms like headaches. You need to look after both."}
+]},
+listening: {t:"Listening",tm:30,parts:[
+  {id:"l1",tt:"\uD83C\uDFA7 Part 1 \u2014 Listen & Choose Picture",ins:"\uD83D\uDD0A Listen and choose the correct picture (A, B, or C).",its:[
+    {au:"Woman: I need to book a fitness class for tomorrow evening. What is available? Man: Well, we have got yoga at six, spinning at six thirty, and a boxing class at seven. Woman: Yoga sounds relaxing but I really want something more intense. I have been sitting at a desk all day. Man: Spinning is great for that. Very high energy. Woman: I would love to but I have a bad knee and the doctor said no cycling. Man: Then boxing would be perfect. It is a full-body workout and easy on the knees. Woman: Brilliant, sign me up for boxing then.",q:"1. Which class will the woman book?",o:["A) \uD83E\uDDD8 Yoga","B) \uD83D\uDEB4 Spinning","C) \uD83E\uDD4A Boxing"],c:2,e:"All three discussed. Yoga too relaxing. Spinning bad for her knee. Boxing is intense and knee-friendly.",pics:"\uD83E\uDDD8|\uD83D\uDEB4|\uD83E\uDD4A"},
+    {au:"Man: I am thinking of getting a new phone. The Samsung looks amazing and has a brilliant camera. Woman: What about the iPhone? Everyone seems to love those. Man: They are nice but honestly way over my budget this month. The Pixel is more affordable. Woman: Does the Pixel have a good camera too? Man: Actually it is supposed to have the best camera of all three. And it is two hundred pounds cheaper than the Samsung. Woman: Then why not get the Pixel? Man: You know what, you are right. The camera is what matters most to me.",q:"2. Which phone will the man choose?",o:["A) \uD83D\uDCF1 Samsung","B) \uD83C\uDF4E iPhone","C) \uD83D\uDCF2 Google Pixel"],c:2,e:"All three discussed. Samsung great camera but expensive. iPhone over budget. Pixel best camera and cheapest.",pics:"\uD83D\uDCF1|\uD83C\uDF4E|\uD83D\uDCF2"},
+    {au:"Woman: What should we get Mum for her birthday? She mentioned she would like a new cookbook. Man: True, but she already has about fifty cookbooks. How about a kitchen gadget? That new air fryer is supposed to be amazing. Woman: An air fryer costs about eighty pounds though. That is more than we agreed to spend. Man: Good point. What about a nice set of cooking utensils? There is a beautiful wooden set at the shop on the corner for about thirty-five pounds. Woman: Oh, she would absolutely love that. And we can add a card and some flowers. Man: Perfect.",q:"3. What will they buy their mother?",o:["A) \uD83D\uDCD6 A cookbook","B) \uD83C\uDF73 An air fryer","C) \uD83E\uDD44 Cooking utensils"],c:2,e:"All three discussed. Already has too many cookbooks. Air fryer over budget. Wooden utensils affordable and she would love them.",pics:"\uD83D\uDCD6|\uD83C\uDF73|\uD83E\uDD44"},
+    {au:"Man: How are you getting to the conference tomorrow? I was thinking of driving. Woman: Driving would be quickest but the parking near the venue is horrendous. Last time I circled for twenty minutes. Man: What about the bus? There is a direct service from the station. Woman: The bus takes over an hour though, and I do not want to arrive stressed. Man: Fair point. Actually, why do we not share a taxi? If we split the cost it would only be about fifteen pounds each. Woman: That is a great idea. No parking stress and door to door. Man: I will book one for eight fifteen.",q:"4. How will they get to the conference?",o:["A) \uD83D\uDE97 By car","B) \uD83D\uDE8C By bus","C) \uD83D\uDE95 By taxi"],c:2,e:"All three discussed. Driving has parking problems. Bus takes too long. Taxi is convenient and affordable when shared.",pics:"\uD83D\uDE97|\uD83D\uDE8C|\uD83D\uDE95"},
+    {au:"Woman: I need to find a new way to exercise. Running is getting boring. Man: Have you tried swimming? The pool has early morning sessions. Woman: I am not a confident swimmer actually. It makes me a bit nervous. Man: What about cycling? You could ride to work. Woman: I did think about that but the traffic on my route is really dangerous. There is no cycle lane at all. Man: Then how about joining a dance class? My sister goes on Tuesday evenings and absolutely loves it. It is great exercise and really fun. Woman: Dancing! I have not thought of that. That sounds perfect actually.",q:"5. What will the woman try?",o:["A) \uD83C\uDFCA Swimming","B) \uD83D\uDEB2 Cycling","C) \uD83D\uDC83 Dancing"],c:2,e:"All three discussed. Swimming makes her nervous. Cycling route too dangerous. Dancing is fun and great exercise.",pics:"\uD83C\uDFCA|\uD83D\uDEB2|\uD83D\uDC83"}
+  ]},
+  {id:"l2",tt:"\uD83D\uDCDD Part 2 \u2014 Monologue (Note Completion)",ins:"\uD83C\uDFA7 Listen to a doctor giving advice about sleep hygiene at a community health talk. Choose A, B, or C.",
+    au:"Good evening everyone, and thank you for coming to this week's health talk. My name is Doctor Sarah Mitchell and tonight I want to talk about something we all do but many of us do not do well, and that is sleep. Now, most adults need between seven and nine hours of sleep per night, but research suggests that almost a third of adults in this country regularly get less than six. The most common cause of poor sleep in my experience is not a medical condition. It is our habits. Specifically, screen use before bed. The blue light from phones and tablets suppresses melatonin production, the hormone that makes you feel sleepy. I recommend putting all screens away at least one hour before you plan to sleep. Many people believe that alcohol helps them sleep. While it is true that a glass of wine can make you feel drowsy, alcohol actually disrupts the deeper stages of sleep, meaning you wake up feeling less rested even if you slept for eight hours. The bedroom environment is also crucial. The ideal sleeping temperature is between sixteen and eighteen degrees Celsius. Any warmer and your body struggles to cool down enough to enter deep sleep. Blackout curtains can also make a significant difference, especially in summer when it stays light until late. One final tip. If you have been lying in bed for more than twenty minutes and cannot fall asleep, get up. Go to another room, read a book or do something calm, and return to bed only when you feel sleepy again. Lying awake in bed trains your brain to associate bed with wakefulness, which makes the problem worse over time. Thank you. I am happy to take questions.",
+    qs:[
+      {q:"The most common cause of poor sleep is:",o:["A) a medical condition","B) unhealthy habits \uD83D\uDCF1","C) stress at work"],c:1,e:"Doctor says it is our habits, specifically screen use before bed."},
+      {q:"Alcohol before bed:",o:["A) helps you sleep more deeply","B) has no effect on sleep quality","C) disrupts deep sleep stages \uD83C\uDF77"],c:2,e:"Alcohol makes you drowsy but disrupts deeper stages. You wake less rested."},
+      {q:"The ideal bedroom temperature is:",o:["A) 16\u201318\u00B0C \uD83C\uDF21\uFE0F","B) 19\u201321\u00B0C","C) 22\u201324\u00B0C"],c:0,e:"Sixteen to eighteen degrees. Warmer makes it harder to enter deep sleep."},
+      {q:"If you cannot sleep after twenty minutes you should:",o:["A) take sleeping medication","B) stay in bed and relax","C) get up and do something calm \uD83D\uDCDA"],c:2,e:"Get up, go to another room, do something calm. Lying awake trains the brain wrongly."},
+      {q:"Blue light from screens affects sleep by:",o:["A) causing eye strain that prevents sleep","B) reducing melatonin production \uD83D\uDD35","C) increasing body temperature"],c:1,e:"Blue light suppresses melatonin, the hormone that makes you sleepy."}
+    ]},
+  {id:"l3",tt:"\uD83D\uDC6B Part 3 \u2014 Matching Opinions",ins:"\uD83C\uDFA7 Listen to a man and a woman discussing smart home technology. Match the opinions.",
+    au:"Woman: Have you seen those new smart home systems? My neighbour has just had one installed and she is absolutely raving about it. Man: Yes, I have been reading about them actually. The idea of controlling your heating, lights, and security from your phone is quite appealing. I have to admit. Woman: Completely. And apparently it can save you quite a bit on energy bills. Her system learns when the house is empty and turns the heating down automatically. She said her gas bill dropped by about twenty per cent last winter. Man: That is impressive. I think the energy saving aspect is genuinely useful. My concern though is privacy. These devices are always listening, always collecting data. I do not like the idea of a company knowing when I am home, what rooms I am in, what I say to my family. Woman: I understand that worry, but I think people exaggerate the risk. These companies have strict data policies. And honestly, our phones already track everything anyway. Man: That is exactly the attitude that worries me. Just because we have already given away some privacy does not mean we should give away more. Woman: Fair enough. What about the convenience factor though? Being able to check your security cameras from anywhere, lock the door remotely, turn on lights before you get home. Man: I will give you that. The security features are probably the strongest selling point. I locked myself out twice last month. A smart lock would have saved me a fortune in locksmith fees. Woman: Ha! There you go. And the voice assistants are getting incredibly good. You can ask them to play music, set timers, read the news. Man: True, but my mother got one for Christmas and she says it misunderstands her about half the time. She asked it to play classical music and it ordered a pizza. Woman: Oh no! That is funny though. I suppose the technology still has some way to go. Man: Exactly. I think in five years these systems will be standard in every new house. But right now, I am not quite ready to make my home that smart. Woman: I am actually considering getting one installed next month. The energy savings alone would pay for it within two years.",
+    its:[
+      {s:"1. Smart home technology can significantly reduce energy costs.",c:"both"},
+      {s:"2. Privacy concerns about smart devices are exaggerated.",c:"woman"},
+      {s:"3. Security features are the strongest benefit.",c:"man"},
+      {s:"4. Voice assistants still have reliability problems.",c:"man"},
+      {s:"5. Smart home systems will become standard in new houses.",c:"both"},
+      {s:"6. Is planning to get a smart home system soon.",c:"woman"}
+    ]},
+  {id:"l4",tt:"\uD83C\uDFA7 Part 4 \u2014 Short Extracts (MCQ)",ins:"\uD83D\uDD0A Listen and choose A, B, or C.",its:[
+    {au:"Woman: I have started doing this thing where I leave my phone in another room when I go to bed. It has only been two weeks but the difference is incredible. Man: Really? I could never do that. What if someone calls you with an emergency? Woman: I thought the same at first. But honestly, how often does that actually happen? In twenty years, I have never had a genuine middle of the night emergency call. Man: That is true. So what difference has it made? Woman: Well, I fall asleep much faster because I am not scrolling through social media. And I wake up feeling properly rested instead of groggy. But the biggest change is my mornings. Instead of immediately checking emails and news, I actually have a calm start to the day. I read for fifteen minutes, have breakfast without distraction. Man: That does sound appealing. But I use my phone as an alarm clock. Woman: Buy a five pound alarm clock. Seriously, it changed my life.",q:"What has been the biggest change for the woman?",o:["A) She falls asleep faster","B) Her mornings are calmer and more peaceful \uD83C\uDF05","C) She no longer feels groggy"],c:1,e:"She says the BIGGEST change is her mornings. Calm start, reading, breakfast without distraction. Falling asleep faster and less grogginess are also benefits but not the biggest."},
+    {au:"Man: You know that new fitness tracker I bought? The one that monitors your heart rate and sleep patterns? Woman: Yes, the expensive one. How is it working out? Man: Well, the data is fascinating. I can see exactly how many steps I take, how long I sleep, what my resting heart rate is. It has really opened my eyes. Woman: That sounds useful. So are you actually healthier since you started wearing it? Man: That is the thing. I am not sure I am. I have become a bit obsessed with the numbers. Yesterday I went for an extra walk at eleven at night just to hit my step target. And I keep waking up to check my sleep score, which obviously makes my sleep worse. Woman: That sounds counterproductive. Man: It really is. I think I have turned health into a competition with myself. The tracker was supposed to make me healthier but instead it has made me more anxious. I might go back to just listening to my body. Woman: That is probably wise.",q:"What is the man's main problem with the fitness tracker?",o:["A) The tracker gives inaccurate data","B) It has made him anxious rather than healthier \uD83D\uDE13","C) It was too expensive for what it offers"],c:1,e:"Data is fascinating and accurate. Price is not the issue. The problem is obsession with numbers making him anxious and counterproductive."},
+    {au:"Woman: I have been trying to convince my parents to get a robot vacuum cleaner. They are both in their seventies and the hoovering is getting difficult for them. Man: Those things are amazing. My wife and I have had one for about a year now. Woman: Do they actually work well? I have heard mixed reviews. Man: Honestly, they are not perfect. It cannot do stairs, obviously, and it sometimes gets stuck under furniture. But for flat surfaces like the kitchen and living room, it is brilliant. We run it every day while we are at work. Woman: What about the cost? My parents are on a pension. Man: You can get a decent one for about two hundred pounds now. When you consider they used to pay someone forty pounds a week to help with cleaning, it pays for itself in five weeks. Woman: That is a really good point actually. I think the independence factor is what matters most to them. They do not want to rely on anyone else. Man: Then it is perfect for them. It is easy to set up and you can even control it with a phone app.",q:"Why does the woman want to buy the vacuum for her parents?",o:["A) To save them money on cleaning \uD83D\uDCB0","B) Because they love new technology","C) To help them stay independent \uD83E\uDDD3"],c:2,e:"Cost saving is mentioned but the woman says independence matters MOST. They do not want to rely on anyone else."},
+    {au:"Man: Did you watch that documentary about screen addiction last night? It was absolutely shocking. Woman: No, I missed it. What was it about? Man: Basically how social media companies deliberately design their apps to be as addictive as possible. They use the same psychological tricks as slot machines. The likes, the notifications, the infinite scroll. It is all designed to keep you looking at your screen. Woman: That does not surprise me at all. I have noticed my daughter cannot put her phone down for more than five minutes. Man: The really worrying part was about children. They said teenagers who spend more than three hours a day on social media are twice as likely to report poor mental health. And the average teenager now spends four and a half hours. Woman: That is terrifying. Do you think we should ban children from social media? Man: The documentary suggested a minimum age of sixteen, which I think is reasonable. But honestly, I think the bigger issue is educating children about how these apps manipulate them. If they understand the tricks, they can resist them better. Woman: I agree. Knowledge is more powerful than prohibition.",q:"What solution does the man prefer for protecting children?",o:["A) Banning social media for under-sixteens","B) Educating children about manipulation tactics \uD83C\uDF93","C) Limiting screen time to three hours daily"],c:1,e:"He thinks the minimum age is reasonable BUT says the BIGGER issue is education. Knowledge to resist manipulation is his preferred approach."},
+    {au:"Woman: I finally signed up for that online yoga course. The one that was advertised on the radio. Man: Oh, the one with live classes? How is it? Woman: Well, the teachers are excellent. Really clear instructions and they somehow manage to make you feel like you are in a real studio even though you are in your living room. Man: That sounds good. And I suppose you can do it whenever suits you? Woman: That is actually my one complaint. The live classes are only at set times, seven in the morning or eight in the evening. There are no afternoon sessions at all. Man: Can you watch them back afterwards? Woman: You can, but then you lose the live interaction which is the whole point. The teacher corrects your posture in real time and answers questions. Man: So the timing is the only issue? Woman: The timing and the price, actually. It is forty pounds a month, which is more than my previous gym membership. But the quality is genuinely high and I save on travel time. So overall I think it is worth it. Man: Forty pounds does seem steep for an online class though.",q:"What is the woman's main complaint about the course?",o:["A) The quality of the teaching","B) The limited class schedule \u23F0","C) The lack of real-time interaction"],c:1,e:"Teachers are excellent. Real-time interaction exists in live classes. Her ONE complaint is limited set times with no afternoon sessions."}
+  ]}
+]},
+reading: {t:"Reading",tm:35,parts:[
+  {id:"r1",tt:"\uD83D\uDCF0 Part 1 \u2014 Short Texts",ins:"\uD83D\uDCD6 Read each text and choose A, B, or C.",its:[
+    {tx:'<div class="prompt-box"><div class="from-line">FROM: Greenfield Medical Centre</div><div class="from-line">TO: All Patients</div><br>From 1st March, our online booking system will be the only way to schedule routine appointments. Urgent appointments can still be made by phone. If you need help using the online system, our reception team will be happy to assist during opening hours.</div>',q:"What is changing at the medical centre?",o:["A) Routine appointments must be booked online","B) The centre is no longer accepting phone calls","C) Patients need to pay for online bookings"],c:0,e:"Online booking for routine only. Urgent still by phone. No mention of payment."},
+    {tx:'<div class="prompt-box"><strong>Community Noticeboard</strong><br><br>Volunteers needed for the annual park cleanup this Saturday, 10am\u20131pm. All equipment provided. Free lunch included for all participants. Children welcome if accompanied by an adult. Meet at the main gate of Riverside Park. No booking required \u2014 just turn up!</div>',q:"What does the notice say about the cleanup?",o:["A) Volunteers must bring their own equipment","B) It is a morning event with lunch included","C) Children can participate without adult supervision"],c:1,e:"Equipment provided (not bring own). 10am-1pm with free lunch. Children MUST be accompanied."},
+    {tx:'<div class="prompt-box" style="background:#d4edda;border-color:#b8d4be">Hi Sam, just a quick one \u2014 I spoke to the landlord about the broken boiler. He says the engineer can come on Tuesday morning or Wednesday afternoon. I know you work from home on Tuesdays so that might be easier. Can you confirm? Also he mentioned the rent is going up by fifty pounds from next month. We should probably discuss that. Zoe</div>',q:"Why is Zoe writing to Sam?",o:["A) To ask about the rent increase","B) To arrange a time for the engineer","C) To complain about the landlord"],c:1,e:"Main purpose is confirming when the engineer can come. Rent increase is mentioned separately."},
+    {tx:'<div class="prompt-box"><strong>Healthy Habits App \u2014 New Feature!</strong><br>We are excited to launch our meal planning tool! Create weekly meal plans based on your dietary preferences, get automatic shopping lists, and track your nutritional intake. Available now on the free version. Premium users also get personalised recipes from our team of nutritionists.</div>',q:"What is new about the app?",o:["A) It now offers personalised recipes for all users","B) Users can plan meals and get shopping lists","C) The app has become completely free to download"],c:1,e:"Meal planning with shopping lists is the new feature for everyone. Personalised recipes are premium only."},
+    {tx:'<div class="prompt-box">Tom,<br>I took your bike to the repair shop on Queen Street. They said the front tyre needs replacing and the brakes need adjusting. Total cost is about forty-five pounds. They can have it ready by Thursday if you approve. Let me know and I will give them the go-ahead. The shop closes at five thirty so call before then.<br>Dad</div>',q:"What does Tom need to do?",o:["A) Take his bike to the repair shop himself","B) Decide whether to go ahead with the repairs","C) Pay for the repairs before Thursday"],c:1,e:"Dad already took the bike. Tom needs to approve/confirm so Dad can give the go-ahead. No mention of paying first."},
+    {tx:'<div class="prompt-box" style="background:#d4edda;border-color:#b8d4be">I recently switched from coffee to green tea and I am genuinely surprised by the results. I used to drink four or five coffees a day and by mid-afternoon I would crash completely. Now I have a steady energy level throughout the day. The taste took some getting used to \u2014 I found it quite bitter at first \u2014 but after a week or so I started to enjoy it. My sleep has also improved dramatically.</div>',q:"What was difficult about the switch?",o:["A) The lack of energy throughout the day","B) Getting used to the taste of green tea","C) Finding a good brand of green tea"],c:1,e:"Energy is actually better now. No mention of brands. The taste was bitter at first and took getting used to."}
+  ]},
+  {id:"r2",tt:"\uD83D\uDCDA Part 2 \u2014 Multiple Matching",ins:"\uD83D\uDD0D Read about four fitness classes. Then match each person (1\u20136) to the best class (A\u2013D).",
+    txs:[
+      {l:"A \u2014 HIIT Blast",t:"A thirty-minute high-intensity interval training session. Suitable for intermediate and advanced fitness levels. Expect burpees, sprints, and weightlifting. Not recommended for beginners or those with joint problems. Classes run Monday, Wednesday, and Friday at six thirty in the morning. Towel and water bottle essential."},
+      {l:"B \u2014 Gentle Flow Yoga",t:"A relaxing sixty-minute class focusing on breathing, flexibility, and stress relief. Perfect for all levels including complete beginners. The instructor adapts poses for different abilities. Classes run every weekday evening at seven thirty. Mats are provided. Ideal for anyone wanting to unwind after a long day."},
+      {l:"C \u2014 Aqua Fitness",t:"A fun forty-five-minute workout in the swimming pool. The water supports your joints while providing excellent resistance training. No swimming ability required as exercises are done in shallow water. Classes run Tuesday and Thursday mornings at nine. Popular with older adults and those recovering from injuries."},
+      {l:"D \u2014 Dance Cardio",t:"A high-energy sixty-minute class combining popular dance styles with cardiovascular exercise. No dance experience needed. The emphasis is on fun rather than technique. Suitable for all fitness levels. Classes run Saturday mornings at ten and Wednesday evenings at six. A great social activity with a friendly group atmosphere."}
+    ],
+    qs:[
+      {q:"1. Elena has a knee injury but wants to stay active. She is free on Tuesday mornings.",c:"C",e:"Aqua Fitness supports joints, suitable for injuries, runs Tuesday mornings."},
+      {q:"2. Marco is very fit and wants an intense early morning workout before his office job.",c:"A",e:"HIIT Blast is high-intensity, runs at 6:30am on weekdays, for advanced levels."},
+      {q:"3. Yuki has never exercised before and wants something relaxing after work.",c:"B",e:"Gentle Flow Yoga is for all levels including beginners, weekday evenings, stress relief."},
+      {q:"4. Olivia loves music and wants to meet new people on weekends.",c:"D",e:"Dance Cardio is social with friendly atmosphere, runs Saturday mornings, fun emphasis."},
+      {q:"5. Ahmed is recovering from a back operation and needs low-impact exercise.",c:"C",e:"Aqua Fitness is low-impact, water supports joints, popular with those recovering."},
+      {q:"6. Lina wants a challenging class but can only attend before work on weekdays.",c:"A",e:"HIIT Blast is challenging, runs 6:30am Monday/Wednesday/Friday."}
+    ]},
+  {id:"r3",tt:"\uD83D\uDCC4 Part 3 \u2014 Gapped Text",ins:"\u2702\uFE0F Six sentences are missing. Choose A\u2013G for each gap. One sentence is extra.",
+    passage:"The rise of wearable technology has transformed the way many people approach their health and fitness. Smartwatches and fitness trackers are now worn by millions worldwide. [GAP_1]\n\nThese devices can monitor heart rate, track steps, analyse sleep patterns, and even detect irregular heartbeats. [GAP_2] Some models can now measure blood oxygen levels and skin temperature, providing data that was once only available through medical equipment.\n\nHowever, the accuracy of consumer wearable devices remains a topic of debate among health professionals. [GAP_3] A study published last year found that step counts could vary by as much as twenty per cent between different brands.\n\n[GAP_4] The constant stream of health data can lead to anxiety, particularly for people who become obsessed with hitting daily targets or who misinterpret normal variations in their readings.\n\nDespite these concerns, most experts agree that the overall impact of wearable technology on public health has been positive. [GAP_5] Many users report that seeing their daily activity data motivates them to move more and make healthier choices.\n\nLooking ahead, the next generation of wearables promises even greater capabilities. [GAP_6] If these developments prove accurate and affordable, wearable technology could play a major role in preventive healthcare.",
+    sents:[
+      "A) There are also concerns about the psychological effects of constant health monitoring.",
+      "B) Researchers are working on sensors that can detect early signs of conditions like diabetes through sweat analysis.",
+      "C) Their popularity has grown rapidly, with sales increasing by over forty per cent in the last three years alone.",
+      "D) While they are generally reliable for tracking trends over time, individual readings can be inconsistent.",
+      "E) People who use fitness trackers tend to walk an average of forty minutes more per day than those who do not.",
+      "F) The devices have become significantly cheaper, making them accessible to a wider range of consumers.",
+      "G) The range of health metrics they can track has expanded dramatically in recent years."
+    ],
+    gaps:[{g:1,c:2},{g:2,c:6},{g:3,c:3},{g:4,c:0},{g:5,c:4},{g:6,c:1}]
+  },
+  {id:"r4",tt:"\uD83D\uDCF0 Part 4 \u2014 Long Text",ins:"\uD83D\uDCD6 Read the article. For questions 1\u20134, choose A, B, or C.",
+    pas:{ti:"\uD83C\uDFCB\uFE0F The Unexpected Benefits of Cold Water Swimming",tx:"When Sarah Thornton first stepped into the sea on a freezing January morning, she thought she had made a terrible mistake. The water was just four degrees, and every part of her body screamed at her to get out. Two years later, she swims in open water three times a week and credits the practice with transforming her life.\nCold water swimming has surged in popularity across Britain in recent years. What was once considered an eccentric hobby for a handful of hardy enthusiasts has become a mainstream wellness trend, with an estimated half a million regular participants nationwide.\nThe science behind the benefits is still emerging, but early research is promising. Regular cold water exposure appears to reduce inflammation, boost the immune system, and trigger the release of endorphins and dopamine. Several small studies have also found significant improvements in symptoms of depression and anxiety among regular swimmers.\nHowever, medical professionals urge caution. Cold water shock can be extremely dangerous, particularly for people with heart conditions. The initial gasp reflex when entering cold water can cause involuntary inhalation of water, which can be fatal. Experts recommend building up exposure gradually, never swimming alone, and always having warm clothes ready for afterwards.\nFor Thornton, the mental health benefits outweigh the physical discomfort. She describes the experience as a kind of meditation. When you are in freezing water, she explains, you cannot think about work deadlines or household bills. Your entire focus narrows to the present moment and to controlling your breathing. It is the ultimate form of mindfulness, she says, just not the comfortable kind."},
+    qs:[
+      {q:"Cold water swimming in Britain is described as:",o:["A) still a niche activity for extreme athletes","B) a growing trend with many regular participants \uD83C\uDF0A","C) officially recommended by the health service"],c:1,e:"Half a million regular participants, mainstream wellness trend, surged in popularity. Not niche anymore but not officially recommended."},
+      {q:"What does the scientific research suggest?",o:["A) Cold water swimming cures depression","B) The evidence is preliminary but encouraging \uD83D\uDD2C","C) It has no measurable health benefits"],c:1,e:"Science is still emerging, early research is promising, several small studies found improvements. Not proven cure, not no benefits."},
+      {q:"Why do doctors advise caution?",o:["A) The water contains harmful bacteria","B) Cold water shock can be life-threatening \u26A0\uFE0F","C) Swimming in winter weakens the immune system"],c:1,e:"Cold water shock dangerous, gasp reflex can cause water inhalation which can be fatal. No mention of bacteria or immune weakening."},
+      {q:"Sarah Thornton compares cold water swimming to:",o:["A) extreme sport training","B) a form of mindfulness practice \uD83E\uDDD8","C) medical treatment for anxiety"],c:1,e:"She calls it the ultimate form of mindfulness. Focus narrows to present moment and breathing. Not sport training or medical treatment."}
+    ]}
+]},
+writing: {t:"Writing",tm:45,parts:[
+  {id:"w1",tt:"\u2709\uFE0F Part 1 \u2014 Email (80\u2013130 words)",ins:"\uD83D\uDCE7 Read the email from the health club manager. Then write a reply including the three notes.",
+    inputEmail:{from:"Greenfield Health Club",subject:"Your feedback needed",
+      body:"Dear Reader,\n\nWe would appreciate your thoughts on the following.",
+      note1:{text:"Which facility you would choose and why",note:"Give your answer ..."},
+      note2:{text:"How often you would use it",note:"Explain ..."},
+      note3:{text:"Whether you would pay extra for access",note:"Share your thoughts ..."}
+    },
+    wr:{mn:80,mx:130}},
+  {id:"w2e",tt:"\u270D\uFE0F Part 2 \u2014 Essay (100\u2013160 words)",ins:"\uD83D\uDCDD You have had a class discussion on whether governments should encourage exercise. Your teacher now wants you to write an essay. Write 100\u2013160 words.",
+    pr:"The title of the essay is:\n\nShould governments offer tax benefits or free gym memberships to encourage citizens to exercise?\n\nWrite your essay.",
+    wr:{mn:100,mx:160}},
+  {id:"w2a",tt:"\uD83D\uDCF0 Part 2 \u2014 Article (100\u2013160 words)",ins:"\uD83D\uDCDD You have seen the following advert in an online magazine for English language students. Write an article for the magazine. Write 100\u2013160 words.",
+    pr:"The best ways to stay healthy on a budget\n\nWrite an article about cheap or free ways to improve your health. What do you do to stay healthy without spending much money? What advice would you give to others? Would you recommend any specific activities? What advice would you give to others?\n\nThe best articles will be published next month.",
+    wr:{mn:100,mx:160}}]}
+};
+
+/* ════════ STATE ════════ */
+var S={scr:"welcome",pi:0,ans:{},wt:{},sub:{},ts:0,tint:null,ton:false,sp:{ph:"idle",cd:0,iv:null,cq:0},lc:{},pa:null,sm:{}};
+var EL=document.getElementById("app");
+
+function stTmr(m){clearInterval(S.tint);S.ts=m*60;S.ton=true;S.tint=setInterval(function(){if(S.ts>0){S.ts--;var e=document.querySelector(".tmr");if(e){var mm=Math.floor(S.ts/60),ss=S.ts%60;e.textContent="\u23F1 "+String(mm).padStart(2,"0")+":"+String(ss).padStart(2,"0");e.className="tmr"+(S.ts<120?" w":"");}}else{clearInterval(S.tint);S.ton=false;}},1000);}
+function ft(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");}
+function ky(p,q){return p+"_"+q;}
+function sa(m,p,q,v){if(!S.ans[m])S.ans[m]={};S.ans[m][ky(p,q)]=v;}
+function ga(m,p,q){return S.ans[m]?S.ans[m][ky(p,q)]:undefined;}
+function wc(t){return t&&t.trim()?t.trim().split(/\s+/).length:0;}
+function clr(){if(S.sp.iv)clearInterval(S.sp.iv);SR.stop();S.sp={ph:"idle",cd:0,iv:null,cq:0};}
+
+function R(noScroll){
+var sy=window.scrollY;
+var mc=document.querySelector(".mc");
+var h_hdr=rH();
+var h_body="";
+if(S.scr==="welcome")h_body=rW();else if(S.scr==="speaking")h_body=rSp();else if(S.scr==="listening")h_body=rLi();else if(S.scr==="reading")h_body=rRd();else if(S.scr==="writing")h_body=rWr();else if(S.scr==="results")h_body=rRs();
+if(mc&&noScroll!==false){
+  var hdr=document.querySelector(".hdr");
+  if(hdr){var tmp=document.createElement("div");tmp.innerHTML=h_hdr;var newHdr=tmp.querySelector(".hdr");if(newHdr)hdr.parentNode.replaceChild(newHdr,hdr);}
+  mc.innerHTML=h_body;
+  bind();
+  window.scrollTo(0,sy);
+}else{
+  EL.innerHTML=h_hdr+'<div class="mc">'+h_body+"</div>";
+  bind();
+  if(noScroll===false)window.scrollTo(0,0);
+  else window.scrollTo(0,sy);
+}
+}
+
+/* Lightweight timer update — only changes the timer text, no full DOM rewrite */
+function updateTimer(){
+  var el=document.getElementById("sp-timer");
+  if(el){
+    el.textContent=(S.sp.ph==="speaking"?"\uD83D\uDD34 ":"\u23F1 ")+S.sp.cd+"s";
+    if(S.sp.cd<=5&&S.sp.ph==="speaking")el.className="stm rc";
+  }
+}
+
+function rH(){var ms=["speaking","listening","reading","writing"],ic={speaking:"\uD83C\uDFA4",listening:"\uD83C\uDFA7",reading:"\uD83D\uDCD6",writing:"\u270D\uFE0F"},nm={speaking:"Speaking",listening:"Listening",reading:"Reading",writing:"Writing"};
+return'<div class="hdr"><div class="ht"><div class="la"><div class="li">OTE</div><div class="lt"><h1>Oxford Test of English</h1><span>B2 \u2014 Mock Test 6</span></div></div><div>'+(S.ton?'<div class="tmr'+(S.ts<120?" w":"")+'">\u23F1 '+ft(S.ts)+'</div>':"")+'</div></div><div class="mn">'+ms.map(function(m){return'<div class="mt'+(S.scr===m?" ac":"")+'" data-mod="'+m+'">'+ic[m]+" "+nm[m]+(S.sub[m]?'<span class="tb">\u2713</span>':"")+"</div>";}).join("")+"</div></div>";}
+
+function rW(){return'<div style="text-align:center;padding:40px 14px;animation:fi .6s"><h2 style="font-family:DM Serif Display,serif;font-size:30px;color:var(--nv);margin-bottom:8px">\uD83D\uDCD8 Mock Test 6</h2><p style="color:var(--tm);font-size:15px;max-width:520px;margin:0 auto 10px">\uD83C\uDFA7 Listening dinle \u2022 \uD83C\uDFA4 Speaking kaydet \u2022 \uD83D\uDCD6 Reading \u00E7\u00F6z \u2022 \u270D\uFE0F Writing yaz<br><br>Ger\u00E7ek OTE B2 format\u0131nda interaktif mock test!</p><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:400px;margin:18px auto"><div style="background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);border-radius:8px;padding:10px;font-size:12px">\uD83D\uDDE3\uFE0F <strong>Speaking</strong><br>Mikrofon kayd\u0131 + zamanlay\u0131c\u0131</div><div style="background:rgba(46,205,167,.08);border:1px solid rgba(46,205,167,.2);border-radius:8px;padding:10px;font-size:12px">\uD83C\uDFA7 <strong>Listening</strong><br>Sesli dinleme + soru \u00E7\u00F6zme</div><div style="background:rgba(74,144,217,.08);border:1px solid rgba(74,144,217,.2);border-radius:8px;padding:10px;font-size:12px">\uD83D\uDCD6 <strong>Reading</strong><br>6 k\u0131sa metin, e\u015Fle\u015Ftirme, bo\u015Fluk</div><div style="background:rgba(232,114,92,.08);border:1px solid rgba(232,114,92,.2);border-radius:8px;padding:10px;font-size:12px">\u270D\uFE0F <strong>Writing</strong><br>Email + Essay/Article</div></div><div style="display:inline-block;background:linear-gradient(135deg,var(--gd),#c4942f);color:#fff;padding:5px 16px;border-radius:20px;font-weight:600;font-size:13px;margin-bottom:20px">\uD83C\uDFAF Hedef: 116+</div><br><button class="bp" data-go="speaking">\uD83D\uDE80 S\u0131nava Ba\u015Fla</button></div>';}
+
+function mkAP(id,lab,tit){var c=S.lc[id]||0,pg=S.pa===id;return'<div class="ap"><button class="plb'+(pg?" pg":"")+'" data-au="'+id+'"'+(c>=1?" disabled":"")+'><svg viewBox="0 0 24 24"><path d="'+(pg?"M6 4h4v16H6V4zm8 0h4v16h-4V4z":"M8 5v14l11-7z")+'"/></svg></button><div class="ai"><div class="alab">'+lab+'</div><div class="atit">'+tit+'</div><div class="awv'+(pg?" pg":"")+'"><span style="height:8px"></span><span style="height:14px"></span><span style="height:6px"></span><span style="height:18px"></span><span style="height:10px"></span></div><div class="lcnt">\u25B6 '+c+'/2</div></div></div>';}
+function mkMA(k,m){if(!m)return"";var s=S.sm[k];return'<button class="matg" data-ma="'+k+'">\uD83D\uDCDD '+(s?"Gizle":"Model Cevap")+"</button>"+(s?'<div class="mabx"><h4>\uD83D\uDCDD Model Answer</h4><div>'+m+"</div></div>":"");}
+function mkVM(p){var sp=S.sp,rk="vm_"+S.pi,h='<div style="text-align:center;margin:12px 0">';if(sp.ph==="idle")h+='<button class="rb" data-vms data-pr="'+p.pr+'" data-sk="'+p.sk+'">\u25B6 Haz\u0131rl\u0131k ('+p.pr+"s)</button>";else if(sp.ph==="prep")h+='<div class="stm" id="sp-timer">\u23F1 '+sp.cd+"s</div>";else if(sp.ph==="speaking")h+='<div class="stm rc" id="sp-timer">\uD83D\uDD34 '+sp.cd+"s</div>";else if(sp.ph==="done")h+='<div style="color:var(--ok);font-weight:600">\u2705 Tamamland\u0131!</div>'+(REC.has(rk)?'<div style="margin-top:8px"><p style="font-size:11px;color:var(--tlt);margin-bottom:4px">\uD83C\uDFA4 Kayd\u0131n\u0131z\u0131 dinleyin:</p><audio controls src="'+REC.get(rk)+'" style="max-width:280px;height:36px"></audio></div>':'');return h+"</div>";}
+function mkQ(m,pi,qi,qt,os,co,ex,sb,an){var h='<div class="qc"><div class="qn">Q'+(qi+1)+'</div><div class="qt">'+qt+'</div><div class="ol">';for(var i=0;i<os.length;i++){var c="ob";if(an===i)c+=" se";if(sb&&i===co)c+=" co";if(sb&&an===i&&i!==co)c+=" wr";h+='<div class="'+c+'" data-m="'+m+'" data-p="'+pi+'" data-q="'+qi+'" data-o="'+i+'"><span class="olet">'+String.fromCharCode(65+i)+"</span><span>"+os[i].substring(3)+"</span></div>";}h+="</div>";if(sb)h+='<div class="eb"><strong>\u2713</strong> '+ex+"</div>";return h+"</div>";}
+function mkNv(mod){var ps=DATA[mod].parts;return'<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190 \u00D6nceki</button>':'<button class="bs" data-a="hm">\uD83C\uDFE0 Geri</button>')+'<div>'+(S.pi<ps.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="'+mod+'">\u2705 Tamamla</button>')+"</div></div>";}
+
+/* ═══ SPEAKING ═══ */
+function rSp(){var p=DATA.speaking.parts[S.pi],h='<div class="qs"><div class="ph c1"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+/* Mic activation banner — click once, stays active for all questions */
+if(!REC.ready){h+='<div style="background:rgba(232,114,92,.08);border:1px solid rgba(232,114,92,.2);border-radius:10px;padding:14px;margin-bottom:14px;text-align:center"><p style="font-size:13px;color:var(--nv);margin-bottom:8px">\uD83C\uDFA4 Ses kayd\u0131 i\u00E7in mikrofonu etkinle\u015Ftirin</p><button class="rb" style="background:var(--tl)" data-micinit>\uD83D\uDD0A Mikrofonu A\u00E7</button></div>';}
+else{h+='<div style="background:rgba(46,205,167,.06);border:1px solid rgba(46,205,167,.15);border-radius:8px;padding:8px 14px;margin-bottom:14px;text-align:center;font-size:11px;color:var(--tl)">\u2705 Mikrofon aktif</div>';}
+var partKey="sp_part_"+S.pi;
+/* Part 1 & Part 4: Question-based with single recording per part */
+if(p.qs){var qs=p.qs,cq=S.sp.cq;
+for(var i=0;i<qs.length;i++){var act=i===cq,dn=i<cq;
+h+='<div class="spb" style="opacity:'+(dn?.5:act?1:.6)+'"><div>'+(dn?"\u2705":"\uD83C\uDFA4")+"</div><h4>Q"+(i+1)+"</h4><p style='color:var(--tm);font-size:13px'>"+qs[i].q+"</p>"+(act?'<div class="stm'+(S.sp.ph==="speaking"?" rc":"")+'" id="sp-timer">'+(S.sp.ph==="speaking"?"\uD83D\uDD34 ":"\u23F1 ")+S.sp.cd+"s</div><br>"+(S.sp.ph==="idle"?'<button class="rb" data-spq="'+i+'">\uD83D\uDD0A Dinle & Cevapla</button>':"")+(S.sp.ph==="speaking"&&SR.active?'<div style="margin-top:8px;padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div>':""):"")+"</div>";}
+/* After all questions done: single record & playback for the whole part */
+if(cq>=qs.length){h+='<p style="text-align:center;color:var(--ok);font-weight:600;padding:14px">\u2705 Tamamland\u0131!</p>';
+h+='<div style="text-align:center;padding:12px;background:rgba(46,205,167,.05);border:1px solid rgba(46,205,167,.2);border-radius:12px;margin:10px 0">';
+h+='<p style="font-size:13px;font-weight:600;color:var(--nv);margin-bottom:8px">\uD83C\uDFA4 Kendinizi kaydedin ve dinleyin</p>';
+h+='<p style="font-size:11px;color:var(--tlt);margin-bottom:10px">Sorular\u0131 tekrar okuyup cevaplar\u0131n\u0131z\u0131 ba\u015Ftan sona kaydedin</p>';
+if(!REC.recording){h+='<button class="rb" style="background:var(--tl)" data-recpart="'+partKey+'">\uD83D\uDD34 Kayda Ba\u015Fla</button>';}
+else{h+='<button class="rb" style="background:var(--cr)" data-recstop="'+partKey+'">\u23F9 Kayd\u0131 Durdur</button>';}
+if(REC.has(partKey)){h+='<div style="margin-top:10px"><audio controls src="'+REC.get(partKey)+'" style="max-width:300px;height:36px"></audio></div>';}
+h+='</div>';}
+h+=mkMA("sp_"+p.id,p.model);}
+/* Part 2: Voicemail with scenario */
+if(p.sc){h+='<div class="qc"><div class="qt">'+p.sc+'</div><ul class="bl">'+p.bul.map(function(b){return"<li>"+b+"</li>";}).join("")+"</ul></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+/* Part 2: Voicemail reply (has audio to listen first) */
+if(p.au&&!p.qs){h+=mkAP("vm_"+p.id,"Voicemail","\uD83D\uDCE9 Mesaj\u0131 dinleyin")+'<div class="qc"><div class="qt">\uD83D\uDCDD Yan\u0131t b\u0131rak\u0131n:</div><ul class="bl">'+p.bul.map(function(b){return"<li>"+b+"</li>";}).join("")+"</ul></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+/* Part 3: Topic with photo options */
+if(p.tp){h+='<div class="spb"><h4>\uD83C\uDFD9\uFE0F '+p.tp+'</h4><p style="font-size:12px;color:var(--tm);margin-bottom:8px">\uD83D\uDC47 Choose two:</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;max-width:420px;margin:0 auto">'+p.opts.map(function(o,i){return'<div style="background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);border-radius:7px;padding:8px;font-size:12px">'+(i+1)+". "+o+"</div>";}).join("")+"</div></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+h+=mkNv("speaking")+"</div>";return h;}
+
+/* ═══ LISTENING ═══ */
+function rLi(){var p=DATA.listening.parts[S.pi],h='<div class="qs"><div class="ph c2"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.its){for(var i=0;i<p.its.length;i++){var it=p.its[i],sb=S.sub[p.id],a=ga("listening",S.pi,i);if(it.au)h+=mkAP("li_"+p.id+"_"+i,"Audio "+(i+1),(it.q||it.s||"").substring(0,40));if(it.pics){var pics=it.pics.split("|");h+='<div style="display:flex;gap:8px;margin:8px 0 12px;justify-content:center">'+pics.map(function(pic,pi){return'<div style="background:var(--cw);border:2px solid var(--bd);border-radius:12px;padding:14px 20px;text-align:center;flex:1;max-width:120px"><div style="font-size:36px;margin-bottom:4px">'+pic+'</div><div style="font-size:11px;font-weight:600;color:var(--nv)">'+String.fromCharCode(65+pi)+'</div></div>';}).join("")+'</div>';}if(it.o)h+=mkQ("listening",S.pi,i,it.q,it.o,it.c,it.e,sb,a);else{var opts=["woman","man","both"],cls=sb?(a===it.c?" co":" wr"):"",res=sb?'<span style="font-size:10px;color:'+(a===it.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===it.c?"\u2713":"\u2717 "+it.c)+"</span>":"";
+h+='<div class="mi"><span class="mlab">'+(i+1)+'.</span><span style="flex:2;font-size:12px">'+it.s+'</span><select class="msel'+cls+'" data-m="listening" data-p="'+S.pi+'" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+opts.map(function(o){return'<option value="'+o+'"'+(a===o?" selected":"")+">"+o.charAt(0).toUpperCase()+o.slice(1)+"</option>";}).join("")+"</select>"+res+"</div>";}}}
+if(p.qs){if(p.au)h+=mkAP("li_"+p.id,"Monologue",p.tt);for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub[p.id],a=ga("listening",S.pi,i);h+=mkQ("listening",S.pi,i,q.q,q.o,q.c,q.e,sb,a);}}
+if(p.au&&p.its&&p.its[0]&&!p.its[0].au)h=h.replace('</div><!--ap-->','');/* matching already has main audio */
+if(p.au&&p.its&&p.its[0]&&!p.its[0].au){/* need main audio for matching */var idx=h.indexOf('<div class="mi">');if(idx>-1)h=h.substring(0,idx)+mkAP("li_"+p.id,"Conversation",p.tt)+h.substring(idx);}
+h+='<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190</button>':'<button class="bs" data-a="hm">\u2190 Geri</button>')+'<div>'+(!S.sub[p.id]?'<button class="bp" data-a="chk" data-pid="'+p.id+'">Kontrol</button> ':"")+(S.pi<DATA.listening.parts.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="listening">Tamamla \u2192</button>')+"</div></div></div>";return h;}
+
+/* ═══ READING ═══ */
+function rRd(){var p=DATA.reading.parts[S.pi],h='<div class="qs"><div class="ph"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.id==="r1"){for(var i=0;i<p.its.length;i++){var it=p.its[i],sb=S.sub.r1,a=ga("reading",0,i);h+='<div class="pb">'+it.tx+'</div>'+mkQ("reading",0,i,it.q,it.o,it.c,it.e,sb,a);}}
+if(p.id==="r2"){h+='<div class="pb scroll">'+p.txs.map(function(t){return"<h4>"+t.l+"</h4><p style='margin-bottom:14px;font-size:12px'>"+t.t+"</p>";}).join("")+"</div>";for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub.r2,a=ga("reading",1,i);var opts=p.txs.map(function(t){return t.l.charAt(0);});h+='<div class="mi"><span class="mlab">'+(i+1)+'.</span><span style="flex:2;font-size:12px">'+q.q.substring(3)+'</span><select class="msel'+(sb?(a===q.c?" co":" wr"):"")+'" data-m="reading" data-p="1" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+opts.map(function(o){return'<option value="'+o+'"'+(a===o?" selected":"")+">"+o+"</option>";}).join("")+"</select>"+(sb?'<span style="font-size:10px;color:'+(a===q.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===q.c?"\u2713":"\u2717 "+q.c)+"</span>":"")+"</div>";}}
+if(p.id==="r3"){h+='<div class="pb scroll"><p style="font-size:12px;line-height:1.9">'+p.passage.replace(/\[GAP_(\d)\]/g,'<strong style="color:var(--bl)">[Gap $1]</strong>').replace(/\n/g,"<br>")+'</p></div><div class="qc"><div class="qn">Sentences</div><div style="font-size:12px;color:var(--tm);line-height:1.8">'+p.sents.map(function(s){return"<div>"+s+"</div>";}).join("")+"</div></div>";for(var i=0;i<p.gaps.length;i++){var g=p.gaps[i],sb=S.sub.r3,a=ga("reading",2,i);h+='<div class="mi"><span class="mlab">Gap '+g.g+'</span><select class="msel'+(sb?(a===g.c?" co":" wr"):"")+'" data-m="reading" data-p="2" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+p.sents.map(function(_,si){return'<option value="'+si+'"'+(a===si?" selected":"")+">"+String.fromCharCode(65+si)+"</option>";}).join("")+"</select>"+(sb?'<span style="font-size:10px;color:'+(a===g.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===g.c?"\u2713":"\u2717 "+String.fromCharCode(65+g.c))+"</span>":"")+"</div>";}}
+if(p.id==="r4"){h+='<div class="pb scroll"><h4>'+p.pas.ti+"</h4>"+p.pas.tx.split("\n").map(function(x){return'<p style="margin-bottom:8px;font-size:12px">'+x+"</p>";}).join("")+"</div>";for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub.r4,a=ga("reading",3,i);h+=mkQ("reading",3,i,q.q,q.o,q.c,q.e,sb,a);}}
+h+='<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190</button>':'<button class="bs" data-a="hm">\u2190 Geri</button>')+'<div>'+(!S.sub[p.id]?'<button class="bp" data-a="chk" data-pid="'+p.id+'">Kontrol</button> ':"")+(S.pi<DATA.reading.parts.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="reading">Tamamla \u2192</button>')+"</div></div></div>";return h;}
+
+/* ═══ WRITING ═══ */
+function rWr(){var p=DATA.writing.parts[S.pi],wk="w_"+S.pi;
+var h='<div class="qs"><div class="ph c4"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.inputEmail){var e=p.inputEmail;h+='<div class="prompt-box"><div class="from-line">FROM: '+e.from+'</div><div class="from-line">SUBJECT: '+e.subject+'</div><br><p>'+e.body+'</p><br>';h+='<p>'+e.note1.text+'</p><p class="note">'+e.note1.note+'</p><br>';h+='<p>'+e.note2.text+'</p><p class="note">'+e.note2.note+'</p><br>';h+='<p>'+e.note3.text+'</p><p class="note">'+e.note3.note+'</p><br><p>Best wishes,<br>'+e.from.split(",")[0]+'</p></div>';}
+if(p.pr&&!p.inputEmail){h+='<div class="qc"><div class="qt" style="white-space:pre-line">'+p.pr+"</div></div>";}
+h+='<div class="qc"><textarea class="wta" data-wp="'+wk+'" placeholder="Write your response here...">'+(S.wt[wk]||"")+'</textarea><div class="wcnt" id="wc_'+wk+'">'+wc(S.wt[wk]||"")+' / '+p.wr.mn+'\u2013'+p.wr.mx+' words</div></div>';
+h+=mkMA("wr_"+wk,p.model);
+h+=mkNv("writing")+"</div>";return h;}
+
+/* ═══ RESULTS ═══ */
+function rRs(){var rc=0,rt=0,lc=0,lt=0,ru=0,lu=0;
+DATA.reading.parts.forEach(function(p,pi){if(p.its)p.its.forEach(function(it,i){rt++;var a=ga("reading",pi,i);if(a===undefined||a===null)ru++;else if(a===it.c)rc++;});if(p.qs)p.qs.forEach(function(q,i){rt++;var a=ga("reading",pi,i);if(a===undefined||a===null)ru++;else if(a===q.c)rc++;});if(p.gaps)p.gaps.forEach(function(g,i){rt++;var a=ga("reading",2,i);if(a===undefined||a===null)ru++;else if(a===g.c)rc++;});});
+DATA.listening.parts.forEach(function(p,pi){if(p.its)p.its.forEach(function(it,i){lt++;var a=ga("listening",pi,i);if(a===undefined||a===null||a==="")lu++;else if(it.o){if(a===it.c)lc++;}else{if(a===it.c)lc++;}});if(p.qs)p.qs.forEach(function(q,i){lt++;var a=ga("listening",pi,i);if(a===undefined||a===null)lu++;else if(a===q.c)lc++;});});
+var ra=rt-ru,la=lt-lu;/* answered counts */
+var rp=ra>0?Math.round(rc/ra*100):0,lp=la>0?Math.round(lc/la*100):0;
+var rScore=ra>0?Math.round(80+(rc/rt)*60):0,lScore=la>0?Math.round(80+(lc/lt)*60):0;
+var tw=0,wp=0;for(var k in S.wt){tw+=wc(S.wt[k]);wp++;}
+var wInRange=0;DATA.writing.parts.forEach(function(p,pi){var wk="w_"+pi,w=wc(S.wt[wk]||"");if(w>=p.wr.mn&&w<=p.wr.mx)wInRange++;});
+var spDone=0;for(var k in REC.store)if(k.indexOf("sp_")===0||k.indexOf("vm_")===0)spDone++;
+var avg=(rScore>0&&lScore>0)?Math.round((rScore+lScore)/2):(rScore>0?rScore:(lScore>0?lScore:0));
+var estTotal=avg;
+var lvl=estTotal>=121?"B2+":estTotal>=111?"B2":estTotal>=101?"B1+":estTotal>0?"B1":"--";
+var hit=estTotal>=116;var hitB2=estTotal>=111;
+var noData=(ru===rt&&lu===lt);
+function sc(v){return v>=121?"var(--tl)":v>=116?"var(--ok)":v>=111?"var(--bl)":v>=101?"var(--gd)":"var(--cr)";}
+return'<div style="animation:fi .6s"><div class="rh"><h2>\uD83C\uDFC6 Sonu\u00E7lar</h2>'+
+(noData?'<div style="padding:20px"><p style="font-size:16px;opacity:.9">\u26A0\uFE0F Hi\u00E7bir soru cevaplanmad\u0131</p><p style="font-size:12px;opacity:.7;margin-top:6px">Puan hesaplamak i\u00E7in Reading ve Listening sorular\u0131n\u0131 cevaplay\u0131n</p></div>':
+'<div class="scr" style="border-color:'+(hit?"var(--ok)":"var(--gd)")+'"><div class="sn">'+estTotal+'</div><div class="slb">'+lvl+'</div></div>'+
+'<p style="font-size:13px;opacity:.8">\uD83C\uDFAF Hedef: 116+ '+(hit?"\u2705 Tebrikler!":hitB2?"\u2705 B2 ge\u00E7tiniz!":"\u26A0\uFE0F Daha \u00E7al\u0131\u015Fmal\u0131s\u0131n\u0131z")+'</p>')+
+'</div>'+
+'<div class="rg">'+
+'<div class="rcd"><h4>\uD83D\uDCD6 Reading</h4>'+(ru===rt?'<div class="rsco" style="color:var(--tlt)">--</div><p style="font-size:11px;color:var(--cr)">Cevaplanmad\u0131</p>':
+'<div class="rsco" style="color:'+sc(rScore)+'">'+rScore+'</div><p style="font-size:11px;color:var(--tlt)">'+rc+'/'+rt+' do\u011Fru'+(ru>0?' ('+ru+' bo\u015F)':'')+'</p><div class="rbr"><div class="rbf" style="width:'+Math.round(rc/rt*100)+'%;background:'+sc(rScore)+'"></div></div>')+'</div>'+
+'<div class="rcd"><h4>\uD83C\uDFA7 Listening</h4>'+(lu===lt?'<div class="rsco" style="color:var(--tlt)">--</div><p style="font-size:11px;color:var(--cr)">Cevaplanmad\u0131</p>':
+'<div class="rsco" style="color:'+sc(lScore)+'">'+lScore+'</div><p style="font-size:11px;color:var(--tlt)">'+lc+'/'+lt+' do\u011Fru'+(lu>0?' ('+lu+' bo\u015F)':'')+'</p><div class="rbr"><div class="rbf" style="width:'+Math.round(lc/lt*100)+'%;background:'+sc(lScore)+'"></div></div>')+'</div>'+
+'<div class="rcd"><h4>\uD83C\uDFA4 Speaking</h4><div class="rsco">'+(spDone>0?spDone+" kay\u0131t":"--")+'</div><p style="font-size:11px;color:var(--tlt)">'+(spDone>0?"Kay\u0131tlar\u0131n\u0131z\u0131 dinleyin":"Hen\u00FCz kay\u0131t yok")+'</p></div>'+
+'<div class="rcd"><h4>\u270D\uFE0F Writing</h4><div class="rsco">'+(tw>0?tw+" kelime":"--")+'</div><p style="font-size:11px;color:var(--tlt)">'+(tw>0?wInRange+'/'+DATA.writing.parts.length+' hedef aral\u0131kta':"Hen\u00FCz yaz\u0131lmad\u0131")+'</p></div>'+
+'</div>'+
+(!noData?
+'<div style="background:var(--cw);border-radius:var(--r);padding:18px;border:1px solid var(--bd);margin-bottom:16px">'+
+'<h4 style="font-size:12px;color:var(--nv);margin-bottom:10px">\uD83D\uDCCA OTE B2 Puan Skalas\u0131</h4>'+
+'<div style="position:relative;height:32px;background:linear-gradient(to right,var(--cr) 0%,var(--gd) 35%,var(--bl) 52%,var(--ok) 60%,var(--tl) 68%,var(--tl) 100%);border-radius:6px;margin-bottom:6px">'+
+'<div style="position:absolute;left:'+Math.min(Math.max((estTotal-80)/60*100,0),100)+'%;top:-4px;transform:translateX(-50%)"><div style="width:3px;height:40px;background:var(--nv);border-radius:2px"></div><div style="font-size:9px;font-weight:700;color:var(--nv);text-align:center;margin-top:2px">'+estTotal+'</div></div>'+
+'</div>'+
+'<div style="display:flex;justify-content:space-between;font-size:9px;color:var(--tlt)"><span>80 (B1)</span><span>101 (B1+)</span><span>111 (B2)</span><span>116 \uD83C\uDFAF</span><span>121 (B2+)</span><span>140</span></div>'+
+'</div>'+
+'<div class="tips"><h4>\uD83D\uDCA1 \u00D6neriler:</h4><ul>'+
+(rScore>0&&rScore<111?'<li>\uD83D\uDCD6 Reading: Daha fazla pratik gerekli. \u00D6nce sorular\u0131 oku, sonra metne bak.</li>':rScore>=111&&rScore<121?'<li>\uD83D\uDCD6 Reading: \u0130yi! Detay sorular\u0131na dikkat.</li>':rScore>=121?'<li>\uD83D\uDCD6 Reading: M\u00FCkemmel! \uD83C\uDF1F</li>':'')+
+(lScore>0&&lScore<111?'<li>\uD83C\uDFA7 Listening: Not tutma prati\u011Fi yap. Tricky sorulara dikkat.</li>':lScore>=111&&lScore<121?'<li>\uD83C\uDFA7 Listening: \u0130yi! Son karar\u0131 yakala.</li>':lScore>=121?'<li>\uD83C\uDFA7 Listening: M\u00FCkemmel! \uD83C\uDF1F</li>':'')+
+'<li>\uD83C\uDFA4 Speaking: Model cevaplarla kar\u015F\u0131la\u015Ft\u0131r\u0131n.</li>'+
+'<li>\u270D\uFE0F Writing: Kelime say\u0131s\u0131na dikkat edin.</li></ul></div>'+
+'<div style="background:linear-gradient(135deg,rgba(212,168,67,.06),rgba(212,168,67,.02));border:1px solid rgba(212,168,67,.2);border-radius:var(--r);padding:18px;margin-top:12px">'+
+'<h4 style="font-size:13px;font-weight:600;color:var(--nv);margin-bottom:8px">\uD83C\uDFAF Hedef Analizi (116+)</h4>'+
+'<div style="font-size:12px;color:var(--tm);line-height:1.8">'+
+(rScore>=116?'\u2705 Reading hedefte ('+rScore+')':rScore>0?'\u274C Reading: +'+(116-rScore)+' puan gerekli':'\u26A0\uFE0F Reading: cevaplanmad\u0131')+'<br>'+
+(lScore>=116?'\u2705 Listening hedefte ('+lScore+')':lScore>0?'\u274C Listening: +'+(116-lScore)+' puan gerekli':'\u26A0\uFE0F Listening: cevaplanmad\u0131')+'<br>'+
+'\uD83D\uDCDD Speaking & Writing: Model cevaplar\u0131 inceleyin.'+
+'</div></div>':'')+
+'<div class="nf"><button class="bs" data-a="hm">\uD83C\uDFE0 Ba\u015F</button><button class="bp" data-a="rst">\uD83D\uDD04 Tekrar</button></div></div>';
+}
+
+
+/* ═══ EVENTS ═══ */
+function bind(){var i;
+document.querySelectorAll(".mt").forEach(function(t){t.onclick=function(){TTS.stop();clr();S.scr=t.dataset.mod;S.pi=0;stTmr(DATA[S.scr].tm);R();};});
+document.querySelectorAll("[data-go]").forEach(function(e){e.onclick=function(){S.scr=e.dataset.go;S.pi=0;clr();stTmr(DATA[S.scr].tm);R();};});
+document.querySelectorAll(".ob[data-m]").forEach(function(b){b.onclick=function(){var m=b.dataset.m,p=+b.dataset.p,q=+b.dataset.q,o=+b.dataset.o;var pid=DATA[m].parts[S.pi].id;if(S.sub[pid])return;sa(m,p,q,o);R();};});
+document.querySelectorAll(".msel[data-m]").forEach(function(s){s.onchange=function(){var m=s.dataset.m,p=+s.dataset.p,q=+s.dataset.q,v=s.value;if(m==="reading"&&p===2)v=(v===""?undefined:+v);sa(m,p,q,v);};});
+document.querySelectorAll(".plb[data-au]").forEach(function(b){b.onclick=function(){var id=b.dataset.au;if(S.pa===id){TTS.stop();S.pa=null;R();return;}var c=S.lc[id]||0;if(c>=1)return;S.lc[id]=1;S.pa=id;R();var tx="";
+if(id.indexOf("vm_")===0){var pid=id.substring(3);DATA.speaking.parts.forEach(function(p){if(p.id===pid&&p.au)tx=p.au;});TTS.say(tx,function(){S.pa=null;R();});}
+else{
+if(id.indexOf("li_l2")===0)tx=DATA.listening.parts[1].au;
+else if(id.indexOf("li_l3")===0)tx=DATA.listening.parts[2].au;
+else if(id.indexOf("li_l1")===0){var idx=+id.split("_")[2];tx=DATA.listening.parts[0].its[idx].au;}
+else if(id.indexOf("li_l4")===0){var idx=+id.split("_")[2];tx=DATA.listening.parts[3].its[idx].au;}
+/* Auto 2x play for listening - like real exam */
+TTS.say2x(tx,function(){S.pa=null;S.lc[id]=2;R();});}};});
+document.querySelectorAll("[data-spq]").forEach(function(b){b.onclick=function(){var idx=+b.dataset.spq,p=DATA.speaking.parts[S.pi],q=p.qs[idx];SR.stop();TTS.say(q.q,function(){setTimeout(function(){BEEP.play(880,0.35,function(){setTimeout(function(){S.sp.ph="speaking";S.sp.cd=q.t;var el=document.getElementById("sp-timer");if(el){el.className="stm rc";el.textContent="\uD83D\uDD34 "+q.t+"s";}try{REC.start("sp_"+S.pi+"_q"+idx);}catch(e){}if(SR.supported){try{SR.start(function(txt){});}catch(e){}}S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);SR.stop();REC.stop();S.sp.cq++;S.sp.ph="idle";R();}else updateTimer();},1000);},100);});},300);S.sp.ph="listening";R();});};});
+document.querySelectorAll("[data-sprec]").forEach(function(b){b.onclick=function(){if(SR.active){SR.stop();R();return;}SR.start(function(){R();});R();};});
+document.querySelectorAll("[data-vms]").forEach(function(b){b.onclick=function(){var pr=+b.dataset.pr,sk=+b.dataset.sk;S.sp.ph="prep";S.sp.cd=pr;SR.stop();R();S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);S.sp.ph="speaking";S.sp.cd=sk;var el=document.getElementById("sp-timer");if(el){el.className="stm rc";el.textContent="\uD83D\uDD34 "+sk+"s";}try{REC.start("vm_"+S.pi);}catch(e){}if(SR.supported){try{SR.start(function(){});}catch(e){}}S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);SR.stop();REC.stop();S.sp.ph="done";R();}else updateTimer();},1000);}else updateTimer();},1000);};});
+document.querySelectorAll("[data-recpart]").forEach(function(b){b.onclick=function(){var key=b.dataset.recpart;REC.start(key,function(ok){if(ok){b.textContent="\u23F9 Kayd\u0131 Durdur";b.style.background="var(--cr)";b.removeAttribute("data-recpart");b.setAttribute("data-recstop",key);b.onclick=function(){REC.stop();setTimeout(R,600);};}});};});
+document.querySelectorAll("[data-recstop]").forEach(function(b){b.onclick=function(){REC.stop();setTimeout(R,600);};});
+document.querySelectorAll("[data-micinit]").forEach(function(b){b.onclick=function(){REC.init();/* Wait for permission then refresh */setTimeout(function(){R();},1500);};});
+document.querySelectorAll("[data-ma]").forEach(function(b){b.onclick=function(){S.sm[b.dataset.ma]=!S.sm[b.dataset.ma];R();};});
+document.querySelectorAll("[data-a]").forEach(function(b){b.onclick=function(){var a=b.dataset.a;
+if(a==="hm"){TTS.stop();clr();clearInterval(S.tint);S.ton=false;S.scr="welcome";R(false);}
+if(a==="np"){S.pi++;clr();R(false);}
+if(a==="pp"){S.pi--;clr();R(false);}
+if(a==="chk"){S.sub[b.dataset.pid]=true;R();}
+if(a==="fn"){var m=b.dataset.mod;S.sub[m]=true;TTS.stop();clr();clearInterval(S.tint);S.ton=false;var o=["speaking","listening","reading","writing"],idx=o.indexOf(m);if(idx<3){S.scr=o[idx+1];S.pi=0;stTmr(DATA[o[idx+1]].tm);}else S.scr="results";R(false);}
+if(a==="rst"){TTS.stop();clr();clearInterval(S.tint);S.scr="welcome";S.ans={};S.wt={};S.sub={};S.pi=0;S.ton=false;S.lc={};S.pa=null;S.sm={};R(false);}
+};});
+document.querySelectorAll(".wta").forEach(function(t){t.oninput=function(){var wk=t.dataset.wp;S.wt[wk]=t.value;var w=wc(t.value),p=DATA.writing.parts[S.pi],el=document.getElementById("wc_"+wk);if(el){var c="var(--tlt)";if(w>=p.wr.mn&&w<=p.wr.mx)c="var(--ok)";else if(w>p.wr.mx)c="var(--cr)";el.style.color=c;el.textContent=w+" / "+p.wr.mn+"\u2013"+p.wr.mx+" words";}};});
+}
+R();
+</script>
+</body>
+</html>

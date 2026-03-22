@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OTE B2 Mock Test 6</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--nv:#002147;--bl:#4A90D9;--tl:#2ECDA7;--gd:#D4A843;--cr:#E8725C;--bg:#F7F4EF;--tm:#4A4A6A;--tlt:#8888A0;--cw:#FFF;--ok:#2ECD6F;--er:#E85C5C;--bd:#E0DDD6;--r:12px;--rs:8px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:#1A1A2E;min-height:100vh;line-height:1.6}
+.hdr{background:linear-gradient(135deg,var(--nv),#001333 60%,#0a3060);color:#fff;position:sticky;top:0;z-index:100;box-shadow:0 4px 20px rgba(0,0,0,.3)}
+.ht{display:flex;align-items:center;justify-content:space-between;padding:12px 24px}
+.la{display:flex;align-items:center;gap:10px}
+.li{width:38px;height:38px;background:var(--gd);border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:18px;color:var(--nv);font-weight:700}
+.lt h1{font-family:'DM Serif Display',serif;font-size:17px;font-weight:400}
+.lt span{font-size:10px;opacity:.7;letter-spacing:1px;text-transform:uppercase}
+.tmr{background:rgba(255,255,255,.1);padding:6px 12px;border-radius:var(--rs);font-family:'JetBrains Mono',monospace;font-size:13px}
+.tmr.w{color:var(--cr);animation:pu 1s infinite}
+@keyframes pu{0%,100%{opacity:1}50%{opacity:.6}}
+.mn{display:flex;padding:0 24px;border-top:1px solid rgba(255,255,255,.08);overflow-x:auto}
+.mt{padding:9px 18px;cursor:pointer;font-size:11px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;color:rgba(255,255,255,.5);border-bottom:3px solid transparent;transition:.3s;display:flex;align-items:center;gap:5px;white-space:nowrap}
+.mt:hover{color:rgba(255,255,255,.8)}.mt.ac{color:#fff;border-bottom-color:var(--gd)}
+.tb{font-size:9px;background:var(--tl);color:var(--nv);padding:2px 6px;border-radius:10px}
+.mc{max-width:960px;margin:0 auto;padding:24px 18px 80px}
+@keyframes fi{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.qs{animation:fi .4s}
+.ph{background:var(--cw);border-radius:var(--r);padding:20px 22px;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd);border-left:4px solid var(--bl)}
+.ph.c2{border-left-color:var(--tl)}.ph.c1{border-left-color:var(--gd)}.ph.c4{border-left-color:var(--cr)}
+.ph h3{font-family:'DM Serif Display',serif;font-size:19px;color:var(--nv);margin-bottom:3px}
+.ph p{color:var(--tm);font-size:12px}
+.pb{background:var(--cw);border-radius:var(--r);padding:20px;margin-bottom:16px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd);font-size:13px;line-height:1.8}
+.pb h4{font-family:'DM Serif Display',serif;font-size:15px;margin-bottom:8px;color:var(--nv)}
+.pb.scroll{max-height:300px;overflow-y:auto}
+.inbox{background:#f0f0ea;border:1px solid #d0cfc8;border-radius:8px;padding:16px;margin:10px 0;font-size:13px;line-height:1.7;font-style:italic;color:#333}
+.inbox strong{font-style:normal}
+.qc{background:var(--cw);border-radius:var(--r);padding:18px 22px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd)}
+.qn{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--bl);font-weight:500;margin-bottom:5px;text-transform:uppercase;letter-spacing:1px}
+.qt{font-size:13px;font-weight:500;margin-bottom:12px}
+.ol{display:flex;flex-direction:column;gap:6px}
+.ob{display:flex;align-items:center;gap:9px;padding:9px 12px;border:2px solid var(--bd);border-radius:var(--rs);background:var(--bg);cursor:pointer;transition:.25s;font-size:12px;text-align:left}
+.ob:hover{border-color:var(--bl);background:rgba(74,144,217,.05)}
+.ob.se{border-color:var(--bl);background:rgba(74,144,217,.08);font-weight:500}
+.ob.co{border-color:var(--ok);background:rgba(46,205,111,.08)}
+.ob.wr{border-color:var(--er);background:rgba(232,92,92,.08)}
+.olet{width:24px;height:24px;border-radius:50%;background:var(--cw);border:2px solid var(--bd);display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;flex-shrink:0;transition:.25s}
+.ob.se .olet{background:var(--bl);border-color:var(--bl);color:#fff}
+.ob.co .olet{background:var(--ok);border-color:var(--ok);color:#fff}
+.ob.wr .olet{background:var(--er);border-color:var(--er);color:#fff}
+.eb{background:rgba(74,144,217,.06);border:1px solid rgba(74,144,217,.15);border-radius:var(--rs);padding:10px 14px;margin-top:8px;font-size:12px;color:var(--tm)}
+.eb strong{color:var(--bl)}
+.ap{background:linear-gradient(135deg,rgba(46,205,167,.06),rgba(74,144,217,.06));border:1px solid rgba(46,205,167,.2);border-radius:var(--r);padding:14px 18px;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.plb{width:42px;height:42px;border-radius:50%;background:var(--tl);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.3s;flex-shrink:0}
+.plb:hover{transform:scale(1.08)}.plb.pg{background:var(--cr)}.plb:disabled{opacity:.4;cursor:not-allowed;transform:none!important}
+.plb svg{width:16px;height:16px;fill:#fff}
+.ai{flex:1}.alab{font-size:10px;color:var(--tlt);text-transform:uppercase;letter-spacing:1px}.atit{font-size:12px;font-weight:600}
+.awv{height:24px;display:flex;align-items:center;gap:2px;margin-top:3px}
+.awv span{width:3px;background:var(--tl);border-radius:2px;opacity:.4}
+.awv.pg span{animation:wv .8s ease-in-out infinite alternate}
+.awv span:nth-child(2){animation-delay:.1s}.awv span:nth-child(3){animation-delay:.2s}.awv span:nth-child(4){animation-delay:.3s}
+@keyframes wv{from{height:5px}to{height:20px}}
+.lcnt{font-size:9px;color:var(--tlt);margin-top:2px}
+.spb{background:linear-gradient(135deg,rgba(212,168,67,.08),rgba(212,168,67,.02));border:1px solid rgba(212,168,67,.2);border-radius:var(--r);padding:22px;text-align:center;margin-bottom:14px}
+.spb h4{font-family:'DM Serif Display',serif;font-size:16px;color:var(--nv);margin-bottom:4px}
+.stm{display:inline-flex;align-items:center;gap:5px;background:rgba(212,168,67,.12);padding:6px 14px;border-radius:20px;font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--gd);margin:8px 0}
+.stm.rc{background:rgba(232,92,92,.12);color:var(--cr);animation:pu 1s infinite}
+.rb{display:inline-flex;align-items:center;gap:7px;background:var(--cr);color:#fff;padding:9px 20px;border-radius:24px;border:none;font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;cursor:pointer;transition:.3s;margin-top:5px}
+.rb:hover{transform:scale(1.04)}
+.bl{text-align:left;max-width:440px;margin:8px auto 0;list-style:none}.bl li{padding:2px 0 2px 16px;font-size:12px;color:var(--tm);position:relative}.bl li::before{content:'\2022';position:absolute;left:2px;color:var(--gd);font-weight:700}
+.mi{display:flex;align-items:center;gap:9px;padding:9px 12px;background:var(--bg);border:1px solid var(--bd);border-radius:var(--rs);margin-bottom:7px;flex-wrap:wrap}
+.mlab{font-weight:600;font-size:12px;color:var(--nv);min-width:28px}
+.msel{padding:6px 9px;border:2px solid var(--bd);border-radius:6px;font-family:'Source Sans 3',sans-serif;font-size:12px;background:#fff;cursor:pointer;outline:none}
+.msel:focus{border-color:var(--bl)}.msel.co{border-color:var(--ok);background:rgba(46,205,111,.06)}.msel.wr{border-color:var(--er);background:rgba(232,92,92,.06)}
+.wta{width:100%;min-height:180px;padding:14px;border:2px solid var(--bd);border-radius:var(--rs);font-family:'Source Sans 3',sans-serif;font-size:13px;line-height:1.7;background:var(--cw);resize:vertical;outline:none;transition:border-color .3s}
+.wta:focus{border-color:var(--bl)}
+.wcnt{text-align:right;font-size:11px;color:var(--tlt);margin-top:5px;font-family:'JetBrains Mono',monospace}
+.nf{display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding-top:18px;border-top:1px solid var(--bd);gap:10px;flex-wrap:wrap}
+.bp{display:inline-flex;align-items:center;gap:7px;background:var(--nv);color:#fff;padding:11px 26px;border-radius:var(--rs);border:none;font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;cursor:pointer;transition:.3s}
+.bp:hover{background:#001333;transform:translateY(-1px)}
+.bs{display:inline-flex;align-items:center;gap:7px;background:0 0;color:var(--nv);padding:9px 18px;border-radius:var(--rs);border:2px solid var(--bd);font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;cursor:pointer;transition:.3s}
+.bs:hover{border-color:var(--nv)}
+.rh{background:linear-gradient(135deg,var(--nv),#0a3060);border-radius:var(--r);padding:36px 22px;text-align:center;color:#fff;margin-bottom:22px}
+.rh h2{font-family:'DM Serif Display',serif;font-size:26px;margin-bottom:5px}
+.scr{width:100px;height:100px;border-radius:50%;background:rgba(255,255,255,.1);border:4px solid var(--gd);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:16px auto}
+.scr .sn{font-family:'DM Serif Display',serif;font-size:30px}.scr .slb{font-size:10px;opacity:.7;text-transform:uppercase;letter-spacing:1px}
+.rg{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:22px}
+.rcd{background:var(--cw);border-radius:var(--r);padding:16px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd)}
+.rcd h4{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--tlt);margin-bottom:5px}
+.rcd .rsco{font-family:'DM Serif Display',serif;font-size:22px;color:var(--nv)}
+.rbr{height:4px;background:#EDE8E0;border-radius:3px;margin-top:8px;overflow:hidden}.rbf{height:100%;border-radius:3px;transition:width 1s}
+.matg{display:inline-flex;align-items:center;gap:6px;background:rgba(46,205,167,.1);color:var(--tl);padding:7px 16px;border-radius:20px;border:1px solid rgba(46,205,167,.2);font-size:12px;font-weight:600;cursor:pointer;transition:.3s;margin-top:10px}
+.matg:hover{background:rgba(46,205,167,.2)}
+.mabx{background:rgba(46,205,167,.05);border:1px solid rgba(46,205,167,.2);border-radius:var(--r);padding:18px;margin-top:12px}
+.mabx h4{font-size:13px;font-weight:600;color:var(--tl);margin-bottom:8px}
+.mabx div{font-size:13px;color:var(--tm);line-height:1.7;white-space:pre-line}
+.tips{background:var(--cw);border-radius:var(--r);padding:16px;border:1px solid var(--bd);margin-top:12px}
+.tips h4{font-size:12px;font-weight:600;color:var(--nv);margin-bottom:6px}
+.tips ul{list-style:none}.tips ul li{padding:2px 0 2px 14px;font-size:12px;color:var(--tm);position:relative}.tips ul li::before{content:'\2713';position:absolute;left:0;color:var(--tl);font-weight:700}
+.prompt-box{background:#f5f3ed;border:1px solid #d8d5cc;border-radius:var(--r);padding:20px;margin:12px 0;font-size:13px;line-height:1.8}
+.prompt-box .from-line{font-weight:600;margin-bottom:4px;font-size:12px;color:var(--nv)}
+.prompt-box .note{color:var(--gd);font-weight:600;font-style:italic;font-size:13px;margin:4px 0}
+@media(max-width:640px){.rg{grid-template-columns:1fr}.ht{padding:8px 12px}.mn{padding:0 12px}.mc{padding:14px 10px 60px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+"use strict";
+
+/* ═══ BEEP SOUND ═══ */
+var BEEP={
+  ctx:null,
+  play:function(freq,dur,cb){
+    try{
+      if(!this.ctx)this.ctx=new(window.AudioContext||window.webkitAudioContext)();
+      var o=this.ctx.createOscillator(),g=this.ctx.createGain();
+      o.connect(g);g.connect(this.ctx.destination);
+      o.frequency.value=freq||880;o.type="sine";
+      g.gain.setValueAtTime(0.3,this.ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.01,this.ctx.currentTime+(dur||0.3));
+      o.start();o.stop(this.ctx.currentTime+(dur||0.3));
+      o.onended=function(){if(cb)cb();};
+    }catch(e){if(cb)setTimeout(cb,400);}
+  }
+};
+
+/* ═══ AUDIO RECORDER — single persistent mic stream ═══ */
+var REC={
+  stream:null, mr:null, chunks:[], recording:false, store:{}, curKey:null, ready:false,
+  /* Call once on page load — gets mic permission and keeps stream alive */
+  init:function(){
+    var s=this;
+    if(s.ready)return;
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)return;
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      s.stream=stream;s.ready=true;
+    }).catch(function(){s.ready=false;});
+  },
+  start:function(key,onReady){
+    var s=this;
+    if(s.recording){if(onReady)onReady(false);return;}
+    s.chunks=[];s.curKey=key||"_default";
+    if(!s.ready||!s.stream||!s.stream.active){
+      /* Stream lost — try to get it back once */
+      if(!navigator.mediaDevices)return;
+      navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+        s.stream=stream;s.ready=true;
+        s._rec(onReady);
+      }).catch(function(){if(onReady)onReady(false);});
+      return;
+    }
+    s._rec(onReady);
+  },
+  _rec:function(onReady){
+    var s=this;
+    try{
+      if(s.mr&&s.mr.state!=="inactive"){try{s.mr.stop();}catch(e){}}
+      s.mr=new MediaRecorder(s.stream);
+      s.mr.ondataavailable=function(e){if(e.data&&e.data.size>0)s.chunks.push(e.data);};
+      s.mr.onstop=function(){
+        if(s.chunks.length>0){
+          var blob=new Blob(s.chunks,{type:"audio/webm"});
+          s.store[s.curKey]=URL.createObjectURL(blob);
+        }
+        s.recording=false;
+      };
+      s.mr.start();
+      s.recording=true;
+      if(onReady)onReady(true);
+    }catch(e){
+      s.recording=false;
+      if(onReady)onReady(false);
+    }
+  },
+  stop:function(){
+    this.recording=false;
+    if(this.mr&&this.mr.state==="recording"){try{this.mr.stop();}catch(e){}}
+  },
+  has:function(key){return!!this.store[key||"_default"];},
+  get:function(key){return this.store[key||"_default"]||null;}
+};
+
+var TTS = {
+  sy: window.speechSynthesis, vcF: null, vcM: null, active: false,
+  queue: [], qIdx: 0, playCount: 0, resumeTimer: null,
+  load: function(){
+    var s=this;
+    var fn=function(){
+      var v=s.sy.getVoices();
+      var gbV=v.filter(function(x){return x.lang==="en-GB";});
+      var enV=v.filter(function(x){return x.lang.indexOf("en")===0;});
+      var pool=gbV.length>=2?gbV:enV;
+      var fN=["Google UK English Female","Microsoft Hazel Online","Hazel","Microsoft Libby Online","Libby","Samantha","Karen","Moira","Fiona","Victoria","Zira","Jenny","Female"];
+      var mN=["Google UK English Male","Microsoft Ryan Online","Ryan","Microsoft George Online","George","Daniel","James","David","Oliver","Thomas","Male"];
+      s.vcF=null;s.vcM=null;
+      for(var i=0;i<fN.length&&!s.vcF;i++){var nm=fN[i];s.vcF=pool.find(function(x){return x.name.indexOf(nm)>-1;});}
+      for(var i=0;i<mN.length&&!s.vcM;i++){var nm=mN[i];s.vcM=pool.find(function(x){return x.name.indexOf(nm)>-1;});}
+      if(!s.vcF&&pool.length>0)s.vcF=pool[0];
+      if(!s.vcM&&pool.length>1)s.vcM=pool[1];
+      else if(!s.vcM)s.vcM=s.vcF;
+    };
+    fn();
+    if(s.sy.onvoiceschanged!==undefined)s.sy.onvoiceschanged=fn;
+    setTimeout(fn,300);setTimeout(fn,1000);setTimeout(fn,2500);
+  },
+  /* Split text into individual sentences — short utterances prevent Chrome cutoff */
+  splitSents: function(t){
+    var sents=t.match(/[^.!?]+[.!?]+/g);
+    if(!sents)return[t];
+    var out=[];
+    for(var i=0;i<sents.length;i++){
+      var s=sents[i].trim();
+      if(s)out.push(s);
+    }
+    return out.length?out:[t];
+  },
+  /* Parse dialogue — each speaker turn split into sentence pairs, same voice */
+  parseDialogue: function(t){
+    var segs=[];var s=this;
+    var parts=t.split(/(Woman:|Man:|Female:|Male:|Lecturer:|Student:|Shop assistant:|Receptionist:|Manager:|Announcer:)/i);
+    var role="narrator";
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i].trim();if(!p)continue;
+      var low=p.toLowerCase().replace(/[: ]/g,"");
+      if(low==="woman"||low==="female"||low==="shopassistant"||low==="student"||low==="receptionist"||low==="announcer"){role="woman";}
+      else if(low==="man"||low==="male"||low==="lecturer"||low==="manager"){role="man";}
+      else{
+        /* Split each turn into sentence pairs — prevents Chrome cutoff on long turns */
+        var chunks=s.splitSents(p);
+        for(var j=0;j<chunks.length;j++){segs.push({role:role,text:chunks[j]});}
+      }
+    }
+    if(segs.length===0)segs.push({role:"narrator",text:t});
+    return segs;
+  },
+  splitMono: function(t){
+    return this.splitSents(t);
+  },
+  /* Build utterances and push them ALL into Chrome's native queue at once.
+     Chrome handles the sequencing internally — no setTimeout gaps, no manual management.
+     Only the LAST utterance gets the callback. */
+  say: function(t,cb){
+    this.stop();
+    var s=this;s.active=true;
+    var isDlg=/Woman:|Man:|Female:|Male:|Lecturer:|Student:|Receptionist:|Manager:/i.test(t);
+    var segs;
+    if(!isDlg){
+      segs=s.splitMono(t).map(function(c){return{role:"narrator",text:c};});
+    }else{
+      segs=s.parseDialogue(t);
+    }
+    s.qIdx=0;s.queue=segs;s._cb=cb;
+    /* Chrome resume hack + stuck detection every 200ms */
+    s.resumeTimer=setInterval(function(){
+      if(!s.active)return;
+      if(s.sy.paused){s.sy.resume();}
+      /* Stuck detection: if not speaking, not paused, not pending — something died */
+      if(!s.sy.speaking&&!s.sy.paused&&!s.sy.pending&&s.active){
+        s.active=false;s.cleanup();if(s._cb)s._cb();
+      }
+    },200);
+    /* Queue ALL utterances into speechSynthesis at once */
+    for(var i=0;i<segs.length;i++){
+      var seg=segs[i];
+      var u=new SpeechSynthesisUtterance(seg.text);
+      if(seg.role==="woman"){
+        if(s.vcF)u.voice=s.vcF;
+        u.pitch=1.1;u.rate=1.08;
+      }else if(seg.role==="man"){
+        if(s.vcM)u.voice=s.vcM;
+        u.pitch=0.85;u.rate=1.05;
+      }else{
+        if(s.vcF)u.voice=s.vcF;
+        u.pitch=1.0;u.rate=1.05;
+      }
+      if(i===segs.length-1){
+        u.onend=function(){s.active=false;s.cleanup();if(cb)cb();};
+        u.onerror=function(){s.active=false;s.cleanup();if(cb)cb();};
+      }
+      s.sy.speak(u);
+    }
+  },
+  cleanup: function(){
+    clearInterval(this.resumeTimer);this.resumeTimer=null;
+  },
+  say2x: function(t,cb){
+    var s=this;var count=0;
+    var doPlay=function(){
+      count++;
+      s.sy.cancel();
+      s.say(t,function(){
+        if(count<2){setTimeout(function(){doPlay();},1200);}
+        else{if(cb)cb();}
+      });
+    };
+    doPlay();
+  },
+  stop: function(){
+    this.sy.cancel();this.active=false;
+    this.queue=[];this.qIdx=0;
+    this.cleanup();
+  }
+};
+TTS.load();
+/* Request mic permission once on page load */
+REC.init();
+
+/* ═══ SPEECH RECOGNITION ═══ */
+var SR={
+  supported:!!(window.SpeechRecognition||window.webkitSpeechRecognition),
+  rec:null,active:false,text:"",timer:null,secs:0,
+  start:function(cb){
+    if(!this.supported)return;
+    var C=window.SpeechRecognition||window.webkitSpeechRecognition;
+    this.rec=new C();this.rec.continuous=true;this.rec.interimResults=true;this.rec.lang="en-GB";
+    this.text="";this.secs=0;this.active=true;var s=this;
+    this.rec.onresult=function(e){var f="",it="";for(var i=e.resultIndex;i<e.results.length;i++){if(e.results[i].isFinal)f+=e.results[i][0].transcript+" ";else it+=e.results[i][0].transcript;}s.text=f+it;if(cb)cb(s.text);};
+    this.rec.onerror=function(){s.active=false;};
+    this.rec.onend=function(){if(s.active)try{s.rec.start();}catch(e){}};
+    try{this.rec.start();this.timer=setInterval(function(){s.secs++;},1000);}catch(e){this.active=false;}
+  },
+  stop:function(){this.active=false;if(this.rec)try{this.rec.stop();}catch(e){}clearInterval(this.timer);},
+  ft:function(){return String(Math.floor(this.secs/60)).padStart(2,"0")+":"+String(this.secs%60).padStart(2,"0");}
+};
+
+/* ════════ EXAM DATA ════════ */
+var DATA = {
+speaking: {t:"Speaking",tm:15,parts:[
+  {id:"s1",tt:"\uD83C\uDFA4 Part 1 \u2014 Interview",ins:"Answer 8 questions. 10s for Q1\u20132, 20s for Q3\u20138. \uD83D\uDD0A Listen then speak!",qs:[
+    {q:"What is your full name?",t:10},{q:"Do you work or study?",t:10},
+    {q:"What kind of books do you enjoy reading?",t:20},{q:"Tell me about a celebration or festival that is important in your country.",t:20},
+    {q:"Do you think children should learn to cook at school? Why?",t:20},{q:"How has the internet changed the way people learn?",t:20},
+    {q:"Describe a person who has had a big influence on your life.",t:20},{q:"What do you think life will be like in fifty years?",t:20}],
+    model:"Q4: One of the most important celebrations in Turkey is Bayram. Families get together, share meals, and visit relatives. Children receive money and sweets from elders. It is a time of joy, generosity, and reconnecting with loved ones.\nQ6: The internet has made learning much more accessible. You can take free courses from top universities, watch tutorials on any subject, and connect with experts worldwide. However, the quality of information varies and you need to be a critical thinker."},
+  {id:"s2",tt:"\uD83D\uDCF1 Part 2 \u2014 Voicemail 1",ins:"Leave a voicemail. 20s prep, 40s speak. \uD83C\uDFA4",
+    sc:"You are a university student. Your professor has asked students to give a presentation next week, but you have a scheduling conflict. Leave a voicemail for the professor.",
+    bul:["Say who you are and which class you are in","Explain the scheduling problem","Suggest an alternative arrangement"],pr:20,sk:40,
+    model:"Good morning Professor Bradley, this is Sedat Coskun from your Tuesday morning Research Methods class. I am calling about the presentation scheduled for next Tuesday. Unfortunately, I have a medical appointment that morning which I have been waiting months for and cannot reschedule. Would it be possible for me to present on Thursday instead, or perhaps submit a recorded video presentation? I have already prepared my slides and would not want to miss the opportunity. I apologise for the inconvenience and look forward to hearing from you. Thank you."},
+  {id:"s3",tt:"\uD83D\uDCF1 Part 2 \u2014 Voicemail 2",ins:"Listen to the voicemail, then reply. 20s prep, 40s speak. \uD83C\uDFA4",
+    au:"Hey, it is your colleague Priya. I have been asked to organise the department's end-of-year dinner. I am looking at two options: a formal dinner at the Grand Hotel, or a more casual barbecue at Riverside Park. The hotel would cost about forty pounds per person and the barbecue about fifteen. Could you let me know which you prefer? Also, do you have any ideas for entertainment? Thanks!",
+    bul:["Say which option you prefer and why","Suggest entertainment","Mention anything else to consider"],pr:20,sk:40,
+    model:"Hi Priya, thanks for organising this. I would go for the barbecue at Riverside Park. It is much more relaxed and affordable, and the weather should be nice in July. For entertainment, how about hiring a local band or setting up some outdoor games like volleyball? One thing to consider is dietary requirements. We should check if anyone is vegetarian or has allergies so we can plan the menu accordingly. Let me know if you need any help with the arrangements."},
+  {id:"s4",tt:"\uD83C\uDFA4 Part 3 \u2014 Talk",ins:"Choose 2 of the 4 photographs. Talk about the advantages and disadvantages of these ways of keeping up with the news. 30s prep, 60s speak.",
+    tp:"Your English class is discussing different ways people get their news.",opts:["Reading newspapers","Watching TV news","Following social media","Listening to podcasts"],pr:30,sk:60,
+    model:"I would choose watching TV news and following social media. Television news is produced by professional journalists who check their facts, so the information is generally reliable. You also get visual footage which helps you understand events. However, TV schedules are fixed and you cannot choose what topics to watch. Social media is very different. You can access news instantly and share stories with others. The problem is that misinformation spreads easily, and it can be difficult to tell real news from fake. On balance, I think using both together gives the best picture, but you need to be critical about what you read on social media."},
+  {id:"s5",tt:"\u2753 Part 4 \u2014 Follow-up Questions",ins:"Answer 6 questions about your talk. 30s each. \uD83C\uDFA4",qs:[
+    {q:"Do you think newspapers will disappear in the future?",t:30},
+    {q:"How can people tell the difference between real and fake news?",t:30},
+    {q:"Should children be taught media literacy at school?",t:30},
+    {q:"Do you think journalists have a difficult job? Why?",t:30},
+    {q:"How has the way people consume news changed in your lifetime?",t:30},
+    {q:"Do you think there is too much negative news? Why?",t:30}],
+    model:"Q2: People should check multiple sources before believing a story. If only one website reports something, it may not be true. Looking at established news organisations and checking the date and author are also good habits.\nQ5: When I was young, people watched the evening news on TV or read the morning paper. Now everyone checks their phone constantly. We have more information but less time to process it properly."}
+]},
+listening: {t:"Listening",tm:30,parts:[
+  {id:"l1",tt:"\uD83C\uDFA7 Part 1 \u2014 Listen & Choose Picture",ins:"\uD83D\uDD0A Listen and choose the correct picture (A, B, or C).",its:[
+    {au:"Man: I need to get my sister a birthday present. She mentioned wanting a new watch, but they can be quite pricey. Woman: What about earrings? There is a lovely jewellery shop on Bridge Street. Man: She does not have pierced ears, unfortunately. Woman: Oh, right. Well, a bracelet could work. You can find beautiful ones for under thirty pounds. Man: That is a brilliant idea. She would love a bracelet.",q:"1. What will the man buy his sister?",o:["A) \uD83D\uDCFF A bracelet","B) \uD83D\uDC8E Earrings","C) \u231A A watch"],c:0,e:"All three gifts are discussed. Watch is too expensive. Earrings ruled out (no pierced ears). They decide on a bracelet.",pics:"\uD83D\uDCFF|\uD83D\uDC8E|\u231A"},
+    {au:"Woman: Where shall we take the visitors tomorrow? The museum has a great exhibition on ancient Egypt. Man: True, but we went there last month. How about the botanical gardens? Woman: The weather forecast says rain all day, so that is risky. Man: Good point. The science centre is indoors though, and it is really hands-on. Visitors always love it. Woman: Perfect, let us book tickets.",q:"2. Where will they take the visitors?",o:["A) \uD83C\uDFDB The museum","B) \uD83C\uDF3A The botanical gardens","C) \uD83D\uDD2C The science centre"],c:2,e:"All three are discussed. Museum was visited last month. Gardens too risky in rain. Science centre wins \u2014 indoors and interactive.",pics:"\uD83C\uDFDB|\uD83C\uDF3A|\uD83D\uDD2C"},
+    {au:"Man: I have been thinking about redecorating the bedroom. What about blue? Woman: I love blue, it is so calming. But do you not think it might feel cold in winter? Man: Maybe. Yellow would be cheerful. Woman: Yellow is too bright for a bedroom though. It would keep me awake. Man: Fair enough. How about a soft green? It is warm but still relaxing. Woman: Actually, green sounds perfect. Let us get some samples.",q:"3. What colour will they choose?",o:["A) \uD83D\uDFE6 Blue","B) \uD83D\uDFE9 Green","C) \uD83D\uDFE8 Yellow"],c:1,e:"All three colours discussed. Blue too cold for winter. Yellow too bright for sleeping. They agree on soft green.",pics:"\uD83D\uDFE6|\uD83D\uDFE9|\uD83D\uDFE8"},
+    {au:"Woman: How is your course going? Man: The history module is interesting, although the workload is quite heavy. And I absolutely love the literature module, analysing all those texts. Woman: And the language module? You were worried about that one. Man: With good reason. The grammar assignments are incredibly difficult. I am definitely going to need some extra support with those. Woman: Well, at least history and literature are going well.",q:"4. Which module is the man finding difficult?",o:["A) \uD83D\uDCDC History","B) \uD83D\uDCD6 Literature","C) \uD83D\uDDE3 Language"],c:2,e:"All three modules mentioned. History is interesting, literature he loves. Language grammar is incredibly difficult \u2014 he needs extra help.",pics:"\uD83D\uDCDC|\uD83D\uDCD6|\uD83D\uDDE3"},
+    {au:"Receptionist: Good morning, Sunshine Travel. Man: I am looking at holidays in August. I had been thinking about Greece. Receptionist: Greece is very popular but nearly fully booked. We have some lovely deals for Turkey though. And Portugal is another excellent option. Man: I have already been to Turkey actually. I would prefer somewhere new. Receptionist: Then Portugal would be ideal. Beautiful beaches, great food, and there is a special offer ending this week. Man: Sounds perfect. Tell me more.",q:"5. Which holiday will the man probably book?",o:["A) \uD83C\uDDEC\uD83C\uDDF7 Greece","B) \uD83C\uDDF5\uD83C\uDDF9 Portugal","C) \uD83C\uDDF9\uD83C\uDDF7 Turkey"],c:1,e:"All three destinations discussed. Greece nearly fully booked. Turkey already visited. Portugal has availability and a special offer.",pics:"\uD83C\uDDEC\uD83C\uDDF7|\uD83C\uDDF5\uD83C\uDDF9|\uD83C\uDDF9\uD83C\uDDF7"}
+  ]},
+  {id:"l2",tt:"\uD83D\uDCDD Part 2 \u2014 Monologue (Note Completion)",ins:"\uD83C\uDFA7 Listen to a tour guide giving information about a museum. Choose A, B, or C.",
+    au:"Welcome to the National Museum of Science and Industry. My name is Rachel and I will be your guide for the next hour. Before we begin, a few practical points. The museum is spread across four floors. We will start our tour on the ground floor and work our way up. The lifts are at the far end of each corridor if anyone needs them. Photography is permitted in all galleries except the special exhibition on the third floor, where flash photography could damage the delicate items on display. Now, today's special exhibition is about the history of space exploration. It runs until the end of September and is included in your general admission ticket. There is no extra charge. The museum shop is on the ground floor near the exit. It stocks a wonderful range of books, models, and educational toys. The cafe is on the second floor and serves hot and cold meals until three thirty. After that, only drinks and snacks are available. One thing I should mention: our most popular interactive exhibit, the flight simulator, is temporarily closed for maintenance. It should reopen next week. However, the virtual reality experience on the fourth floor is open and is completely free for all visitors today as a special promotion. Any questions before we start?",
+    qs:[
+      {q:"Photography is not allowed:",o:["A) anywhere in the museum","B) in the special exhibition \uD83D\uDCF5","C) on the ground floor only"],c:1,e:"Permitted everywhere except the special exhibition on the third floor."},
+      {q:"The space exploration exhibition:",o:["A) is included in the ticket price \uD83C\uDF1F","B) costs extra on top of admission","C) is a permanent collection"],c:0,e:"Included in general admission. No extra charge. Runs until end of September so it is temporary."},
+      {q:"The cafe stops serving full meals at:",o:["A) two o\u2019clock","B) three thirty \u2615","C) four o\u2019clock"],c:1,e:"Hot and cold meals until three thirty. After that only drinks and snacks."},
+      {q:"The flight simulator is currently:",o:["A) fully operational","B) free for visitors","C) closed for maintenance \uD83D\uDD27"],c:2,e:"Tricky! The VR experience is free today. The flight simulator is closed for maintenance."},
+      {q:"The virtual reality experience is today:",o:["A) completely free \uD83C\uDD93","B) closed to the public","C) available at half price"],c:0,e:"Free for all visitors today as a special promotion."}
+    ]},
+  {id:"l3",tt:"\uD83D\uDC6B Part 3 \u2014 Matching Opinions",ins:"\uD83C\uDFA7 Listen to a man and a woman discussing the changes in their local town centre. Match the opinions to the woman, the man, or both.",
+    au:"Man: Have you noticed how much the town centre has changed in the last couple of years? It is almost unrecognisable. Woman: I know what you mean. Every time I go in there seems to be another new coffee shop or restaurant opening up. Man: And I think that is a wonderful thing, personally. The food scene has improved enormously. There is so much more choice than there used to be. I mean, five years ago, you had two fish and chip shops and a pizza takeaway. Now you have got Thai, Mexican, Japanese, everything. Woman: Absolutely. I love having different cuisines on my doorstep. It makes eating out so much more interesting. My husband and I try a new place every month. Man: Great idea. The thing that really bothers me, though, is the traffic. All these new developments have brought so many more cars into the centre. It is absolutely gridlocked most evenings now. Last Thursday it took me forty-five minutes just to get from the car park to the ring road. That is ridiculous. Woman: Really? I have to say I have not found it that bad. But then I cycle everywhere, so traffic does not really affect me directly. I can see why it would be frustrating if you drive though. Man: Lucky you. And then there are the parking charges. Have you seen how much they are now? They have literally doubled since last year. Two pounds fifty an hour! Even a quick trip to the shops ends up costing a fortune in parking. Woman: Now that I definitely agree about. It is absolutely ridiculous. I do not drive often, but when I do, I am shocked by how much it costs just to park for an hour. It is putting people off coming into town altogether. Man: Exactly. That is my point. Now, one really positive thing is the new arts centre on Victoria Street. Have you been yet? Woman: I have not been myself, no, but I have heard wonderful things about it. My colleague Sarah went to a jazz concert there last month and said the acoustics were amazing. She said it felt like being at a proper London venue. Man: I went to a comedy night there last week. It was absolutely brilliant. The atmosphere was fantastic. And I looked at the programme for the next few months and it is really diverse. Theatre, live music, film screenings, workshops. There is genuinely something for everyone. Woman: I really must go soon. You know what, I think it is great that the council chose to invest in culture rather than just more retail. We have enough shops. What we needed was something for the community. Man: I could not agree more. That was a very smart decision. I just hope they keep it going.",
+    its:[
+      {s:"1. The variety of restaurants is a positive change.",c:"both"},
+      {s:"2. Traffic in the town centre has become a real problem.",c:"man"},
+      {s:"3. Parking charges have become too expensive.",c:"both"},
+      {s:"4. Has personally been to the new arts centre.",c:"man"},
+      {s:"5. Cycling is a practical way to avoid traffic.",c:"woman"},
+      {s:"6. The town needed cultural investment, not more shops.",c:"both"}
+    ]},
+  {id:"l4",tt:"\uD83C\uDFA7 Part 4 \u2014 Short Extracts (MCQ)",ins:"\uD83D\uDD0A Listen and choose A, B, or C.",its:[
+    {au:"Man: Did you manage to sell your old car in the end? I know you had been trying for weeks. Woman: Eventually, yes, but it was quite a saga. I started by putting an advert online with photos and everything. I got loads of enquiries, probably about twenty messages in the first couple of days. But here is the thing, not a single person actually came to see the car. They would ask questions, haggle over the price by text, and then just disappear. Man: That sounds frustrating. Woman: Incredibly. So then I tried a different approach and took it to that dealer on the bypass, Henderson's. He walked around it, checked the engine, and then offered me twelve hundred pounds, which was about half what it is worth. I said no thanks. Man: Good for you. So what happened? Woman: Well, in the end, it was my next-door neighbour who bought it. Her daughter had just passed her driving test and needed a cheap run-around. She gave me a fair price and everyone was happy. Man: Well, at least it went to someone you know and trust.",q:"How did the woman eventually sell her car?",o:["A) Through an online advertisement","B) To a car dealer","C) To her neighbour \uD83C\uDFE0"],c:2,e:"Tricky! Online got enquiries but no one came. Dealer's price was too low. Neighbour bought it at a fair price."},
+    {au:"Woman: Can I ask your opinion about something? I have been thinking seriously about doing a masters degree, but I am going back and forth about whether it is the right time. Man: Of course. What is holding you back? Woman: Well, the fees are significant, for a start. The course I am looking at costs almost ten thousand pounds. And if I do it, I would have to go part-time at work, which means my monthly income drops by about thirty per cent. So financially, it is a big hit for at least two years. Man: Those are definitely practical concerns. But what about the long-term picture? Woman: That is the thing. In the long term, it would almost certainly boost my career and my earning potential. People with a masters in my field earn on average fifteen per cent more. And it would open doors to more senior positions. Man: Then it sounds to me like the answer is pretty clear, does it not? Sometimes you have to invest in yourself, even if it means short-term sacrifice. Woman: You are right, actually. Hearing you say it out loud makes it seem more obvious. I think I am going to apply for the January intake.",q:"What is the woman's main hesitation about the masters?",o:["A) She doubts it will help her career","B) She is worried about the financial impact \uD83D\uDCB8","C) She does not have enough time to study"],c:1,e:"Tricky! She knows it will boost her career significantly. Her concern is fees and reduced income."},
+    {au:"Man: So, I have been on a bit of a health kick lately. I decided three weeks ago to cut out all added sugar from my diet. Completely. No chocolate, no biscuits, no fizzy drinks, nothing. Woman: Wow, that is quite extreme. How is it going? Man: Well, the first week was honestly terrible. I had constant headaches, I felt exhausted all the time, and I was incredibly irritable. My family were ready to hide from me. Woman: That sounds like withdrawal symptoms. Man: That is exactly what it was. But here is the good news. From about day ten onwards, I started to feel amazing. My energy levels are so much more stable throughout the day. No more of that mid-afternoon crash where you just want to fall asleep at your desk. Woman: That is impressive. What about cravings? Do you still want sweet things? Man: Surprisingly, the cravings have mostly gone. I barely think about chocolate anymore. The hardest part now, honestly, is eating out. You would not believe how much hidden sugar there is in restaurant food. Sauces, dressings, even bread. It is everywhere. Woman: Have you lost any weight? Man: A couple of kilos, but honestly that was never really the goal. I just wanted to feel better, and I genuinely do. I sleep better, I think more clearly, and I have more energy for exercise. I wish I had done this years ago.",q:"What does the man currently find most challenging?",o:["A) Eating at restaurants \uD83C\uDF7D\uFE0F","B) The physical withdrawal symptoms","C) Resisting cravings for sweet food"],c:0,e:"Tricky! Withdrawal was the first week only. Cravings are mostly gone. Hidden sugar in restaurant food is the current problem."},
+    {au:"Woman: I have just come back from the most incredible holiday in Iceland. It completely blew me away. We saw the Northern Lights, which was absolutely magical. We visited natural hot springs, went whale watching, and drove along the coast past these enormous glaciers. Man: That sounds absolutely amazing. I have always wanted to go. Was it expensive? Woman: Well, here is the thing. The flights were actually quite reasonable. We found a good deal, about two hundred pounds return. And the guesthouse we stayed at was charming, really cosy, and surprisingly affordable. About sixty pounds a night for a double room. Man: That does not sound bad at all. Woman: No. The surprise, the real shock, was the food. Eating out was astronomically expensive. A simple bowl of soup and a sandwich cost about thirty pounds. A proper evening meal was easily fifty pounds per person, sometimes more. We ended up cooking in the guesthouse kitchen most evenings just to keep costs down. Man: Fifty pounds for dinner? That would definitely put me off. Woman: I understand that reaction. But honestly, despite the food prices, it was worth every single penny. The scenery alone makes up for everything. I have never seen anything so beautiful in my life.",q:"What surprised the woman most about Iceland?",o:["A) The cost of the flights","B) The price of eating out \uD83C\uDF7D\uFE0F","C) The standard of the accommodation"],c:1,e:"Flights were reasonable, guesthouse affordable. The SURPRISE was how shockingly expensive restaurant food was."},
+    {au:"Man: Have you started thinking about your retirement at all? Pensions and that sort of thing? Woman: Not seriously, no. I know I should, but honestly there is always something more urgent to deal with. The mortgage, the kids' school fees, the car that needs replacing. Retirement feels like it is a million years away. Man: I know the feeling. I was exactly the same until I went to a financial planning seminar at work last month. It really opened my eyes. Woman: What sort of things did you learn? Man: Mainly how big a difference it makes if you start saving early. It is all about compound interest. Even putting away fifty pounds a month in your twenties can turn into a huge sum by the time you are sixty-five. Much more than if you start saving three hundred a month in your fifties. Woman: When you put it like that, it sounds obvious. I suppose the thing that stops me, apart from the cost, is all the jargon. Pensions, ISAs, annuities, defined benefit, defined contribution. Every time I try to read about it, my eyes glaze over. It is completely overwhelming. Man: That is exactly how I felt before the seminar. But the speaker was brilliant. She explained everything in plain English, no jargon at all. I can send you the recording if you like. Woman: That would honestly be really helpful. Maybe it is time I stopped burying my head in the sand.",q:"What is mainly stopping the woman from planning her retirement?",o:["A) She does not earn enough to save","B) She does not believe pensions are worthwhile","C) She finds the financial terminology confusing \uD83E\uDD14"],c:2,e:"She says the jargon is overwhelming and her eyes glaze over when she tries to read about it."}
+  ]}
+]},
+reading: {t:"Reading",tm:35,parts:[
+  {id:"r1",tt:"\uD83D\uDCF0 Part 1 \u2014 Short Texts",ins:"\uD83D\uDCD6 Read each text and choose A, B, or C.",its:[
+    {tx:'<div class="prompt-box"><div class="from-line">FROM: Riverside Gym</div><div class="from-line">TO: All Members</div><br>We are delighted to announce that our refurbished swimming pool will reopen on Monday 3rd April. As a thank you for your patience during the renovation, all members will receive one free guest pass, valid until the end of May. These can be collected from reception.</div>',q:"What is the gym offering members?",o:["A) A free pass for someone they know","B) A discount on their next membership renewal","C) Free swimming lessons in the new pool"],c:0,e:"One free guest pass means they can bring someone. Not a discount or swimming lessons."},
+    {tx:'<div class="prompt-box"><strong>Staff Noticeboard</strong><br><br>Please be aware that the car park will be resurfaced over the weekend of 18\u201319 November. During this time, staff should use the overflow car park behind Building C. This is a five-minute walk from the main entrance. Normal parking will resume on Monday 20th.</div>',q:"What does this notice tell staff?",o:["A) The car park is permanently changing location","B) They should park elsewhere this weekend","C) They need to arrive earlier on Monday"],c:1,e:"Temporary change for the resurfacing weekend. Normal parking resumes Monday."},
+    {tx:'<div class="prompt-box" style="background:#d4edda;border-color:#b8d4be">Hi Chris, I managed to get tickets for the jazz festival! I got three because I assumed Tom would want to come too, but it turns out he is away that weekend. Do you know anyone else who might be interested? It would be a shame to waste the ticket. The festival is on Saturday 9th from 2pm. Let me know! Ava</div>',q:"Why is Ava contacting Chris?",o:["A) To invite him to a jazz festival","B) To ask him to sell a ticket for her","C) To find someone for the spare ticket"],c:2,e:"Chris already has a ticket. She needs to find someone for Tom's unused ticket."},
+    {tx:'<div class="prompt-box"><strong>Green Bean Coffee \u2014 Grand Opening!</strong><br>We are excited to open our doors on Park Lane this Saturday! As an independent roastery, we source beans directly from farmers in Colombia, Ethiopia, and Indonesia. Unlike chain coffee shops, every cup is freshly ground to order. Join us for free tastings on opening day and discover the difference quality makes.</div>',q:"What does the advert emphasise?",o:["A) The shop\u2019s low prices compared to chains","B) The freshness and quality of its coffee","C) The variety of food on the menu"],c:1,e:"Freshly ground to order, sourced directly from farmers, discover the difference quality makes."},
+    {tx:'<div class="prompt-box">Emma,<br>I spoke to the electrician about the kitchen lights. He can come on Thursday or Friday this week. Thursday is better for me because I have a meeting on Friday morning. Could you check if either day works for you and let me know? Also, he said he needs access to the fuse box, which I think is in the cupboard under the stairs. Can you make sure it is not blocked?<br>Dan</div>',q:"What does Dan want Emma to do?",o:["A) Confirm her availability and prepare the cupboard","B) Fix the lights herself before Thursday","C) Cancel her Friday meeting to let the electrician in"],c:0,e:"He asks her to check which day works AND make sure the fuse box is accessible."},
+    {tx:'<div class="prompt-box" style="background:#d4edda;border-color:#b8d4be">I signed up for one of those meal kit delivery services. The ingredients arrive pre-measured with recipe cards, so there is no waste and no thinking involved. The food itself has been surprisingly good \u2014 much better than I expected. My only issue is the packaging. Every item comes individually wrapped in plastic, which seems completely unnecessary for a company that claims to be eco-friendly. I will keep using it for now, but I hope they sort out the packaging soon.</div>',q:"What bothers the blogger about the service?",o:["A) The quality of the ingredients","B) The complexity of the recipes","C) The amount of plastic packaging"],c:2,e:"Food is surprisingly good and recipes are easy. The excessive plastic packaging contradicts their eco claims."}
+  ]},
+  {id:"r2",tt:"\uD83D\uDCDA Part 2 \u2014 Multiple Matching",ins:"\uD83D\uDD0D Read about four volunteering opportunities. Then match each person (1\u20136) to the best option (A\u2013D).",
+    txs:[
+      {l:"A \u2014 Beach Cleanup Network",t:"Join weekly beach cleanups along the south coast. No experience needed and all equipment is provided. Sessions last two hours on Saturday mornings. It is a great way to meet like-minded people while making a visible difference to the environment. Volunteers often report finding the experience surprisingly therapeutic. Transport from the town centre is arranged for those without cars."},
+      {l:"B \u2014 Hospital Radio",t:"Help run our radio station that broadcasts to patients at Westfield General Hospital. We need presenters, music researchers, and technical support. A short training course is provided. Shifts are flexible and can be fitted around work or study. This is ideal for anyone interested in media or broadcasting. A confident speaking voice is an advantage but not essential."},
+      {l:"C \u2014 Literacy Tutoring Programme",t:"Volunteer two hours per week to help adults improve their reading and writing skills. All tutors receive professional training and ongoing support from a qualified coordinator. Sessions take place in libraries and community centres across the city. This is a deeply rewarding role that makes a genuine difference to people\u2019s confidence and employment prospects. A DBS check is required."},
+      {l:"D \u2014 Community Allotment Project",t:"Help transform an abandoned plot of land into a thriving community garden. Tasks include planting, building raised beds, and organising workshops on growing vegetables. The project welcomes people of all ages and abilities. Children must be accompanied by an adult. The allotment is open every day and you can drop in whenever you have time. No gardening knowledge is needed."}
+    ],
+    qs:[
+      {q:"1. Fatma wants to help the environment on weekends. She does not drive but wants to meet people with similar values.",c:"A",e:"Beach Cleanup is Saturday mornings, environmental, social, and provides transport."},
+      {q:"2. Kerem is a university student interested in a media career. He needs something with flexible hours.",c:"B",e:"Hospital Radio involves broadcasting, has flexible shifts, good for media interest."},
+      {q:"3. Aylin is a retired teacher who wants to use her skills to help people gain confidence.",c:"C",e:"Literacy Tutoring helps adults learn to read and write, boosting confidence and employability."},
+      {q:"4. Mehmet wants an activity he can do with his young daughter whenever they are free.",c:"D",e:"Community Allotment welcomes all ages including children with adults, drop in any time."},
+      {q:"5. Sara wants something she can fit around her full-time job, ideally involving technology.",c:"B",e:"Hospital Radio has flexible shifts and technical support roles."},
+      {q:"6. Deniz has no specific skills but wants physical outdoor activity that helps the community.",c:"A",e:"Beach Cleanup needs no experience, is outdoors and physical, visible community benefit."}
+    ]},
+  {id:"r3",tt:"\uD83D\uDCC4 Part 3 \u2014 Gapped Text",ins:"\u2702\uFE0F Six sentences are missing. Choose A\u2013G for each gap. One sentence is extra.",
+    passage:"Sleep is one of the most important factors in maintaining good health, yet millions of people around the world struggle to get enough of it. Modern life, with its demands and distractions, has made quality sleep harder to achieve than ever before. [GAP_1]\n\nThe consequences of poor sleep extend far beyond feeling tired the next day. [GAP_2] Studies have linked chronic sleep deprivation to a range of serious conditions including heart disease, diabetes, and depression.\n\nOne of the biggest enemies of sleep in the modern age is the screen. [GAP_3] The blue light emitted by phones, tablets, and laptops suppresses the production of melatonin, the hormone that tells our brain it is time to sleep.\n\nExperts recommend establishing a consistent bedtime routine to improve sleep quality. [GAP_4] Simple habits such as reading a book, taking a warm bath, or practising breathing exercises can signal to the body that it is time to wind down.\n\n[GAP_5] Caffeine, for example, can remain in the body for up to eight hours, meaning an afternoon coffee could still be affecting you at midnight.\n\nThe good news is that small changes can make a big difference. [GAP_6] For most people, improving sleep does not require medication or expensive treatment, just a willingness to prioritise rest and make a few adjustments to their daily routine.",
+    sents:[
+      "A) What we eat and drink during the day also plays a significant role in how well we sleep at night.",
+      "B) This means going to bed and waking up at the same time every day, even at weekends.",
+      "C) Research consistently shows that adults need between seven and nine hours of sleep per night.",
+      "D) Many people use electronic devices right up until the moment they try to fall asleep.",
+      "E) People who make even one or two positive changes to their sleep habits often notice improvements within days.",
+      "F) Lack of sleep affects concentration, memory, mood, and the body\u2019s ability to fight infection.",
+      "G) Sleeping pills are the most effective solution for people with chronic insomnia."
+    ],
+    gaps:[{g:1,c:2},{g:2,c:5},{g:3,c:3},{g:4,c:1},{g:5,c:0},{g:6,c:4}]
+  },
+  {id:"r4",tt:"\uD83D\uDCF0 Part 4 \u2014 Long Text",ins:"\uD83D\uDCD6 Read the article. For questions 1\u20134, choose A, B, or C.",
+    pas:{ti:"The Surprising Power of Walking",tx:"In a world obsessed with high-intensity workouts and expensive gym memberships, one of the most effective forms of exercise is also the simplest and cheapest: walking. While it may lack the glamour of a spinning class or the intensity of CrossFit, research increasingly shows that regular walking delivers remarkable benefits for both physical and mental health.\n\nA major study by the University of Cambridge found that just twenty minutes of brisk walking per day reduced the risk of premature death by nearly a third. The researchers noted that the benefits were even greater for people who were previously inactive, suggesting that even small increases in activity can have a profound effect. Walking also strengthens the heart, improves circulation, and helps maintain a healthy weight without putting excessive stress on joints.\n\nPerhaps even more impressive are the mental health benefits. A growing body of evidence shows that walking, particularly in green spaces, significantly reduces symptoms of anxiety and depression. Dr Sarah Mitchell, a psychologist specialising in exercise and mental health, explains that walking combines physical movement with sensory engagement, meaning that the sights, sounds, and smells of the natural world help to calm the mind in ways that a treadmill cannot replicate.\n\nSome of history\u2019s greatest thinkers were devoted walkers. Charles Darwin had a daily walking route that he called his thinking path. Steve Jobs was famous for conducting meetings while walking. Studies have confirmed what they instinctively knew: walking boosts creative thinking. One experiment at Stanford University found that participants generated sixty per cent more creative ideas while walking than while sitting.\n\nDespite all this evidence, walking is often dismissed as not being real exercise. Mitchell believes this attitude needs to change. Walking is accessible to almost everyone, requires no equipment or training, and can be done anywhere at any time. For people who find the gym intimidating or who struggle with motivation, walking is the perfect starting point on the path to better health."},
+    qs:[
+      {q:"What did the Cambridge study find about walking?",o:["A) It is only beneficial for people who are already fit","B) A short daily walk significantly reduces health risks","C) It needs to be combined with other exercise to be effective"],c:1,e:"Twenty minutes of brisk walking reduced risk of premature death by nearly a third."},
+      {q:"According to Dr Mitchell, why is walking outdoors better than using a treadmill?",o:["A) It burns more calories","B) It engages the senses and calms the mind","C) It is easier on the joints"],c:1,e:"Sights, sounds, and smells of nature calm the mind in ways a treadmill cannot replicate."},
+      {q:"What did the Stanford University experiment show?",o:["A) Walking increases creative thinking significantly","B) Walking improves memory and concentration","C) Walking reduces stress hormones in the body"],c:0,e:"Participants generated sixty per cent more creative ideas while walking than sitting."},
+      {q:"What is the main message of the article?",o:["A) People should cancel their gym memberships","B) Walking is the only exercise most people need","C) Walking is undervalued as a form of exercise"],c:2,e:"Walking is often dismissed but delivers remarkable benefits. Mitchell says this attitude needs to change."}
+    ]}
+]},
+writing: {t:"Writing",tm:45,parts:[
+  {id:"w1",tt:"\u2709\uFE0F Part 1 \u2014 Email (80\u2013130 words)",ins:"\uD83D\uDCE7 Read the email from the festival organiser. Then write a reply including the three notes.",
+    inputEmail:{from:"Ms Chen, Food Festival Organiser",subject:"Annual Food Festival \u2014 Volunteers needed",
+      body:"Dear Volunteer,\n\nThank you for offering to help at this year\u2019s food festival on 20th August.",
+      note1:{text:"We have several roles available: serving food, greeting visitors, or helping with setup the day before. Which would you prefer?",note:"Choose one and say why ..."},
+      note2:{text:"The festival runs from 11am to 8pm. We need volunteers for either the morning or afternoon shift.",note:"Say which shift and explain ..."},
+      note3:{text:"Volunteers receive free entry and a meal voucher. Is there anything else you would like to know?",note:"Ask about ..."}
+    },
+    wr:{mn:80,mx:130},
+    model:"Dear Ms Chen,\n\nThank you for the opportunity to volunteer at the food festival. I would prefer to help with greeting visitors because I enjoy meeting people and I speak several languages, which could be useful with international visitors.\n\nThe afternoon shift would suit me better as I have a morning commitment that day. I should be available from about twelve thirty onwards.\n\nThe free entry and meal voucher sound wonderful, thank you. Could you let me know what the dress code is for volunteers? I want to make sure I wear something appropriate. Also, is parking available at the venue?\n\nI look forward to hearing from you.\n\nBest regards,\nSedat\n[112 words]"},
+  {id:"w2e",tt:"\u270D\uFE0F Part 2 \u2014 Essay (100\u2013160 words)",ins:"\uD83D\uDCDD You have had a class discussion on health and fitness. Your teacher now wants you to write an essay. Write 100\u2013160 words.",
+    pr:"The title of the essay is:\n\nIs it the responsibility of schools to ensure children are physically active?\n\nWrite your essay.",
+    wr:{mn:100,mx:160},
+    model:"Many children today lead increasingly sedentary lives, spending hours in front of screens rather than playing outdoors. This raises the question of whether schools should take responsibility for ensuring children get enough physical activity.\n\nThere are strong arguments in favour. Schools have the structure and resources to provide regular exercise through PE lessons, sports clubs, and active break times. For children whose families cannot afford sports activities, school may be the only place where they have the opportunity to be active.\n\nHowever, some argue that health is primarily a family responsibility. Parents should encourage their children to walk, cycle, and play outside. Schools already have a demanding academic curriculum and adding more physical activity could reduce time for other subjects.\n\nIn my view, schools and families should share this responsibility. A combined effort is the most effective way to keep children healthy and active.\n[148 words]"},
+  {id:"w2a",tt:"\uD83D\uDCF0 Part 2 \u2014 Article (100\u2013160 words)",ins:"\uD83D\uDCDD You have seen the following advert in an online magazine for English language students. Write an article for the magazine. Write 100\u2013160 words.",
+    pr:"Learning from mistakes\n\nWrite an article about a mistake you made and what you learned from it. How did the experience change you? Would you do anything differently?\n\nThe best articles will be published next month.",
+    wr:{mn:100,mx:160},
+    model:"The Mistake That Taught Me Everything\n\nTwo years ago, I was offered the chance to present my research at an international conference. Feeling confident, I barely prepared. I thought I knew my material well enough to speak without notes.\n\nThe result was a disaster. I lost my train of thought halfway through, repeated myself several times, and ran out of things to say with five minutes still on the clock. The audience was polite, but I could see the confusion on their faces.\n\nI was embarrassed, but that experience taught me a lesson I have never forgotten: talent without preparation is worthless. Since then, I rehearse every presentation multiple times and always prepare more material than I need.\n\nThe confidence that comes from thorough preparation is far more valuable than the false confidence of assuming you will be fine.\n[145 words]"}
+]}
+};
+/* ════════ STATE ════════ */
+var S={scr:"welcome",pi:0,ans:{},wt:{},sub:{},ts:0,tint:null,ton:false,sp:{ph:"idle",cd:0,iv:null,cq:0},lc:{},pa:null,sm:{}};
+var EL=document.getElementById("app");
+
+function stTmr(m){clearInterval(S.tint);S.ts=m*60;S.ton=true;S.tint=setInterval(function(){if(S.ts>0){S.ts--;var e=document.querySelector(".tmr");if(e){var mm=Math.floor(S.ts/60),ss=S.ts%60;e.textContent="\u23F1 "+String(mm).padStart(2,"0")+":"+String(ss).padStart(2,"0");e.className="tmr"+(S.ts<120?" w":"");}}else{clearInterval(S.tint);S.ton=false;}},1000);}
+function ft(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");}
+function ky(p,q){return p+"_"+q;}
+function sa(m,p,q,v){if(!S.ans[m])S.ans[m]={};S.ans[m][ky(p,q)]=v;}
+function ga(m,p,q){return S.ans[m]?S.ans[m][ky(p,q)]:undefined;}
+function wc(t){return t&&t.trim()?t.trim().split(/\s+/).length:0;}
+function clr(){if(S.sp.iv)clearInterval(S.sp.iv);SR.stop();S.sp={ph:"idle",cd:0,iv:null,cq:0};}
+
+function R(noScroll){
+var sy=window.scrollY;
+var mc=document.querySelector(".mc");
+var h_hdr=rH();
+var h_body="";
+if(S.scr==="welcome")h_body=rW();else if(S.scr==="speaking")h_body=rSp();else if(S.scr==="listening")h_body=rLi();else if(S.scr==="reading")h_body=rRd();else if(S.scr==="writing")h_body=rWr();else if(S.scr==="results")h_body=rRs();
+/* If .mc already exists, only update its content + header — avoids full DOM destruction */
+if(mc&&noScroll!==false){
+  var hdr=document.querySelector(".hdr");
+  if(hdr){var tmp=document.createElement("div");tmp.innerHTML=h_hdr;var newHdr=tmp.querySelector(".hdr");if(newHdr)hdr.parentNode.replaceChild(newHdr,hdr);}
+  mc.innerHTML=h_body;
+  bind();
+  window.scrollTo(0,sy);
+}else{
+  EL.innerHTML=h_hdr+'<div class="mc">'+h_body+"</div>";
+  bind();
+  if(noScroll===false)window.scrollTo(0,0);
+  else window.scrollTo(0,sy);
+}
+}
+
+/* Lightweight timer update — only changes the timer text, no full DOM rewrite */
+function updateTimer(){
+  var el=document.getElementById("sp-timer");
+  if(el){
+    el.textContent=(S.sp.ph==="speaking"?"\uD83D\uDD34 ":"\u23F1 ")+S.sp.cd+"s";
+    if(S.sp.cd<=5&&S.sp.ph==="speaking")el.className="stm rc";
+  }
+}
+
+function rH(){var ms=["speaking","listening","reading","writing"],ic={speaking:"\uD83C\uDFA4",listening:"\uD83C\uDFA7",reading:"\uD83D\uDCD6",writing:"\u270D\uFE0F"},nm={speaking:"Speaking",listening:"Listening",reading:"Reading",writing:"Writing"};
+return'<div class="hdr"><div class="ht"><div class="la"><div class="li">OTE</div><div class="lt"><h1>Oxford Test of English</h1><span>B2 \u2014 Mock Test 6</span></div></div><div>'+(S.ton?'<div class="tmr'+(S.ts<120?" w":"")+'">\u23F1 '+ft(S.ts)+'</div>':"")+'</div></div><div class="mn">'+ms.map(function(m){return'<div class="mt'+(S.scr===m?" ac":"")+'" data-mod="'+m+'">'+ic[m]+" "+nm[m]+(S.sub[m]?'<span class="tb">\u2713</span>':"")+"</div>";}).join("")+"</div></div>";}
+
+function rW(){return'<div style="text-align:center;padding:40px 14px;animation:fi .6s"><h2 style="font-family:DM Serif Display,serif;font-size:30px;color:var(--nv);margin-bottom:8px">\uD83D\uDCD8 Mock Test 6</h2><p style="color:var(--tm);font-size:15px;max-width:520px;margin:0 auto 10px">\uD83C\uDFA7 Listening dinle \u2022 \uD83C\uDFA4 Speaking kaydet \u2022 \uD83D\uDCD6 Reading \u00E7\u00F6z \u2022 \u270D\uFE0F Writing yaz<br><br>Ger\u00E7ek OTE B2 format\u0131nda interaktif mock test!</p><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:400px;margin:18px auto"><div style="background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);border-radius:8px;padding:10px;font-size:12px">\uD83D\uDDE3\uFE0F <strong>Speaking</strong><br>Mikrofon kayd\u0131 + zamanlay\u0131c\u0131</div><div style="background:rgba(46,205,167,.08);border:1px solid rgba(46,205,167,.2);border-radius:8px;padding:10px;font-size:12px">\uD83C\uDFA7 <strong>Listening</strong><br>Sesli dinleme + soru \u00E7\u00F6zme</div><div style="background:rgba(74,144,217,.08);border:1px solid rgba(74,144,217,.2);border-radius:8px;padding:10px;font-size:12px">\uD83D\uDCD6 <strong>Reading</strong><br>6 k\u0131sa metin, e\u015Fle\u015Ftirme, bo\u015Fluk</div><div style="background:rgba(232,114,92,.08);border:1px solid rgba(232,114,92,.2);border-radius:8px;padding:10px;font-size:12px">\u270D\uFE0F <strong>Writing</strong><br>Email + Essay/Article</div></div><div style="display:inline-block;background:linear-gradient(135deg,var(--gd),#c4942f);color:#fff;padding:5px 16px;border-radius:20px;font-weight:600;font-size:13px;margin-bottom:20px">\uD83C\uDFAF Hedef: 116+</div><br><button class="bp" data-go="speaking">\uD83D\uDE80 S\u0131nava Ba\u015Fla</button></div>';}
+
+function mkAP(id,lab,tit){var c=S.lc[id]||0,pg=S.pa===id;return'<div class="ap"><button class="plb'+(pg?" pg":"")+'" data-au="'+id+'"'+(c>=1?" disabled":"")+'><svg viewBox="0 0 24 24"><path d="'+(pg?"M6 4h4v16H6V4zm8 0h4v16h-4V4z":"M8 5v14l11-7z")+'"/></svg></button><div class="ai"><div class="alab">'+lab+'</div><div class="atit">'+tit+'</div><div class="awv'+(pg?" pg":"")+'"><span style="height:8px"></span><span style="height:14px"></span><span style="height:6px"></span><span style="height:18px"></span><span style="height:10px"></span></div><div class="lcnt">\u25B6 '+c+'/2</div></div></div>';}
+function mkMA(k,m){if(!m)return"";var s=S.sm[k];return'<button class="matg" data-ma="'+k+'">\uD83D\uDCDD '+(s?"Gizle":"Model Cevap")+"</button>"+(s?'<div class="mabx"><h4>\uD83D\uDCDD Model Answer</h4><div>'+m+"</div></div>":"");}
+function mkVM(p){var sp=S.sp,rk="vm_"+S.pi,h='<div style="text-align:center;margin:12px 0">';if(sp.ph==="idle")h+='<button class="rb" data-vms data-pr="'+p.pr+'" data-sk="'+p.sk+'">\u25B6 Haz\u0131rl\u0131k ('+p.pr+"s)</button>";else if(sp.ph==="prep")h+='<div class="stm" id="sp-timer">\u23F1 '+sp.cd+"s</div>";else if(sp.ph==="speaking")h+='<div class="stm rc" id="sp-timer">\uD83D\uDD34 '+sp.cd+"s</div>";else if(sp.ph==="done")h+='<div style="color:var(--ok);font-weight:600">\u2705 Tamamland\u0131!</div>'+(REC.has(rk)?'<div style="margin-top:8px"><p style="font-size:11px;color:var(--tlt);margin-bottom:4px">\uD83C\uDFA4 Kayd\u0131n\u0131z\u0131 dinleyin:</p><audio controls src="'+REC.get(rk)+'" style="max-width:280px;height:36px"></audio></div>':'');return h+"</div>";}
+function mkQ(m,pi,qi,qt,os,co,ex,sb,an){var h='<div class="qc"><div class="qn">Q'+(qi+1)+'</div><div class="qt">'+qt+'</div><div class="ol">';for(var i=0;i<os.length;i++){var c="ob";if(an===i)c+=" se";if(sb&&i===co)c+=" co";if(sb&&an===i&&i!==co)c+=" wr";h+='<div class="'+c+'" data-m="'+m+'" data-p="'+pi+'" data-q="'+qi+'" data-o="'+i+'"><span class="olet">'+String.fromCharCode(65+i)+"</span><span>"+os[i].substring(3)+"</span></div>";}h+="</div>";if(sb)h+='<div class="eb"><strong>\u2713</strong> '+ex+"</div>";return h+"</div>";}
+function mkNv(mod){var ps=DATA[mod].parts;return'<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190 \u00D6nceki</button>':'<button class="bs" data-a="hm">\uD83C\uDFE0 Geri</button>')+'<div>'+(S.pi<ps.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="'+mod+'">\u2705 Tamamla</button>')+"</div></div>";}
+
+/* ═══ SPEAKING ═══ */
+function rSp(){var p=DATA.speaking.parts[S.pi],h='<div class="qs"><div class="ph c1"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+/* Mic activation banner — click once, stays active for all questions */
+if(!REC.ready){h+='<div style="background:rgba(232,114,92,.08);border:1px solid rgba(232,114,92,.2);border-radius:10px;padding:14px;margin-bottom:14px;text-align:center"><p style="font-size:13px;color:var(--nv);margin-bottom:8px">\uD83C\uDFA4 Ses kayd\u0131 i\u00E7in mikrofonu etkinle\u015Ftirin</p><button class="rb" style="background:var(--tl)" data-micinit>\uD83D\uDD0A Mikrofonu A\u00E7</button></div>';}
+else{h+='<div style="background:rgba(46,205,167,.06);border:1px solid rgba(46,205,167,.15);border-radius:8px;padding:8px 14px;margin-bottom:14px;text-align:center;font-size:11px;color:var(--tl)">\u2705 Mikrofon aktif</div>';}
+var partKey="sp_part_"+S.pi;
+/* Part 1 & Part 4: Question-based with single recording per part */
+if(p.qs){var qs=p.qs,cq=S.sp.cq;
+for(var i=0;i<qs.length;i++){var act=i===cq,dn=i<cq;
+h+='<div class="spb" style="opacity:'+(dn?.5:act?1:.6)+'"><div>'+(dn?"\u2705":"\uD83C\uDFA4")+"</div><h4>Q"+(i+1)+"</h4><p style='color:var(--tm);font-size:13px'>"+qs[i].q+"</p>"+(act?'<div class="stm'+(S.sp.ph==="speaking"?" rc":"")+'" id="sp-timer">'+(S.sp.ph==="speaking"?"\uD83D\uDD34 ":"\u23F1 ")+S.sp.cd+"s</div><br>"+(S.sp.ph==="idle"?'<button class="rb" data-spq="'+i+'">\uD83D\uDD0A Dinle & Cevapla</button>':"")+(S.sp.ph==="speaking"&&SR.active?'<div style="margin-top:8px;padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div>':""):"")+"</div>";}
+/* After all questions done: single record & playback for the whole part */
+if(cq>=qs.length){h+='<p style="text-align:center;color:var(--ok);font-weight:600;padding:14px">\u2705 Tamamland\u0131!</p>';
+h+='<div style="text-align:center;padding:12px;background:rgba(46,205,167,.05);border:1px solid rgba(46,205,167,.2);border-radius:12px;margin:10px 0">';
+h+='<p style="font-size:13px;font-weight:600;color:var(--nv);margin-bottom:8px">\uD83C\uDFA4 Kendinizi kaydedin ve dinleyin</p>';
+h+='<p style="font-size:11px;color:var(--tlt);margin-bottom:10px">Sorular\u0131 tekrar okuyup cevaplar\u0131n\u0131z\u0131 ba\u015Ftan sona kaydedin</p>';
+if(!REC.recording){h+='<button class="rb" style="background:var(--tl)" data-recpart="'+partKey+'">\uD83D\uDD34 Kayda Ba\u015Fla</button>';}
+else{h+='<button class="rb" style="background:var(--cr)" data-recstop="'+partKey+'">\u23F9 Kayd\u0131 Durdur</button>';}
+if(REC.has(partKey)){h+='<div style="margin-top:10px"><audio controls src="'+REC.get(partKey)+'" style="max-width:300px;height:36px"></audio></div>';}
+h+='</div>';}
+h+=mkMA("sp_"+p.id,p.model);}
+/* Part 2: Voicemail with scenario */
+if(p.sc){h+='<div class="qc"><div class="qt">'+p.sc+'</div><ul class="bl">'+p.bul.map(function(b){return"<li>"+b+"</li>";}).join("")+"</ul></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+/* Part 2: Voicemail reply (has audio to listen first) */
+if(p.au&&!p.qs){h+=mkAP("vm_"+p.id,"Voicemail","\uD83D\uDCE9 Mesaj\u0131 dinleyin")+'<div class="qc"><div class="qt">\uD83D\uDCDD Yan\u0131t b\u0131rak\u0131n:</div><ul class="bl">'+p.bul.map(function(b){return"<li>"+b+"</li>";}).join("")+"</ul></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+/* Part 3: Topic with photo options */
+if(p.tp){h+='<div class="spb"><h4>\uD83C\uDFD9\uFE0F '+p.tp+'</h4><p style="font-size:12px;color:var(--tm);margin-bottom:8px">\uD83D\uDC47 Choose two:</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;max-width:420px;margin:0 auto">'+p.opts.map(function(o,i){return'<div style="background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);border-radius:7px;padding:8px;font-size:12px">'+(i+1)+". "+o+"</div>";}).join("")+"</div></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+h+=mkNv("speaking")+"</div>";return h;}
+
+/* ═══ LISTENING ═══ */
+function rLi(){var p=DATA.listening.parts[S.pi],h='<div class="qs"><div class="ph c2"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.its){for(var i=0;i<p.its.length;i++){var it=p.its[i],sb=S.sub[p.id],a=ga("listening",S.pi,i);if(it.au)h+=mkAP("li_"+p.id+"_"+i,"Audio "+(i+1),(it.q||it.s||"").substring(0,40));if(it.pics){var pics=it.pics.split("|");h+='<div style="display:flex;gap:8px;margin:8px 0 12px;justify-content:center">'+pics.map(function(pic,pi){return'<div style="background:var(--cw);border:2px solid var(--bd);border-radius:12px;padding:14px 20px;text-align:center;flex:1;max-width:120px"><div style="font-size:36px;margin-bottom:4px">'+pic+'</div><div style="font-size:11px;font-weight:600;color:var(--nv)">'+String.fromCharCode(65+pi)+'</div></div>';}).join("")+'</div>';}if(it.o)h+=mkQ("listening",S.pi,i,it.q,it.o,it.c,it.e,sb,a);else{var opts=["woman","man","both"],cls=sb?(a===it.c?" co":" wr"):"",res=sb?'<span style="font-size:10px;color:'+(a===it.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===it.c?"\u2713":"\u2717 "+it.c)+"</span>":"";
+h+='<div class="mi"><span class="mlab">'+(i+1)+'.</span><span style="flex:2;font-size:12px">'+it.s+'</span><select class="msel'+cls+'" data-m="listening" data-p="'+S.pi+'" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+opts.map(function(o){return'<option value="'+o+'"'+(a===o?" selected":"")+">"+o.charAt(0).toUpperCase()+o.slice(1)+"</option>";}).join("")+"</select>"+res+"</div>";}}}
+if(p.qs){if(p.au)h+=mkAP("li_"+p.id,"Monologue",p.tt);for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub[p.id],a=ga("listening",S.pi,i);h+=mkQ("listening",S.pi,i,q.q,q.o,q.c,q.e,sb,a);}}
+if(p.au&&p.its&&p.its[0]&&!p.its[0].au)h=h.replace('</div><!--ap-->','');/* matching already has main audio */
+if(p.au&&p.its&&p.its[0]&&!p.its[0].au){/* need main audio for matching */var idx=h.indexOf('<div class="mi">');if(idx>-1)h=h.substring(0,idx)+mkAP("li_"+p.id,"Conversation",p.tt)+h.substring(idx);}
+h+='<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190</button>':'<button class="bs" data-a="hm">\u2190 Geri</button>')+'<div>'+(!S.sub[p.id]?'<button class="bp" data-a="chk" data-pid="'+p.id+'">Kontrol</button> ':"")+(S.pi<DATA.listening.parts.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="listening">Tamamla \u2192</button>')+"</div></div></div>";return h;}
+
+/* ═══ READING ═══ */
+function rRd(){var p=DATA.reading.parts[S.pi],h='<div class="qs"><div class="ph"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.id==="r1"){for(var i=0;i<p.its.length;i++){var it=p.its[i],sb=S.sub.r1,a=ga("reading",0,i);h+='<div class="pb">'+it.tx+'</div>'+mkQ("reading",0,i,it.q,it.o,it.c,it.e,sb,a);}}
+if(p.id==="r2"){h+='<div class="pb scroll">'+p.txs.map(function(t){return"<h4>"+t.l+"</h4><p style='margin-bottom:14px;font-size:12px'>"+t.t+"</p>";}).join("")+"</div>";for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub.r2,a=ga("reading",1,i);var opts=p.txs.map(function(t){return t.l.charAt(0);});h+='<div class="mi"><span class="mlab">'+(i+1)+'.</span><span style="flex:2;font-size:12px">'+q.q.substring(3)+'</span><select class="msel'+(sb?(a===q.c?" co":" wr"):"")+'" data-m="reading" data-p="1" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+opts.map(function(o){return'<option value="'+o+'"'+(a===o?" selected":"")+">"+o+"</option>";}).join("")+"</select>"+(sb?'<span style="font-size:10px;color:'+(a===q.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===q.c?"\u2713":"\u2717 "+q.c)+"</span>":"")+"</div>";}}
+if(p.id==="r3"){h+='<div class="pb scroll"><p style="font-size:12px;line-height:1.9">'+p.passage.replace(/\[GAP_(\d)\]/g,'<strong style="color:var(--bl)">[Gap $1]</strong>').replace(/\n/g,"<br>")+'</p></div><div class="qc"><div class="qn">Sentences</div><div style="font-size:12px;color:var(--tm);line-height:1.8">'+p.sents.map(function(s){return"<div>"+s+"</div>";}).join("")+"</div></div>";for(var i=0;i<p.gaps.length;i++){var g=p.gaps[i],sb=S.sub.r3,a=ga("reading",2,i);h+='<div class="mi"><span class="mlab">Gap '+g.g+'</span><select class="msel'+(sb?(a===g.c?" co":" wr"):"")+'" data-m="reading" data-p="2" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+p.sents.map(function(_,si){return'<option value="'+si+'"'+(a===si?" selected":"")+">"+String.fromCharCode(65+si)+"</option>";}).join("")+"</select>"+(sb?'<span style="font-size:10px;color:'+(a===g.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===g.c?"\u2713":"\u2717 "+String.fromCharCode(65+g.c))+"</span>":"")+"</div>";}}
+if(p.id==="r4"){h+='<div class="pb scroll"><h4>'+p.pas.ti+"</h4>"+p.pas.tx.split("\n").map(function(x){return'<p style="margin-bottom:8px;font-size:12px">'+x+"</p>";}).join("")+"</div>";for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub.r4,a=ga("reading",3,i);h+=mkQ("reading",3,i,q.q,q.o,q.c,q.e,sb,a);}}
+h+='<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190</button>':'<button class="bs" data-a="hm">\u2190 Geri</button>')+'<div>'+(!S.sub[p.id]?'<button class="bp" data-a="chk" data-pid="'+p.id+'">Kontrol</button> ':"")+(S.pi<DATA.reading.parts.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="reading">Tamamla \u2192</button>')+"</div></div></div>";return h;}
+
+/* ═══ WRITING ═══ */
+function rWr(){var p=DATA.writing.parts[S.pi],wk="w_"+S.pi;
+var h='<div class="qs"><div class="ph c4"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.inputEmail){var e=p.inputEmail;h+='<div class="prompt-box"><div class="from-line">FROM: '+e.from+'</div><div class="from-line">SUBJECT: '+e.subject+'</div><br><p>'+e.body+'</p><br>';h+='<p>'+e.note1.text+'</p><p class="note">'+e.note1.note+'</p><br>';h+='<p>'+e.note2.text+'</p><p class="note">'+e.note2.note+'</p><br>';h+='<p>'+e.note3.text+'</p><p class="note">'+e.note3.note+'</p><br><p>Best wishes,<br>'+e.from.split(",")[0]+'</p></div>';}
+if(p.pr&&!p.inputEmail){h+='<div class="qc"><div class="qt" style="white-space:pre-line">'+p.pr+"</div></div>";}
+h+='<div class="qc"><textarea class="wta" data-wp="'+wk+'" placeholder="Write your response here...">'+(S.wt[wk]||"")+'</textarea><div class="wcnt" id="wc_'+wk+'">'+wc(S.wt[wk]||"")+' / '+p.wr.mn+'\u2013'+p.wr.mx+' words</div></div>';
+h+=mkMA("wr_"+wk,p.model);
+h+=mkNv("writing")+"</div>";return h;}
+
+/* ═══ RESULTS ═══ */
+function rRs(){var rc=0,rt=0,lc=0,lt=0,ru=0,lu=0;
+DATA.reading.parts.forEach(function(p,pi){if(p.its)p.its.forEach(function(it,i){rt++;var a=ga("reading",pi,i);if(a===undefined||a===null)ru++;else if(a===it.c)rc++;});if(p.qs)p.qs.forEach(function(q,i){rt++;var a=ga("reading",pi,i);if(a===undefined||a===null)ru++;else if(a===q.c)rc++;});if(p.gaps)p.gaps.forEach(function(g,i){rt++;var a=ga("reading",2,i);if(a===undefined||a===null)ru++;else if(a===g.c)rc++;});});
+DATA.listening.parts.forEach(function(p,pi){if(p.its)p.its.forEach(function(it,i){lt++;var a=ga("listening",pi,i);if(a===undefined||a===null||a==="")lu++;else if(it.o){if(a===it.c)lc++;}else{if(a===it.c)lc++;}});if(p.qs)p.qs.forEach(function(q,i){lt++;var a=ga("listening",pi,i);if(a===undefined||a===null)lu++;else if(a===q.c)lc++;});});
+var ra=rt-ru,la=lt-lu;/* answered counts */
+var rp=ra>0?Math.round(rc/ra*100):0,lp=la>0?Math.round(lc/la*100):0;
+var rScore=ra>0?Math.round(80+(rc/rt)*60):0,lScore=la>0?Math.round(80+(lc/lt)*60):0;
+var tw=0,wp=0;for(var k in S.wt){tw+=wc(S.wt[k]);wp++;}
+var wInRange=0;DATA.writing.parts.forEach(function(p,pi){var wk="w_"+pi,w=wc(S.wt[wk]||"");if(w>=p.wr.mn&&w<=p.wr.mx)wInRange++;});
+var spDone=0;for(var k in REC.store)if(k.indexOf("sp_")===0||k.indexOf("vm_")===0)spDone++;
+var avg=(rScore>0&&lScore>0)?Math.round((rScore+lScore)/2):(rScore>0?rScore:(lScore>0?lScore:0));
+var estTotal=avg;
+var lvl=estTotal>=121?"B2+":estTotal>=111?"B2":estTotal>=101?"B1+":estTotal>0?"B1":"--";
+var hit=estTotal>=116;var hitB2=estTotal>=111;
+var noData=(ru===rt&&lu===lt);
+function sc(v){return v>=121?"var(--tl)":v>=116?"var(--ok)":v>=111?"var(--bl)":v>=101?"var(--gd)":"var(--cr)";}
+return'<div style="animation:fi .6s"><div class="rh"><h2>\uD83C\uDFC6 Sonu\u00E7lar</h2>'+
+(noData?'<div style="padding:20px"><p style="font-size:16px;opacity:.9">\u26A0\uFE0F Hi\u00E7bir soru cevaplanmad\u0131</p><p style="font-size:12px;opacity:.7;margin-top:6px">Puan hesaplamak i\u00E7in Reading ve Listening sorular\u0131n\u0131 cevaplay\u0131n</p></div>':
+'<div class="scr" style="border-color:'+(hit?"var(--ok)":"var(--gd)")+'"><div class="sn">'+estTotal+'</div><div class="slb">'+lvl+'</div></div>'+
+'<p style="font-size:13px;opacity:.8">\uD83C\uDFAF Hedef: 116+ '+(hit?"\u2705 Tebrikler!":hitB2?"\u2705 B2 ge\u00E7tiniz!":"\u26A0\uFE0F Daha \u00E7al\u0131\u015Fmal\u0131s\u0131n\u0131z")+'</p>')+
+'</div>'+
+'<div class="rg">'+
+'<div class="rcd"><h4>\uD83D\uDCD6 Reading</h4>'+(ru===rt?'<div class="rsco" style="color:var(--tlt)">--</div><p style="font-size:11px;color:var(--cr)">Cevaplanmad\u0131</p>':
+'<div class="rsco" style="color:'+sc(rScore)+'">'+rScore+'</div><p style="font-size:11px;color:var(--tlt)">'+rc+'/'+rt+' do\u011Fru'+(ru>0?' ('+ru+' bo\u015F)':'')+'</p><div class="rbr"><div class="rbf" style="width:'+Math.round(rc/rt*100)+'%;background:'+sc(rScore)+'"></div></div>')+'</div>'+
+'<div class="rcd"><h4>\uD83C\uDFA7 Listening</h4>'+(lu===lt?'<div class="rsco" style="color:var(--tlt)">--</div><p style="font-size:11px;color:var(--cr)">Cevaplanmad\u0131</p>':
+'<div class="rsco" style="color:'+sc(lScore)+'">'+lScore+'</div><p style="font-size:11px;color:var(--tlt)">'+lc+'/'+lt+' do\u011Fru'+(lu>0?' ('+lu+' bo\u015F)':'')+'</p><div class="rbr"><div class="rbf" style="width:'+Math.round(lc/lt*100)+'%;background:'+sc(lScore)+'"></div></div>')+'</div>'+
+'<div class="rcd"><h4>\uD83C\uDFA4 Speaking</h4><div class="rsco">'+(spDone>0?spDone+" kay\u0131t":"--")+'</div><p style="font-size:11px;color:var(--tlt)">'+(spDone>0?"Kay\u0131tlar\u0131n\u0131z\u0131 dinleyin":"Hen\u00FCz kay\u0131t yok")+'</p></div>'+
+'<div class="rcd"><h4>\u270D\uFE0F Writing</h4><div class="rsco">'+(tw>0?tw+" kelime":"--")+'</div><p style="font-size:11px;color:var(--tlt)">'+(tw>0?wInRange+'/'+DATA.writing.parts.length+' hedef aral\u0131kta':"Hen\u00FCz yaz\u0131lmad\u0131")+'</p></div>'+
+'</div>'+
+(!noData?
+'<div style="background:var(--cw);border-radius:var(--r);padding:18px;border:1px solid var(--bd);margin-bottom:16px">'+
+'<h4 style="font-size:12px;color:var(--nv);margin-bottom:10px">\uD83D\uDCCA OTE B2 Puan Skalas\u0131</h4>'+
+'<div style="position:relative;height:32px;background:linear-gradient(to right,var(--cr) 0%,var(--gd) 35%,var(--bl) 52%,var(--ok) 60%,var(--tl) 68%,var(--tl) 100%);border-radius:6px;margin-bottom:6px">'+
+'<div style="position:absolute;left:'+Math.min(Math.max((estTotal-80)/60*100,0),100)+'%;top:-4px;transform:translateX(-50%)"><div style="width:3px;height:40px;background:var(--nv);border-radius:2px"></div><div style="font-size:9px;font-weight:700;color:var(--nv);text-align:center;margin-top:2px">'+estTotal+'</div></div>'+
+'</div>'+
+'<div style="display:flex;justify-content:space-between;font-size:9px;color:var(--tlt)"><span>80 (B1)</span><span>101 (B1+)</span><span>111 (B2)</span><span>116 \uD83C\uDFAF</span><span>121 (B2+)</span><span>140</span></div>'+
+'</div>'+
+'<div class="tips"><h4>\uD83D\uDCA1 \u00D6neriler:</h4><ul>'+
+(rScore>0&&rScore<111?'<li>\uD83D\uDCD6 Reading: Daha fazla pratik gerekli. \u00D6nce sorular\u0131 oku, sonra metne bak.</li>':rScore>=111&&rScore<121?'<li>\uD83D\uDCD6 Reading: \u0130yi! Detay sorular\u0131na dikkat.</li>':rScore>=121?'<li>\uD83D\uDCD6 Reading: M\u00FCkemmel! \uD83C\uDF1F</li>':'')+
+(lScore>0&&lScore<111?'<li>\uD83C\uDFA7 Listening: Not tutma prati\u011Fi yap. Tricky sorulara dikkat.</li>':lScore>=111&&lScore<121?'<li>\uD83C\uDFA7 Listening: \u0130yi! Son karar\u0131 yakala.</li>':lScore>=121?'<li>\uD83C\uDFA7 Listening: M\u00FCkemmel! \uD83C\uDF1F</li>':'')+
+'<li>\uD83C\uDFA4 Speaking: Model cevaplarla kar\u015F\u0131la\u015Ft\u0131r\u0131n.</li>'+
+'<li>\u270D\uFE0F Writing: Kelime say\u0131s\u0131na dikkat edin.</li></ul></div>'+
+'<div style="background:linear-gradient(135deg,rgba(212,168,67,.06),rgba(212,168,67,.02));border:1px solid rgba(212,168,67,.2);border-radius:var(--r);padding:18px;margin-top:12px">'+
+'<h4 style="font-size:13px;font-weight:600;color:var(--nv);margin-bottom:8px">\uD83C\uDFAF Hedef Analizi (116+)</h4>'+
+'<div style="font-size:12px;color:var(--tm);line-height:1.8">'+
+(rScore>=116?'\u2705 Reading hedefte ('+rScore+')':rScore>0?'\u274C Reading: +'+(116-rScore)+' puan gerekli':'\u26A0\uFE0F Reading: cevaplanmad\u0131')+'<br>'+
+(lScore>=116?'\u2705 Listening hedefte ('+lScore+')':lScore>0?'\u274C Listening: +'+(116-lScore)+' puan gerekli':'\u26A0\uFE0F Listening: cevaplanmad\u0131')+'<br>'+
+'\uD83D\uDCDD Speaking & Writing: Model cevaplar\u0131 inceleyin.'+
+'</div></div>':'')+
+'<div class="nf"><button class="bs" data-a="hm">\uD83C\uDFE0 Ba\u015F</button><button class="bp" data-a="rst">\uD83D\uDD04 Tekrar</button></div></div>';
+}
+
+
+/* ═══ EVENTS ═══ */
+function bind(){var i;
+document.querySelectorAll(".mt").forEach(function(t){t.onclick=function(){TTS.stop();clr();S.scr=t.dataset.mod;S.pi=0;stTmr(DATA[S.scr].tm);R();};});
+document.querySelectorAll("[data-go]").forEach(function(e){e.onclick=function(){S.scr=e.dataset.go;S.pi=0;clr();stTmr(DATA[S.scr].tm);R();};});
+document.querySelectorAll(".ob[data-m]").forEach(function(b){b.onclick=function(){var m=b.dataset.m,p=+b.dataset.p,q=+b.dataset.q,o=+b.dataset.o;var pid=DATA[m].parts[S.pi].id;if(S.sub[pid])return;sa(m,p,q,o);R();};});
+document.querySelectorAll(".msel[data-m]").forEach(function(s){s.onchange=function(){var m=s.dataset.m,p=+s.dataset.p,q=+s.dataset.q,v=s.value;if(m==="reading"&&p===2)v=(v===""?undefined:+v);sa(m,p,q,v);};});
+document.querySelectorAll(".plb[data-au]").forEach(function(b){b.onclick=function(){var id=b.dataset.au;if(S.pa===id){TTS.stop();S.pa=null;R();return;}var c=S.lc[id]||0;if(c>=1)return;S.lc[id]=1;S.pa=id;R();var tx="";
+if(id.indexOf("vm_")===0){var pid=id.substring(3);DATA.speaking.parts.forEach(function(p){if(p.id===pid&&p.au)tx=p.au;});TTS.say(tx,function(){S.pa=null;R();});}
+else{
+if(id.indexOf("li_l2")===0)tx=DATA.listening.parts[1].au;
+else if(id.indexOf("li_l3")===0)tx=DATA.listening.parts[2].au;
+else if(id.indexOf("li_l1")===0){var idx=+id.split("_")[2];tx=DATA.listening.parts[0].its[idx].au;}
+else if(id.indexOf("li_l4")===0){var idx=+id.split("_")[2];tx=DATA.listening.parts[3].its[idx].au;}
+/* Auto 2x play for listening - like real exam */
+TTS.say2x(tx,function(){S.pa=null;S.lc[id]=2;R();});}};});
+document.querySelectorAll("[data-spq]").forEach(function(b){b.onclick=function(){var idx=+b.dataset.spq,p=DATA.speaking.parts[S.pi],q=p.qs[idx];SR.stop();TTS.say(q.q,function(){setTimeout(function(){BEEP.play(880,0.35,function(){setTimeout(function(){S.sp.ph="speaking";S.sp.cd=q.t;/* Update timer element directly instead of full R() */var el=document.getElementById("sp-timer");if(el){el.className="stm rc";el.textContent="\uD83D\uDD34 "+q.t+"s";}try{REC.start("sp_"+S.pi+"_q"+idx);}catch(e){}if(SR.supported){try{SR.start(function(txt){});}catch(e){}}S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);SR.stop();REC.stop();S.sp.cq++;S.sp.ph="idle";R();}else updateTimer();},1000);},100);});},300);S.sp.ph="listening";R();});};});
+document.querySelectorAll("[data-sprec]").forEach(function(b){b.onclick=function(){if(SR.active){SR.stop();R();return;}SR.start(function(){R();});R();};});
+document.querySelectorAll("[data-vms]").forEach(function(b){b.onclick=function(){var pr=+b.dataset.pr,sk=+b.dataset.sk;S.sp.ph="prep";S.sp.cd=pr;SR.stop();R();S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);S.sp.ph="speaking";S.sp.cd=sk;/* Update UI without full rewrite */var el=document.getElementById("sp-timer");if(el){el.className="stm rc";el.textContent="\uD83D\uDD34 "+sk+"s";}try{REC.start("vm_"+S.pi);}catch(e){}if(SR.supported){try{SR.start(function(){});}catch(e){}}S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);SR.stop();REC.stop();S.sp.ph="done";R();}else updateTimer();},1000);}else updateTimer();},1000);};});
+document.querySelectorAll("[data-recpart]").forEach(function(b){b.onclick=function(){var key=b.dataset.recpart;REC.start(key,function(ok){if(ok){b.textContent="\u23F9 Kayd\u0131 Durdur";b.style.background="var(--cr)";b.removeAttribute("data-recpart");b.setAttribute("data-recstop",key);/* Rebind stop handler */b.onclick=function(){REC.stop();setTimeout(R,600);};}});};});
+document.querySelectorAll("[data-recstop]").forEach(function(b){b.onclick=function(){REC.stop();setTimeout(R,600);};});
+document.querySelectorAll("[data-micinit]").forEach(function(b){b.onclick=function(){REC.init();/* Wait for permission then refresh */setTimeout(function(){R();},1500);};});
+document.querySelectorAll("[data-ma]").forEach(function(b){b.onclick=function(){S.sm[b.dataset.ma]=!S.sm[b.dataset.ma];R();};});
+document.querySelectorAll("[data-a]").forEach(function(b){b.onclick=function(){var a=b.dataset.a;
+if(a==="hm"){TTS.stop();clr();clearInterval(S.tint);S.ton=false;S.scr="welcome";R(false);}
+if(a==="np"){S.pi++;clr();R(false);}
+if(a==="pp"){S.pi--;clr();R(false);}
+if(a==="chk"){S.sub[b.dataset.pid]=true;R();}
+if(a==="fn"){var m=b.dataset.mod;S.sub[m]=true;TTS.stop();clr();clearInterval(S.tint);S.ton=false;var o=["speaking","listening","reading","writing"],idx=o.indexOf(m);if(idx<3){S.scr=o[idx+1];S.pi=0;stTmr(DATA[o[idx+1]].tm);}else S.scr="results";R(false);}
+if(a==="rst"){TTS.stop();clr();clearInterval(S.tint);S.scr="welcome";S.ans={};S.wt={};S.sub={};S.pi=0;S.ton=false;S.lc={};S.pa=null;S.sm={};R(false);}
+};});
+document.querySelectorAll(".wta").forEach(function(t){t.oninput=function(){var wk=t.dataset.wp;S.wt[wk]=t.value;var w=wc(t.value),p=DATA.writing.parts[S.pi],el=document.getElementById("wc_"+wk);if(el){var c="var(--tlt)";if(w>=p.wr.mn&&w<=p.wr.mx)c="var(--ok)";else if(w>p.wr.mx)c="var(--cr)";el.style.color=c;el.textContent=w+" / "+p.wr.mn+"\u2013"+p.wr.mx+" words";}};});
+}
+R();
+</script>
+</body>
+</html>

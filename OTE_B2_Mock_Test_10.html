@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OTE B2 Mock Test 10</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--nv:#002147;--bl:#4A90D9;--tl:#2ECDA7;--gd:#D4A843;--cr:#E8725C;--bg:#F7F4EF;--tm:#4A4A6A;--tlt:#8888A0;--cw:#FFF;--ok:#2ECD6F;--er:#E85C5C;--bd:#E0DDD6;--r:12px;--rs:8px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:#1A1A2E;min-height:100vh;line-height:1.6}
+.hdr{background:linear-gradient(135deg,var(--nv),#001333 60%,#0a3060);color:#fff;position:sticky;top:0;z-index:100;box-shadow:0 4px 20px rgba(0,0,0,.3)}
+.ht{display:flex;align-items:center;justify-content:space-between;padding:12px 24px}
+.la{display:flex;align-items:center;gap:10px}
+.li{width:38px;height:38px;background:var(--gd);border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:18px;color:var(--nv);font-weight:700}
+.lt h1{font-family:'DM Serif Display',serif;font-size:17px;font-weight:400}
+.lt span{font-size:10px;opacity:.7;letter-spacing:1px;text-transform:uppercase}
+.tmr{background:rgba(255,255,255,.1);padding:6px 12px;border-radius:var(--rs);font-family:'JetBrains Mono',monospace;font-size:13px}
+.tmr.w{color:var(--cr);animation:pu 1s infinite}
+@keyframes pu{0%,100%{opacity:1}50%{opacity:.6}}
+.mn{display:flex;padding:0 24px;border-top:1px solid rgba(255,255,255,.08);overflow-x:auto}
+.mt{padding:9px 18px;cursor:pointer;font-size:11px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;color:rgba(255,255,255,.5);border-bottom:3px solid transparent;transition:.3s;display:flex;align-items:center;gap:5px;white-space:nowrap}
+.mt:hover{color:rgba(255,255,255,.8)}.mt.ac{color:#fff;border-bottom-color:var(--gd)}
+.tb{font-size:9px;background:var(--tl);color:var(--nv);padding:2px 6px;border-radius:10px}
+.mc{max-width:960px;margin:0 auto;padding:24px 18px 80px}
+@keyframes fi{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.qs{animation:fi .4s}
+.ph{background:var(--cw);border-radius:var(--r);padding:20px 22px;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd);border-left:4px solid var(--bl)}
+.ph.c2{border-left-color:var(--tl)}.ph.c1{border-left-color:var(--gd)}.ph.c4{border-left-color:var(--cr)}
+.ph h3{font-family:'DM Serif Display',serif;font-size:19px;color:var(--nv);margin-bottom:3px}
+.ph p{color:var(--tm);font-size:12px}
+.pb{background:var(--cw);border-radius:var(--r);padding:20px;margin-bottom:16px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd);font-size:13px;line-height:1.8}
+.pb h4{font-family:'DM Serif Display',serif;font-size:15px;margin-bottom:8px;color:var(--nv)}
+.pb.scroll{max-height:300px;overflow-y:auto}
+.inbox{background:#f0f0ea;border:1px solid #d0cfc8;border-radius:8px;padding:16px;margin:10px 0;font-size:13px;line-height:1.7;font-style:italic;color:#333}
+.inbox strong{font-style:normal}
+.qc{background:var(--cw);border-radius:var(--r);padding:18px 22px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd)}
+.qn{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--bl);font-weight:500;margin-bottom:5px;text-transform:uppercase;letter-spacing:1px}
+.qt{font-size:13px;font-weight:500;margin-bottom:12px}
+.ol{display:flex;flex-direction:column;gap:6px}
+.ob{display:flex;align-items:center;gap:9px;padding:9px 12px;border:2px solid var(--bd);border-radius:var(--rs);background:var(--bg);cursor:pointer;transition:.25s;font-size:12px;text-align:left}
+.ob:hover{border-color:var(--bl);background:rgba(74,144,217,.05)}
+.ob.se{border-color:var(--bl);background:rgba(74,144,217,.08);font-weight:500}
+.ob.co{border-color:var(--ok);background:rgba(46,205,111,.08)}
+.ob.wr{border-color:var(--er);background:rgba(232,92,92,.08)}
+.olet{width:24px;height:24px;border-radius:50%;background:var(--cw);border:2px solid var(--bd);display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;flex-shrink:0;transition:.25s}
+.ob.se .olet{background:var(--bl);border-color:var(--bl);color:#fff}
+.ob.co .olet{background:var(--ok);border-color:var(--ok);color:#fff}
+.ob.wr .olet{background:var(--er);border-color:var(--er);color:#fff}
+.eb{background:rgba(74,144,217,.06);border:1px solid rgba(74,144,217,.15);border-radius:var(--rs);padding:10px 14px;margin-top:8px;font-size:12px;color:var(--tm)}
+.eb strong{color:var(--bl)}
+.ap{background:linear-gradient(135deg,rgba(46,205,167,.06),rgba(74,144,217,.06));border:1px solid rgba(46,205,167,.2);border-radius:var(--r);padding:14px 18px;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.plb{width:42px;height:42px;border-radius:50%;background:var(--tl);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.3s;flex-shrink:0}
+.plb:hover{transform:scale(1.08)}.plb.pg{background:var(--cr)}.plb:disabled{opacity:.4;cursor:not-allowed;transform:none!important}
+.plb svg{width:16px;height:16px;fill:#fff}
+.ai{flex:1}.alab{font-size:10px;color:var(--tlt);text-transform:uppercase;letter-spacing:1px}.atit{font-size:12px;font-weight:600}
+.awv{height:24px;display:flex;align-items:center;gap:2px;margin-top:3px}
+.awv span{width:3px;background:var(--tl);border-radius:2px;opacity:.4}
+.awv.pg span{animation:wv .8s ease-in-out infinite alternate}
+.awv span:nth-child(2){animation-delay:.1s}.awv span:nth-child(3){animation-delay:.2s}.awv span:nth-child(4){animation-delay:.3s}
+@keyframes wv{from{height:5px}to{height:20px}}
+.lcnt{font-size:9px;color:var(--tlt);margin-top:2px}
+.spb{background:linear-gradient(135deg,rgba(212,168,67,.08),rgba(212,168,67,.02));border:1px solid rgba(212,168,67,.2);border-radius:var(--r);padding:22px;text-align:center;margin-bottom:14px}
+.spb h4{font-family:'DM Serif Display',serif;font-size:16px;color:var(--nv);margin-bottom:4px}
+.stm{display:inline-flex;align-items:center;gap:5px;background:rgba(212,168,67,.12);padding:6px 14px;border-radius:20px;font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--gd);margin:8px 0}
+.stm.rc{background:rgba(232,92,92,.12);color:var(--cr);animation:pu 1s infinite}
+.rb{display:inline-flex;align-items:center;gap:7px;background:var(--cr);color:#fff;padding:9px 20px;border-radius:24px;border:none;font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:600;cursor:pointer;transition:.3s;margin-top:5px}
+.rb:hover{transform:scale(1.04)}
+.bl{text-align:left;max-width:440px;margin:8px auto 0;list-style:none}.bl li{padding:2px 0 2px 16px;font-size:12px;color:var(--tm);position:relative}.bl li::before{content:'\2022';position:absolute;left:2px;color:var(--gd);font-weight:700}
+.mi{display:flex;align-items:center;gap:9px;padding:9px 12px;background:var(--bg);border:1px solid var(--bd);border-radius:var(--rs);margin-bottom:7px;flex-wrap:wrap}
+.mlab{font-weight:600;font-size:12px;color:var(--nv);min-width:28px}
+.msel{padding:6px 9px;border:2px solid var(--bd);border-radius:6px;font-family:'Source Sans 3',sans-serif;font-size:12px;background:#fff;cursor:pointer;outline:none}
+.msel:focus{border-color:var(--bl)}.msel.co{border-color:var(--ok);background:rgba(46,205,111,.06)}.msel.wr{border-color:var(--er);background:rgba(232,92,92,.06)}
+.wta{width:100%;min-height:180px;padding:14px;border:2px solid var(--bd);border-radius:var(--rs);font-family:'Source Sans 3',sans-serif;font-size:13px;line-height:1.7;background:var(--cw);resize:vertical;outline:none;transition:border-color .3s}
+.wta:focus{border-color:var(--bl)}
+.wcnt{text-align:right;font-size:11px;color:var(--tlt);margin-top:5px;font-family:'JetBrains Mono',monospace}
+.nf{display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding-top:18px;border-top:1px solid var(--bd);gap:10px;flex-wrap:wrap}
+.bp{display:inline-flex;align-items:center;gap:7px;background:var(--nv);color:#fff;padding:11px 26px;border-radius:var(--rs);border:none;font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;cursor:pointer;transition:.3s}
+.bp:hover{background:#001333;transform:translateY(-1px)}
+.bs{display:inline-flex;align-items:center;gap:7px;background:0 0;color:var(--nv);padding:9px 18px;border-radius:var(--rs);border:2px solid var(--bd);font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;cursor:pointer;transition:.3s}
+.bs:hover{border-color:var(--nv)}
+.rh{background:linear-gradient(135deg,var(--nv),#0a3060);border-radius:var(--r);padding:36px 22px;text-align:center;color:#fff;margin-bottom:22px}
+.rh h2{font-family:'DM Serif Display',serif;font-size:26px;margin-bottom:5px}
+.scr{width:100px;height:100px;border-radius:50%;background:rgba(255,255,255,.1);border:4px solid var(--gd);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:16px auto}
+.scr .sn{font-family:'DM Serif Display',serif;font-size:30px}.scr .slb{font-size:10px;opacity:.7;text-transform:uppercase;letter-spacing:1px}
+.rg{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:22px}
+.rcd{background:var(--cw);border-radius:var(--r);padding:16px;box-shadow:0 2px 8px rgba(0,33,71,.06);border:1px solid var(--bd)}
+.rcd h4{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--tlt);margin-bottom:5px}
+.rcd .rsco{font-family:'DM Serif Display',serif;font-size:22px;color:var(--nv)}
+.rbr{height:4px;background:#EDE8E0;border-radius:3px;margin-top:8px;overflow:hidden}.rbf{height:100%;border-radius:3px;transition:width 1s}
+.matg{display:inline-flex;align-items:center;gap:6px;background:rgba(46,205,167,.1);color:var(--tl);padding:7px 16px;border-radius:20px;border:1px solid rgba(46,205,167,.2);font-size:12px;font-weight:600;cursor:pointer;transition:.3s;margin-top:10px}
+.matg:hover{background:rgba(46,205,167,.2)}
+.mabx{background:rgba(46,205,167,.05);border:1px solid rgba(46,205,167,.2);border-radius:var(--r);padding:18px;margin-top:12px}
+.mabx h4{font-size:13px;font-weight:600;color:var(--tl);margin-bottom:8px}
+.mabx div{font-size:13px;color:var(--tm);line-height:1.7;white-space:pre-line}
+.tips{background:var(--cw);border-radius:var(--r);padding:16px;border:1px solid var(--bd);margin-top:12px}
+.tips h4{font-size:12px;font-weight:600;color:var(--nv);margin-bottom:6px}
+.tips ul{list-style:none}.tips ul li{padding:2px 0 2px 14px;font-size:12px;color:var(--tm);position:relative}.tips ul li::before{content:'\2713';position:absolute;left:0;color:var(--tl);font-weight:700}
+.prompt-box{background:#f5f3ed;border:1px solid #d8d5cc;border-radius:var(--r);padding:20px;margin:12px 0;font-size:13px;line-height:1.8}
+.prompt-box .from-line{font-weight:600;margin-bottom:4px;font-size:12px;color:var(--nv)}
+.prompt-box .note{color:var(--gd);font-weight:600;font-style:italic;font-size:13px;margin:4px 0}
+@media(max-width:640px){.rg{grid-template-columns:1fr}.ht{padding:8px 12px}.mn{padding:0 12px}.mc{padding:14px 10px 60px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+"use strict";
+
+/* ═══ BEEP SOUND ═══ */
+var BEEP={
+  ctx:null,
+  play:function(freq,dur,cb){
+    try{
+      if(!this.ctx)this.ctx=new(window.AudioContext||window.webkitAudioContext)();
+      var o=this.ctx.createOscillator(),g=this.ctx.createGain();
+      o.connect(g);g.connect(this.ctx.destination);
+      o.frequency.value=freq||880;o.type="sine";
+      g.gain.setValueAtTime(0.3,this.ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.01,this.ctx.currentTime+(dur||0.3));
+      o.start();o.stop(this.ctx.currentTime+(dur||0.3));
+      o.onended=function(){if(cb)cb();};
+    }catch(e){if(cb)setTimeout(cb,400);}
+  }
+};
+
+/* ═══ AUDIO RECORDER — single persistent mic stream ═══ */
+var REC={
+  stream:null, mr:null, chunks:[], recording:false, store:{}, curKey:null, ready:false,
+  /* Call once on page load — gets mic permission and keeps stream alive */
+  init:function(){
+    var s=this;
+    if(s.ready)return;
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)return;
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      s.stream=stream;s.ready=true;
+    }).catch(function(){s.ready=false;});
+  },
+  start:function(key,onReady){
+    var s=this;
+    if(s.recording){if(onReady)onReady(false);return;}
+    s.chunks=[];s.curKey=key||"_default";
+    if(!s.ready||!s.stream||!s.stream.active){
+      /* Stream lost — try to get it back once */
+      if(!navigator.mediaDevices)return;
+      navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+        s.stream=stream;s.ready=true;
+        s._rec(onReady);
+      }).catch(function(){if(onReady)onReady(false);});
+      return;
+    }
+    s._rec(onReady);
+  },
+  _rec:function(onReady){
+    var s=this;
+    try{
+      if(s.mr&&s.mr.state!=="inactive"){try{s.mr.stop();}catch(e){}}
+      s.mr=new MediaRecorder(s.stream);
+      s.mr.ondataavailable=function(e){if(e.data&&e.data.size>0)s.chunks.push(e.data);};
+      s.mr.onstop=function(){
+        if(s.chunks.length>0){
+          var blob=new Blob(s.chunks,{type:"audio/webm"});
+          s.store[s.curKey]=URL.createObjectURL(blob);
+        }
+        s.recording=false;
+      };
+      s.mr.start();
+      s.recording=true;
+      if(onReady)onReady(true);
+    }catch(e){
+      s.recording=false;
+      if(onReady)onReady(false);
+    }
+  },
+  stop:function(){
+    this.recording=false;
+    if(this.mr&&this.mr.state==="recording"){try{this.mr.stop();}catch(e){}}
+  },
+  has:function(key){return!!this.store[key||"_default"];},
+  get:function(key){return this.store[key||"_default"]||null;}
+};
+
+var TTS = {
+  sy: window.speechSynthesis, vcF: null, vcM: null, active: false,
+  queue: [], qIdx: 0, playCount: 0, resumeTimer: null,
+  load: function(){
+    var s=this;
+    var fn=function(){
+      var v=s.sy.getVoices();
+      var gbV=v.filter(function(x){return x.lang==="en-GB";});
+      var enV=v.filter(function(x){return x.lang.indexOf("en")===0;});
+      var pool=gbV.length>=2?gbV:enV;
+      var fN=["Google UK English Female","Microsoft Hazel Online","Hazel","Microsoft Libby Online","Libby","Samantha","Karen","Moira","Fiona","Victoria","Zira","Jenny","Female"];
+      var mN=["Google UK English Male","Microsoft Ryan Online","Ryan","Microsoft George Online","George","Daniel","James","David","Oliver","Thomas","Male"];
+      s.vcF=null;s.vcM=null;
+      for(var i=0;i<fN.length&&!s.vcF;i++){var nm=fN[i];s.vcF=pool.find(function(x){return x.name.indexOf(nm)>-1;});}
+      for(var i=0;i<mN.length&&!s.vcM;i++){var nm=mN[i];s.vcM=pool.find(function(x){return x.name.indexOf(nm)>-1;});}
+      if(!s.vcF&&pool.length>0)s.vcF=pool[0];
+      if(!s.vcM&&pool.length>1)s.vcM=pool[1];
+      else if(!s.vcM)s.vcM=s.vcF;
+    };
+    fn();
+    if(s.sy.onvoiceschanged!==undefined)s.sy.onvoiceschanged=fn;
+    setTimeout(fn,300);setTimeout(fn,1000);setTimeout(fn,2500);
+  },
+  /* Split text into individual sentences — short utterances prevent Chrome cutoff */
+  splitSents: function(t){
+    var sents=t.match(/[^.!?]+[.!?]+/g);
+    if(!sents)return[t];
+    var out=[];
+    for(var i=0;i<sents.length;i++){
+      var s=sents[i].trim();
+      if(s)out.push(s);
+    }
+    return out.length?out:[t];
+  },
+  /* Parse dialogue — each speaker turn split into sentence pairs, same voice */
+  parseDialogue: function(t){
+    var segs=[];var s=this;
+    var parts=t.split(/(Woman:|Man:|Female:|Male:|Lecturer:|Student:|Shop assistant:|Receptionist:|Manager:|Announcer:)/i);
+    var role="narrator";
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i].trim();if(!p)continue;
+      var low=p.toLowerCase().replace(/[: ]/g,"");
+      if(low==="woman"||low==="female"||low==="shopassistant"||low==="student"||low==="receptionist"||low==="announcer"){role="woman";}
+      else if(low==="man"||low==="male"||low==="lecturer"||low==="manager"){role="man";}
+      else{
+        /* Split each turn into sentence pairs — prevents Chrome cutoff on long turns */
+        var chunks=s.splitSents(p);
+        for(var j=0;j<chunks.length;j++){segs.push({role:role,text:chunks[j]});}
+      }
+    }
+    if(segs.length===0)segs.push({role:"narrator",text:t});
+    return segs;
+  },
+  splitMono: function(t){
+    return this.splitSents(t);
+  },
+  /* Build utterances and push them ALL into Chrome's native queue at once.
+     Chrome handles the sequencing internally — no setTimeout gaps, no manual management.
+     Only the LAST utterance gets the callback. */
+  say: function(t,cb){
+    this.stop();
+    var s=this;s.active=true;
+    var isDlg=/Woman:|Man:|Female:|Male:|Lecturer:|Student:|Receptionist:|Manager:/i.test(t);
+    var segs;
+    if(!isDlg){
+      segs=s.splitMono(t).map(function(c){return{role:"narrator",text:c};});
+    }else{
+      segs=s.parseDialogue(t);
+    }
+    s.qIdx=0;s.queue=segs;s._cb=cb;
+    /* Chrome resume hack + stuck detection every 200ms */
+    s.resumeTimer=setInterval(function(){
+      if(!s.active)return;
+      if(s.sy.paused){s.sy.resume();}
+      /* Stuck detection: if not speaking, not paused, not pending — something died */
+      if(!s.sy.speaking&&!s.sy.paused&&!s.sy.pending&&s.active){
+        s.active=false;s.cleanup();if(s._cb)s._cb();
+      }
+    },200);
+    /* Queue ALL utterances into speechSynthesis at once */
+    for(var i=0;i<segs.length;i++){
+      var seg=segs[i];
+      var u=new SpeechSynthesisUtterance(seg.text);
+      if(seg.role==="woman"){
+        if(s.vcF)u.voice=s.vcF;
+        u.pitch=1.1;u.rate=1.08;
+      }else if(seg.role==="man"){
+        if(s.vcM)u.voice=s.vcM;
+        u.pitch=0.85;u.rate=1.05;
+      }else{
+        if(s.vcF)u.voice=s.vcF;
+        u.pitch=1.0;u.rate=1.05;
+      }
+      if(i===segs.length-1){
+        u.onend=function(){s.active=false;s.cleanup();if(cb)cb();};
+        u.onerror=function(){s.active=false;s.cleanup();if(cb)cb();};
+      }
+      s.sy.speak(u);
+    }
+  },
+  cleanup: function(){
+    clearInterval(this.resumeTimer);this.resumeTimer=null;
+  },
+  say2x: function(t,cb){
+    var s=this;var count=0;
+    var doPlay=function(){
+      count++;
+      s.sy.cancel();
+      s.say(t,function(){
+        if(count<2){setTimeout(function(){doPlay();},1200);}
+        else{if(cb)cb();}
+      });
+    };
+    doPlay();
+  },
+  stop: function(){
+    this.sy.cancel();this.active=false;
+    this.queue=[];this.qIdx=0;
+    this.cleanup();
+  }
+};
+TTS.load();
+/* Request mic permission early so it is ready when needed */
+REC.init();
+
+/* ═══ SPEECH RECOGNITION ═══ */
+var SR={
+  supported:!!(window.SpeechRecognition||window.webkitSpeechRecognition),
+  rec:null,active:false,text:"",timer:null,secs:0,
+  start:function(cb){
+    if(!this.supported)return;
+    var C=window.SpeechRecognition||window.webkitSpeechRecognition;
+    this.rec=new C();this.rec.continuous=true;this.rec.interimResults=true;this.rec.lang="en-GB";
+    this.text="";this.secs=0;this.active=true;var s=this;
+    this.rec.onresult=function(e){var f="",it="";for(var i=e.resultIndex;i<e.results.length;i++){if(e.results[i].isFinal)f+=e.results[i][0].transcript+" ";else it+=e.results[i][0].transcript;}s.text=f+it;if(cb)cb(s.text);};
+    this.rec.onerror=function(){s.active=false;};
+    this.rec.onend=function(){if(s.active)try{s.rec.start();}catch(e){}};
+    try{this.rec.start();this.timer=setInterval(function(){s.secs++;},1000);}catch(e){this.active=false;}
+  },
+  stop:function(){this.active=false;if(this.rec)try{this.rec.stop();}catch(e){}clearInterval(this.timer);},
+  ft:function(){return String(Math.floor(this.secs/60)).padStart(2,"0")+":"+String(this.secs%60).padStart(2,"0");}
+};
+
+/* ════════ EXAM DATA ════════ */
+var DATA = {
+speaking: {t:"Speaking",tm:15,parts:[
+  {id:"s1",tt:"\uD83C\uDFA4 Part 1 \u2014 Interview",ins:"Answer 8 questions. 10s for Q1\u20132, 20s for Q3\u20138. \uD83D\uDD0A Listen then speak!",qs:[
+    {q:"What is your name?",t:10},{q:"What do you do in your free time?",t:10},
+    {q:"Tell me about a film or TV series you have enjoyed recently.",t:20},{q:"Do you think music plays an important role in people's lives?",t:20},
+    {q:"How has the way people watch films changed in recent years?",t:20},{q:"What do you think makes a community strong?",t:20},
+    {q:"Describe a local event or tradition that is important to you.",t:20},{q:"Do you think social media brings people closer together or pushes them apart?",t:20}],
+    model:"Q5: The biggest change is streaming services like Netflix. People can now watch almost any film at home instead of going to the cinema. This is convenient but I think something is lost when you watch alone on a small screen. The shared experience of sitting in a dark cinema with other people is special.\nQ8: I think social media does both. It helps people stay in touch across distances and find communities with shared interests. But it can also create echo chambers and encourage comparison. The key is using it deliberately rather than passively scrolling."},
+  {id:"s2",tt:"\uD83D\uDCF1 Part 2 \u2014 Voicemail 1",ins:"Leave a voicemail. 20s prep, 40s speak. \uD83C\uDFA4",
+    sc:"Your neighbourhood is planning a community festival. Leave a voicemail for the event coordinator to volunteer and suggest ideas.",
+    bul:["Introduce yourself and offer to help","Suggest an activity or event for the festival","Mention any relevant skills or experience you have"],pr:20,sk:40,
+    model:"Hello, my name is Sedat and I live on Elm Street. I saw the poster about the community festival in June and I would love to volunteer. I think it would be wonderful to have a live music stage with local performers. I play guitar myself and I know several musicians in the area who would be happy to perform for free. I also have experience organising events at my university so I could help with the planning and logistics. Would it be possible to meet to discuss this further? I am available most evenings and weekends. Thank you and I look forward to getting involved."},
+  {id:"s3",tt:"\uD83D\uDCF1 Part 2 \u2014 Voicemail 2",ins:"Listen to the voicemail, then reply. 20s prep, 40s speak. \uD83C\uDFA4",
+    au:"Hey, it is your neighbour Tom. I was wondering if you fancied joining a book club that meets in the pub on the first Thursday of every month. It is very relaxed, about eight of us. We take turns choosing the book and then discuss it over a couple of drinks. This month we are reading a detective novel by a Japanese author. The only rule is you have to finish the book before the meeting! What do you think? Also, would you prefer if the meetings were earlier or later in the evening?",
+    bul:["Say whether you want to join and why","Comment on the book choice","Answer the question about timing"],pr:20,sk:40,
+    model:"Hi Tom, thank you so much for the invitation. I would absolutely love to join the book club. I have been wanting to read more this year and having a group to discuss with would really motivate me. A Japanese detective novel sounds fascinating. I enjoy crime fiction and I have been wanting to explore more international authors. Regarding the timing, I would prefer later in the evening, perhaps eight o clock, because I usually finish work around six and need time to have dinner first. Could you let me know the title of the book so I can order a copy? Thanks again, I am really looking forward to it."},
+  {id:"s4",tt:"\uD83C\uDFA4 Part 3 \u2014 Talk",ins:"Choose 2 of the 4 topics. Talk about the advantages and disadvantages. 30s prep, 60s speak.",
+    tp:"Your English class is discussing how technology affects entertainment and social life.",opts:["Streaming services replacing cinemas","Social media influencers","Video games as a hobby","Online communities and forums"],pr:30,sk:60,
+    model:"I would choose streaming services and online communities. Streaming services like Netflix and Disney Plus have revolutionised how we consume entertainment. The main advantage is incredible choice and convenience. You can watch anything, anytime. However, the decline of cinemas is concerning. The communal experience of watching a big screen with an audience is irreplaceable, and many independent cinemas are closing. Online communities are fascinating because they connect people with niche interests who would never meet in real life. A person passionate about medieval history can find thousands of others who share that interest. The downside is that some online communities become toxic echo chambers where extreme views are reinforced rather than challenged."},
+  {id:"s5",tt:"\u2753 Part 4 \u2014 Follow-up Questions",ins:"Answer 6 questions about your talk. 30s each. \uD83C\uDFA4",qs:[
+    {q:"Do you think cinemas will disappear completely?",t:30},
+    {q:"Should there be age restrictions on social media?",t:30},
+    {q:"Are video games a waste of time or a valuable activity?",t:30},
+    {q:"How can communities use technology to bring neighbours together?",t:30},
+    {q:"Do you think people are becoming too dependent on their phones?",t:30},
+    {q:"What role should art and culture play in a community?",t:30}],
+    model:"Q1: I do not think cinemas will disappear completely but they will change. They will probably become more of a premium experience with luxury seating, better food, and exclusive screenings. Small independent cinemas might struggle but the big chains will survive by offering something you cannot get at home.\nQ6: Art and culture are essential for a healthy community. They bring people together, celebrate diversity, and provide a sense of identity and belonging. Public art, local theatres, and community centres should be funded and supported because they contribute to people's wellbeing in ways that are difficult to measure but very real."}
+]},
+listening: {t:"Listening",tm:30,parts:[
+  {id:"l1",tt:"\uD83C\uDFA7 Part 1 \u2014 Listen & Choose Picture",ins:"\uD83D\uDD0A Listen and choose the correct picture (A, B, or C).",its:[
+    {au:"Man: What should we watch tonight? There is a new action film on Netflix. Great reviews. Woman: I am a bit tired of action films actually. We have watched three in a row. Man: Fair enough. There is also a comedy special that just came out. That stand-up comedian you like. Woman: Oh, I already watched that with my sister last week. It was hilarious but I do not want to see it again so soon. Man: Then how about that documentary about deep sea exploration? It has been on my list for months. Woman: Ooh, I love documentaries about the ocean. And it would be something completely different. Man: Perfect. I will make the popcorn.",q:"1. What will they watch?",o:["A) \uD83D\uDCA5 Action film","B) \uD83D\uDE02 Comedy special","C) \uD83C\uDF0A Documentary"],c:2,e:"All three discussed. Action films overloaded. Comedy already seen. Documentary about ocean is new and exciting.",pics:"\uD83D\uDCA5|\uD83D\uDE02|\uD83C\uDF0A"},
+    {au:"Woman: We need to decide on entertainment for the office Christmas party. A DJ would get everyone dancing. Man: True, but remember last year? The music was so loud nobody could talk. Half the team left early. Woman: Good point. What about a quiz night? That would encourage people to mix and talk. Man: A quiz is great for the first hour but it can get boring if it goes on too long. And some people hate being put on the spot. Woman: Right. How about a karaoke machine? It is musical, it is fun, and people can choose whether to participate or just watch. Man: Karaoke is brilliant. It is always hilarious. Even the terrible singers have a great time. And it naturally creates conversation and laughter. Woman: Let us go with karaoke then.",q:"2. What entertainment will they choose?",o:["A) \uD83C\uDFA7 A DJ","B) \u2753 Quiz night","C) \uD83C\uDFA4 Karaoke"],c:2,e:"All three discussed. DJ too loud. Quiz can get boring. Karaoke is fun, optional, and creates conversation.",pics:"\uD83C\uDFA7|\u2753|\uD83C\uDFA4"},
+    {au:"Man: I want to learn a musical instrument. Guitar seems cool. Everybody plays guitar. Woman: That is exactly the problem. If you want to stand out, maybe try something different. Man: Like what? A violin? Woman: Violin is beautiful but it takes years before you can play anything that does not sound like a cat being tortured. Man: Ha, fair point! Woman: What about piano? It is versatile, you can play any genre, and you can start playing recognisable songs within a few weeks. Man: Actually, there is a keyboard in the charity shop near my house for thirty pounds. That would be a cheap way to start. Woman: There you go. If you enjoy it, you can invest in a proper piano later.",q:"3. Which instrument will the man try?",o:["A) \uD83C\uDFB8 Guitar","B) \uD83C\uDFBB Violin","C) \uD83C\uDFB9 Piano/keyboard"],c:2,e:"All three discussed. Guitar too common. Violin takes too long. Keyboard is versatile, quick results, cheap to start.",pics:"\uD83C\uDFB8|\uD83C\uDFBB|\uD83C\uDFB9"},
+    {au:"Woman: I am looking for somewhere to have my birthday dinner. That steak restaurant on King Street looks amazing. Man: It does, but your sister is vegetarian. The menu is almost entirely meat. She would be stuck eating salad. Woman: Oh, you are right. What about the Indian place near the river? Brilliant vegetarian options. Man: The food is fantastic but it is really noisy. Last time I could not hear the person next to me. For a birthday dinner you want to actually talk to people. Woman: True. The Italian restaurant in the old church building is supposed to be lovely. They have a private room you can book for free if there are more than ten of you. Man: And Italian has great options for everyone, vegetarian or not. Plus that building is gorgeous for photos. Woman: That settles it. Italian in the church.",q:"4. Where will the birthday dinner be?",o:["A) \uD83E\uDD69 Steak restaurant","B) \uD83C\uDF5B Indian restaurant","C) \uD83C\uDDEE\uD83C\uDDF9 Italian restaurant"],c:2,e:"All three discussed. Steak has no vegetarian options. Indian too noisy. Italian has variety, private room, beautiful building.",pics:"\uD83E\uDD69|\uD83C\uDF5B|\uD83C\uDDEE\uD83C\uDDF9"},
+    {au:"Man: I need to find a hobby. Something creative. Photography might be interesting. Woman: Photography is lovely but you need quite an expensive camera to get good results. Man: I do not really want to spend a lot of money. What about painting? Watercolours maybe? Woman: Watercolour sets are cheap but you would need lessons. It is surprisingly difficult to do well. And I know you do not like group classes. Man: You are right, I prefer learning on my own. Woman: Then what about creative writing? All you need is a notebook and a pen. Or a laptop. There are thousands of free tutorials online and you can do it completely at your own pace. Man: I have always enjoyed writing actually. At school my English teacher said I had a talent for storytelling. Woman: There you go! Start with short stories and see where it takes you.",q:"5. What hobby will the man try?",o:["A) \uD83D\uDCF7 Photography","B) \uD83C\uDFA8 Painting","C) \u270D\uFE0F Creative writing"],c:2,e:"All three discussed. Photography too expensive. Painting needs lessons and he dislikes group classes. Writing is free, self-paced, and he has talent.",pics:"\uD83D\uDCF7|\uD83C\uDFA8|\u270D\uFE0F"}
+  ]},
+  {id:"l2",tt:"\uD83D\uDCDD Part 2 \u2014 Monologue (Note Completion)",ins:"\uD83C\uDFA7 Listen to a community centre manager announcing upcoming events. Choose A, B, or C.",
+    au:"Good evening everyone, and thank you for coming to our monthly community meeting. I have some exciting announcements about what is happening at the centre over the next few months. First, our annual arts festival will take place on the weekend of the fourteenth and fifteenth of June. This year we are extending it to two full days instead of just the Saturday. We will have live performances, art exhibitions, craft workshops, and a food market featuring local restaurants. Entry is free, although some workshops require advance booking because spaces are limited. Second, I am delighted to announce that we have received funding to renovate the main hall. The work will begin in September and should be completed by December. During this time, all activities normally held in the main hall will be moved to the smaller rooms upstairs. I appreciate this is not ideal but the result will be worth it. The renovated hall will have a new stage, improved acoustics, and seating for two hundred instead of the current one hundred and twenty. Third, we are launching a new programme called Connect. This is aimed at residents over sixty-five who may be experiencing loneliness. Volunteers will be matched with local seniors for weekly visits, phone calls, or accompanied walks. We need at least thirty volunteers to launch the programme. So far we have eighteen, so please spread the word. Finally, parking. Many of you have complained about the limited parking. From next month, we are introducing a shared arrangement with the supermarket next door. Their car park will be available to centre users after six in the evening and all day on weekends. This should solve the problem for most events.",
+    qs:[
+      {q:"This year the arts festival will be:",o:["A) held in a different venue","B) extended to two days \uD83C\uDFA8","C) focused only on music performances"],c:1,e:"Extended to two full days instead of just Saturday. Same venue. Multiple activities not just music."},
+      {q:"After renovation the main hall will seat:",o:["A) one hundred and twenty people","B) one hundred and fifty people","C) two hundred people \uD83D\uDCBA"],c:2,e:"New capacity of two hundred. Current is one hundred and twenty."},
+      {q:"The Connect programme needs:",o:["A) twelve more volunteers \uD83D\uDE4B","B) eighteen more volunteers","C) thirty more volunteers"],c:0,e:"Need thirty total, have eighteen so far. Need twelve more."},
+      {q:"During renovation, activities will move to:",o:["A) the supermarket next door","B) smaller rooms upstairs \u2B06\uFE0F","C) a temporary outdoor tent"],c:1,e:"Moved to smaller rooms upstairs. Not the supermarket or outdoors."},
+      {q:"The new parking arrangement is with:",o:["A) a nearby school","B) the local council","C) the supermarket next door \uD83D\uDED2"],c:2,e:"Shared arrangement with the supermarket next door. Available evenings and weekends."}
+    ]},
+  {id:"l3",tt:"\uD83D\uDC6B Part 3 \u2014 Matching Opinions",ins:"\uD83C\uDFA7 Listen to a man and a woman discussing neighbourhood changes. Match the opinions.",
+    au:"Woman: Have you noticed the new mural on the side of the library? It is enormous. Covers the entire wall. Man: I have. It is absolutely stunning. The colours are incredible. It has completely transformed that boring grey building. I think public art like that makes a real difference to how a neighbourhood feels. Woman: I totally agree. Before the mural, that corner felt quite depressing. Now people actually stop to look at it and take photos. I have seen families posing in front of it at weekends. Man: And it was funded entirely by local businesses, which shows real community spirit. Woman: Speaking of community, what do you think about the new youth centre they are building on Park Road? Man: I think it is desperately needed. There is nothing for teenagers to do around here. They end up hanging around the shopping centre because there is nowhere else to go. Woman: I agree it is needed. But I am worried about the noise. I live two streets away and the plans show outdoor basketball courts that would be in use until nine in the evening. Man: That is a fair concern. But I think the alternative is worse. If young people have a proper space, there will be less antisocial behaviour. A bit of basketball noise is a small price to pay. Woman: Maybe. I suppose I will get used to it. What about the new coffee shop that replaced the old bookshop? Man: Honestly, I am sad about that. We have enough coffee shops. What we did not have enough of was bookshops. Woman: I feel the same. The bookshop was a community space. People used to browse for hours, attend readings, meet local authors. The coffee shop is nice but it is just another chain. Man: Exactly. It is the same menu you can get in any city in the country. There is nothing special about it. It just makes the area feel less unique. Woman: The one positive is that it has outdoor seating which makes the street feel livelier. But overall I think we lost more than we gained.",
+    its:[
+      {s:"1. The library mural has improved the neighbourhood.",c:"both"},
+      {s:"2. The youth centre is needed for local teenagers.",c:"both"},
+      {s:"3. Noise from the youth centre is a valid concern.",c:"woman"},
+      {s:"4. Losing the bookshop was a loss for the community.",c:"both"},
+      {s:"5. The new coffee shop makes the area less distinctive.",c:"man"},
+      {s:"6. The outdoor seating adds some life to the street.",c:"woman"}
+    ]},
+  {id:"l4",tt:"\uD83C\uDFA7 Part 4 \u2014 Short Extracts (MCQ)",ins:"\uD83D\uDD0A Listen and choose A, B, or C.",its:[
+    {au:"Woman: I took my children to a local theatre production last weekend. It was a version of Alice in Wonderland adapted for younger audiences. Man: How was it? Kids can be a tough audience. Woman: They were absolutely mesmerised from start to finish. The set design was incredibly creative. They used projections and puppets instead of elaborate scenery. But what really made it special was the actors. They came into the audience, talked to the children, got them involved. At one point my five-year-old was helping Alice solve a riddle. He is still talking about it. Man: That sounds magical. Expensive? Woman: Only eight pounds per child and twelve for adults. For ninety minutes of live theatre that is remarkable value. My son has already asked when we can go back. I think we might have created a little theatre lover.",q:"What made the show special for the children?",o:["A) The impressive set design and projections","B) The actors interacting directly with the audience \uD83C\uDFAD","C) The affordable ticket prices"],c:1,e:"Set design was creative and prices good BUT what REALLY made it special was actors coming into audience and involving children."},
+    {au:"Man: My grandmother just turned ninety and she is the most active person I know. She still plays tennis twice a week, volunteers at the hospital, and is learning to paint. Woman: That is incredible. What is her secret? Man: She says it is keeping busy and never saying I am too old for that. But I think the real key is her social life. She has this enormous network of friends across all ages. She goes to a book club with people in their thirties, plays cards with her neighbours, and video calls her great-grandchildren every Sunday. She is never alone unless she chooses to be. Woman: Does she take any particular care with her diet or exercise? Man: She eats well, nothing extreme, just lots of vegetables and fish. But she credits her health mainly to staying socially connected. She says loneliness kills people faster than smoking. Man: I read a study that actually backs that up. Social isolation is a bigger health risk than many physical conditions. Woman: Your grandmother is clearly living proof of that.",q:"What does the grandmother believe is most important for her health?",o:["A) Regular physical exercise like tennis","B) A healthy and balanced diet","C) Staying socially connected with people \uD83E\uDD1D"],c:2,e:"She plays tennis and eats well BUT she credits her health MAINLY to staying socially connected. Loneliness kills faster than smoking."},
+    {au:"Woman: I started a neighbourhood WhatsApp group about a year ago. Just for our street, about forty houses. Man: How has that worked out? Woman: Better than I ever imagined. At first it was just practical things. Someone reporting a suspicious car, someone asking for a plumber recommendation. But gradually it became something much more. Man: In what way? Woman: People started offering things. Spare vegetables from their garden, furniture they no longer needed, lifts to the station. An elderly man on our street had nobody to walk his dog after his hip operation. Within minutes, six people had volunteered. He was in tears. Man: That is wonderful. Any negatives? Woman: There was one woman who kept posting political opinions. That caused some tension. But I set a rule of no politics and no negativity, and everyone agreed. Since then it has been overwhelmingly positive. Man: Has it actually changed the feel of the street? Woman: Completely. I used to walk past my neighbours without saying hello. Now I know most of them by name. We had a street barbecue last summer that would never have happened without the group. Forty people turned up.",q:"What does the woman think was the most important effect of the WhatsApp group?",o:["A) Sharing practical recommendations and information","B) Transforming neighbours from strangers into a community \uD83C\uDFE0","C) Helping elderly residents with daily tasks"],c:1,e:"Practical sharing and helping elderly are benefits BUT the COMPLETE transformation is knowing neighbours by name, street barbecue. From strangers to community."},
+    {au:"Man: I have been volunteering at the local food bank for six months now. Woman: What does that involve? Man: Mainly sorting donations, packing parcels, and sometimes delivering to people who cannot collect. We serve about two hundred families a week. Woman: Is the demand increasing? Man: Dramatically. When I started it was about one hundred and fifty families. The cost of living crisis has pushed so many people to the edge. And it is not who you might expect. We see nurses, teachers, people with full-time jobs who simply cannot afford food after paying rent and bills. Woman: That must be eye-opening. Man: It is. But the thing that struck me most was not the scale of need. It was the shame people feel. Many of our clients come to the door and cannot look me in the eye. They apologise for being there. One man told me it was the hardest thing he had ever done, harder than a job interview, harder than a driving test. Coming to a food bank and admitting you cannot feed your family. That really stays with you. Woman: What has volunteering taught you? Man: Mostly that the difference between having enough and not having enough is much smaller than most people think. One unexpected bill, one month of illness, and anyone could be in that queue.",q:"What struck the man most about working at the food bank?",o:["A) The rapidly increasing number of families needing help","B) The shame and embarrassment people feel about asking for food \uD83D\uDE22","C) That many food bank users have full-time jobs"],c:1,e:"Increasing numbers and working people are mentioned BUT what STRUCK HIM MOST was the shame. People cannot look him in the eye. One man said it was the hardest thing he ever did."},
+    {au:"Woman: Our local library is about to close. The council says it costs too much to run. Man: That is terrible. Libraries are so much more than just places to borrow books. Woman: Exactly. Our library runs children's reading sessions, homework clubs, computer classes for seniors, and a warm space programme in winter where people who cannot afford heating come to stay warm. Man: What will happen to all those services? Woman: They say they will move some to the community centre. But the community centre is already fully booked. Realistically, most of those services will just disappear. Man: Have people tried to save it? Woman: There is a campaign. We collected three thousand signatures and presented them to the council. But they said the decision is final. Man: What alternative would you suggest? Woman: I think the library could easily become self-sustaining with some creative thinking. A cafe inside would generate income. Renting rooms for meetings and events would bring in revenue. Other libraries have done this successfully. The council just does not want to invest the initial money to make it work. Man: It is incredibly short-sighted. Closing the library saves a small amount now but costs the community enormously in the long term. Woman: That is exactly what three thousand people tried to tell them.",q:"What solution does the woman suggest for the library?",o:["A) Moving all services to the community centre","B) Generating income through a cafe and room rentals \u2615","C) Running a fundraising campaign among local residents"],c:1,e:"Community centre is the council's plan, not hers. Petition was signatures not fundraising. HER solution is cafe and room rentals to make library self-sustaining."}
+  ]}
+]},
+reading: {t:"Reading",tm:35,parts:[
+  {id:"r1",tt:"\uD83D\uDCF0 Part 1 \u2014 Short Texts",ins:"\uD83D\uDCD6 Read each text and choose A, B, or C.",its:[
+    {tx:'<div class="prompt-box"><div class="from-line">FROM: Riverside Arts Centre</div><div class="from-line">TO: Newsletter Subscribers</div><br>This month we are running a special offer on annual memberships. Join before the 31st and receive twenty per cent off, plus two free guest tickets for any performance. Existing members can also benefit by renewing early. Visit our website or call the box office for details.</div>',q:"What is the centre offering to new members?",o:["A) A discount and complimentary guest tickets","B) Free entry to all performances for a year","C) A refund if they are not satisfied"],c:0,e:"Twenty per cent off plus two free guest tickets. Not free entry to all shows or a refund."},
+    {tx:'<div class="prompt-box"><strong>Neighbourhood Watch Update</strong><br><br>Following a spate of bicycle thefts in the area, we are offering free security marking this Saturday, 10am\u20132pm, at the community hall. Bring your bicycle and we will engrave a unique code that makes it easier for police to return if stolen. Tea and biscuits will be provided. All welcome.</div>',q:"What is the purpose of the event?",o:["A) To sell bicycle locks at a discounted price","B) To mark bicycles so they can be identified if stolen","C) To teach residents how to prevent break-ins"],c:1,e:"Free security marking with unique code for police identification. Not selling locks or teaching prevention."},
+    {tx:'<div class="prompt-box" style="background:#d4edda;border-color:#b8d4be">Hi Priya, I went to that new community garden you told me about. It is even better than I expected. They have divided the space into small plots that you can rent for twenty pounds a year. I have already signed up for one! The only thing is there is a waiting list for the plots near the water tap, so I am at the far end. Not ideal for carrying heavy watering cans but I do not mind. Are you interested in getting a plot too? We could be neighbours! Sam</div>',q:"What is Sam's only concern about the garden?",o:["A) The annual cost of renting a plot","B) The distance from the water supply","C) The quality of the soil in the garden"],c:1,e:"Twenty pounds is not a concern (already signed up). No mention of soil. The only issue is being far from the water tap."},
+    {tx:'<div class="prompt-box"><strong>Calling All Volunteers!</strong><br>The annual village fete needs help! We are looking for people to run stalls, set up equipment on Friday evening, and clear up on Sunday morning. No experience needed. As a thank you, all volunteers receive a free lunch and entry to the raffle. Please contact Helen at the parish office if you can spare a few hours.</div>',q:"What will volunteers receive?",o:["A) Payment for their time","B) Free food and a raffle entry","C) A certificate of volunteering"],c:1,e:"Free lunch and entry to the raffle. No payment or certificate mentioned."},
+    {tx:'<div class="prompt-box">Lisa,<br>I spoke to the council about the pothole on our street. They said it is on their list but could take up to six weeks to repair. In the meantime, they have put up a warning sign. I suggested they make it a priority because two cyclists have already fallen. They took my number and said they would try to speed it up. Could you also call and report it? The more complaints they get, the faster they act.<br>Mike</div>',q:"What does Mike want Lisa to do?",o:["A) Contact the council about the pothole as well","B) Put up additional warning signs on the street","C) Organise a petition among the neighbours"],c:0,e:"He wants her to also call and report it. More complaints equals faster action. Not signs or petition."},
+    {tx:'<div class="prompt-box" style="background:#d4edda;border-color:#b8d4be">We moved to a small village last year expecting it to be quiet and boring. We could not have been more wrong. There is a thriving pub quiz every Wednesday, a walking group on Sundays, a monthly farmers market, and the most active community Facebook group I have ever seen. Within a month we knew more neighbours than in ten years of living in London. The only downside is the lack of public transport. You absolutely need a car to live here.</div>',q:"What surprised the writer about village life?",o:["A) How active and social the community is","B) The quality of the local public transport","C) How quiet and peaceful the village was"],c:0,e:"Expected quiet and boring but community is thriving with many activities. Transport is a downside, not a surprise positive."}
+  ]},
+  {id:"r2",tt:"\uD83D\uDCDA Part 2 \u2014 Multiple Matching",ins:"\uD83D\uDD0D Read about four community projects. Then match each person (1\u20136) to the best project (A\u2013D).",
+    txs:[
+      {l:"A \u2014 Repair Cafe",t:"Bring broken items to our monthly cafe and our volunteer experts will try to fix them for free. We repair electronics, clothing, furniture, and bicycles. The cafe runs on the last Saturday of each month from ten until two. Tea and cake are served while you wait. We also teach basic repair skills so you can fix things yourself next time."},
+      {l:"B \u2014 Community Cinema",t:"Watch classic and independent films on the big screen every Friday evening at the village hall. Tickets are five pounds and include popcorn. The programme is chosen by audience vote each month. Comfortable seating with cushions and blankets provided. A licensed bar serves drinks before the film. Suitable for adults only due to film content."},
+      {l:"C \u2014 Intergenerational Storytelling",t:"A weekly programme that pairs primary school children with elderly residents. Children visit the care home every Wednesday afternoon to hear stories about life in the past, and share their own experiences of growing up today. The programme builds empathy, communication skills, and cross-generational understanding. Volunteer facilitators are needed."},
+      {l:"D \u2014 Street Feast",t:"A twice-yearly event where residents close their street and share a meal together. Each household brings one dish to share. The council provides tables, chairs, and a road closure permit free of charge. Live music from local performers. All ages welcome. A fantastic way to meet your neighbours and build community spirit."}
+    ],
+    qs:[
+      {q:"1. Maria wants to meet her neighbours in a relaxed, family-friendly setting with food and music.",c:"D",e:"Street Feast is a shared meal with neighbours, all ages, live music."},
+      {q:"2. David has a broken laptop and wants to get it fixed without paying for repairs.",c:"A",e:"Repair Cafe fixes electronics for free, monthly Saturday sessions."},
+      {q:"3. Yuki enjoys independent films and wants a regular social outing on weekday evenings.",c:"B",e:"Community Cinema shows independent films every Friday evening."},
+      {q:"4. Emma is a retired teacher who wants to share her experiences with young people.",c:"C",e:"Intergenerational Storytelling pairs elderly with primary school children."},
+      {q:"5. Ahmed wants to learn how to fix household items himself.",c:"A",e:"Repair Cafe teaches basic repair skills so you can do it yourself."},
+      {q:"6. Sophie wants to organise a community event on her street for all ages.",c:"D",e:"Street Feast provides council support for street closures, all ages, shared meals."}
+    ]},
+  {id:"r3",tt:"\uD83D\uDCC4 Part 3 \u2014 Gapped Text",ins:"\u2702\uFE0F Six sentences are missing. Choose A\u2013G for each gap. One sentence is extra.",
+    passage:"Public libraries have served communities for over a hundred and fifty years, providing free access to books, information, and learning. In recent years, however, many have been forced to close as local authorities cut budgets. [GAP_1]\n\nThe traditional image of a library as a quiet room full of books is increasingly outdated. Modern libraries offer much more than lending services. [GAP_2] They have become community hubs where people of all ages come together.\n\nFor many vulnerable groups, libraries provide essential support that is available nowhere else. [GAP_3] Parents with young children attend story time sessions that support early language development. Homeless people use libraries as safe, warm spaces during the day.\n\n[GAP_4] In an age when almost any book can be downloaded instantly, some question whether physical libraries are still necessary. Supporters argue that digital access is not universal. Not everyone has a smartphone, a computer, or reliable internet.\n\nSeveral libraries have found creative ways to ensure their survival. [GAP_5] Others have partnered with local businesses or health services to share costs and offer a wider range of services under one roof.\n\nThe future of libraries will depend on their ability to adapt and demonstrate their value to the communities they serve. [GAP_6] Those that succeed in this transformation will remain vital institutions for generations to come.",
+    sents:[
+      "A) Some have introduced cafes, co-working spaces, and equipment lending to generate income.",
+      "B) Elderly residents who live alone use them as a place to socialise and access support services.",
+      "C) They host computer classes, job application workshops, language courses, and cultural events.",
+      "D) Since two thousand ten, nearly eight hundred public libraries have closed across the country.",
+      "E) The debate about libraries often centres on the question of relevance in the digital age.",
+      "F) This means evolving from book repositories into multipurpose community spaces.",
+      "G) Most people now prefer to read books on electronic devices rather than in print."
+    ],
+    gaps:[{g:1,c:3},{g:2,c:2},{g:3,c:1},{g:4,c:4},{g:5,c:0},{g:6,c:5}]
+  },
+  {id:"r4",tt:"\uD83D\uDCF0 Part 4 \u2014 Long Text",ins:"\uD83D\uDCD6 Read the article. For questions 1\u20134, choose A, B, or C.",
+    pas:{ti:"\uD83C\uDFAD The Power of Community Theatre",tx:"When the residents of Millbrook learned that their local professional theatre was closing due to funding cuts, they decided to take matters into their own hands. Within six months, a group of volunteers had formed a community theatre company, recruited over fifty amateur performers, and staged their first production in the village hall.\nThree years later, the Millbrook Players are one of the most successful community theatre groups in the region. They perform four productions a year, from Shakespeare to pantomime, and regularly sell out their one hundred and fifty seat venue. Their annual Christmas show has become a local tradition that families plan their holidays around.\nThe impact extends far beyond entertainment. The group has brought together people from very different backgrounds who would never normally interact. A retired bank manager performs alongside a teenage school student. A Syrian refugee who arrived speaking no English now has a lead role and credits the theatre with giving him the confidence and language skills to integrate into his new community.\nResearch supports the Millbrook experience. Studies show that participation in community arts reduces social isolation, improves mental health, and strengthens local identity. One study found that areas with active community arts programmes have measurably higher levels of civic engagement, with residents more likely to vote, volunteer, and participate in local decision-making."},
+    qs:[
+      {q:"The Millbrook Players were formed because:",o:["A) the council wanted to promote local arts","B) the professional theatre closed down \uD83C\uDFAD","C) a group of actors moved to the village"],c:1,e:"The local professional theatre closed due to funding cuts. Residents decided to act."},
+      {q:"The theatre company has succeeded in:",o:["A) receiving government funding for a new building","B) connecting people from different backgrounds \uD83E\uDD1D","C) training professional actors for West End shows"],c:1,e:"Brought together retired, teenagers, refugees. No mention of government funding or West End."},
+      {q:"The Syrian refugee credits the theatre with:",o:["A) helping him find employment","B) giving him confidence and language skills \uD83D\uDCAA","C) providing him with housing"],c:1,e:"Confidence and language skills to integrate. Not employment or housing."},
+      {q:"Research shows community arts can:",o:["A) replace professional arts institutions","B) increase civic participation in local areas \uD83D\uDDF3","C) reduce the need for mental health services"],c:1,e:"Higher civic engagement: more likely to vote, volunteer, participate. Not replace professional arts or reduce mental health services."}
+    ]}
+]},
+writing: {t:"Writing",tm:45,parts:[
+  {id:"w1",tt:"\u2709\uFE0F Part 1 \u2014 Email (80\u2013130 words)",ins:"\uD83D\uDCE7 Read the email from the community centre coordinator. Then write a reply including the three notes.",
+    inputEmail:{from:"Riverside Community Centre",subject:"Your feedback needed",
+      body:"Dear Reader,\n\nWe would appreciate your thoughts on the following.",
+      note1:{text:"What type of event would you most like to attend? (e.g., market, concert, workshop, sports day)",note:"Give your answer ..."},
+      note2:{text:"Would you prefer Saturday or Sunday? Morning or afternoon?",note:"Explain ..."},
+      note3:{text:"Would you be willing to volunteer to help organise?",note:"Share your thoughts ..."}
+    },
+    wr:{mn:80,mx:130}},
+  {id:"w2e",tt:"\u270D\uFE0F Part 2 \u2014 Essay (100\u2013160 words)",ins:"\uD83D\uDCDD You have had a class discussion on community spaces. Your teacher now wants you to write an essay. Write 100\u2013160 words.",
+    pr:"The title of the essay is:\n\nDo modern communities need physical meeting places, or can online platforms create the same sense of belonging?\n\nWrite your essay.",
+    wr:{mn:100,mx:160}},
+  {id:"w2a",tt:"\uD83D\uDCF0 Part 2 \u2014 Article (100\u2013160 words)",ins:"\uD83D\uDCDD You have seen the following advert in an online community magazine for English language students. Write an article for the magazine. Write 100\u2013160 words.",
+    pr:"Something that has made my neighbourhood a better place to live\n\nWrite an article about a change, event, or person that improved your local area. What happened and why was it important? How did it affect the community? Would you recommend this to other neighbourhoods? What happened? How did it affect the community? Would you recommend this to other neighbourhoods?\n\nThe best articles will be published next month.",
+    wr:{mn:100,mx:160}}]}
+};
+
+/* ════════ STATE ════════ */
+var S={scr:"welcome",pi:0,ans:{},wt:{},sub:{},ts:0,tint:null,ton:false,sp:{ph:"idle",cd:0,iv:null,cq:0},lc:{},pa:null,sm:{}};
+var EL=document.getElementById("app");
+
+function stTmr(m){clearInterval(S.tint);S.ts=m*60;S.ton=true;S.tint=setInterval(function(){if(S.ts>0){S.ts--;var e=document.querySelector(".tmr");if(e){var mm=Math.floor(S.ts/60),ss=S.ts%60;e.textContent="\u23F1 "+String(mm).padStart(2,"0")+":"+String(ss).padStart(2,"0");e.className="tmr"+(S.ts<120?" w":"");}}else{clearInterval(S.tint);S.ton=false;}},1000);}
+function ft(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");}
+function ky(p,q){return p+"_"+q;}
+function sa(m,p,q,v){if(!S.ans[m])S.ans[m]={};S.ans[m][ky(p,q)]=v;}
+function ga(m,p,q){return S.ans[m]?S.ans[m][ky(p,q)]:undefined;}
+function wc(t){return t&&t.trim()?t.trim().split(/\s+/).length:0;}
+function clr(){if(S.sp.iv)clearInterval(S.sp.iv);SR.stop();S.sp={ph:"idle",cd:0,iv:null,cq:0};}
+
+function R(noScroll){
+var sy=window.scrollY;
+var mc=document.querySelector(".mc");
+var h_hdr=rH();
+var h_body="";
+if(S.scr==="welcome")h_body=rW();else if(S.scr==="speaking")h_body=rSp();else if(S.scr==="listening")h_body=rLi();else if(S.scr==="reading")h_body=rRd();else if(S.scr==="writing")h_body=rWr();else if(S.scr==="results")h_body=rRs();
+if(mc&&noScroll!==false){
+  var hdr=document.querySelector(".hdr");
+  if(hdr){var tmp=document.createElement("div");tmp.innerHTML=h_hdr;var newHdr=tmp.querySelector(".hdr");if(newHdr)hdr.parentNode.replaceChild(newHdr,hdr);}
+  mc.innerHTML=h_body;
+  bind();
+  window.scrollTo(0,sy);
+}else{
+  EL.innerHTML=h_hdr+'<div class="mc">'+h_body+"</div>";
+  bind();
+  if(noScroll===false)window.scrollTo(0,0);
+  else window.scrollTo(0,sy);
+}
+}
+
+/* Lightweight timer update — only changes the timer text, no full DOM rewrite */
+function updateTimer(){
+  var el=document.getElementById("sp-timer");
+  if(el){
+    el.textContent=(S.sp.ph==="speaking"?"\uD83D\uDD34 ":"\u23F1 ")+S.sp.cd+"s";
+    if(S.sp.cd<=5&&S.sp.ph==="speaking")el.className="stm rc";
+  }
+}
+
+function rH(){var ms=["speaking","listening","reading","writing"],ic={speaking:"\uD83C\uDFA4",listening:"\uD83C\uDFA7",reading:"\uD83D\uDCD6",writing:"\u270D\uFE0F"},nm={speaking:"Speaking",listening:"Listening",reading:"Reading",writing:"Writing"};
+return'<div class="hdr"><div class="ht"><div class="la"><div class="li">OTE</div><div class="lt"><h1>Oxford Test of English</h1><span>B2 \u2014 Mock Test 6</span></div></div><div>'+(S.ton?'<div class="tmr'+(S.ts<120?" w":"")+'">\u23F1 '+ft(S.ts)+'</div>':"")+'</div></div><div class="mn">'+ms.map(function(m){return'<div class="mt'+(S.scr===m?" ac":"")+'" data-mod="'+m+'">'+ic[m]+" "+nm[m]+(S.sub[m]?'<span class="tb">\u2713</span>':"")+"</div>";}).join("")+"</div></div>";}
+
+function rW(){return'<div style="text-align:center;padding:40px 14px;animation:fi .6s"><h2 style="font-family:DM Serif Display,serif;font-size:30px;color:var(--nv);margin-bottom:8px">\uD83D\uDCD8 Mock Test 6</h2><p style="color:var(--tm);font-size:15px;max-width:520px;margin:0 auto 10px">\uD83C\uDFA7 Listening dinle \u2022 \uD83C\uDFA4 Speaking kaydet \u2022 \uD83D\uDCD6 Reading \u00E7\u00F6z \u2022 \u270D\uFE0F Writing yaz<br><br>Ger\u00E7ek OTE B2 format\u0131nda interaktif mock test!</p><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:400px;margin:18px auto"><div style="background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);border-radius:8px;padding:10px;font-size:12px">\uD83D\uDDE3\uFE0F <strong>Speaking</strong><br>Mikrofon kayd\u0131 + zamanlay\u0131c\u0131</div><div style="background:rgba(46,205,167,.08);border:1px solid rgba(46,205,167,.2);border-radius:8px;padding:10px;font-size:12px">\uD83C\uDFA7 <strong>Listening</strong><br>Sesli dinleme + soru \u00E7\u00F6zme</div><div style="background:rgba(74,144,217,.08);border:1px solid rgba(74,144,217,.2);border-radius:8px;padding:10px;font-size:12px">\uD83D\uDCD6 <strong>Reading</strong><br>6 k\u0131sa metin, e\u015Fle\u015Ftirme, bo\u015Fluk</div><div style="background:rgba(232,114,92,.08);border:1px solid rgba(232,114,92,.2);border-radius:8px;padding:10px;font-size:12px">\u270D\uFE0F <strong>Writing</strong><br>Email + Essay/Article</div></div><div style="display:inline-block;background:linear-gradient(135deg,var(--gd),#c4942f);color:#fff;padding:5px 16px;border-radius:20px;font-weight:600;font-size:13px;margin-bottom:20px">\uD83C\uDFAF Hedef: 116+</div><br><button class="bp" data-go="speaking">\uD83D\uDE80 S\u0131nava Ba\u015Fla</button></div>';}
+
+function mkAP(id,lab,tit){var c=S.lc[id]||0,pg=S.pa===id;return'<div class="ap"><button class="plb'+(pg?" pg":"")+'" data-au="'+id+'"'+(c>=1?" disabled":"")+'><svg viewBox="0 0 24 24"><path d="'+(pg?"M6 4h4v16H6V4zm8 0h4v16h-4V4z":"M8 5v14l11-7z")+'"/></svg></button><div class="ai"><div class="alab">'+lab+'</div><div class="atit">'+tit+'</div><div class="awv'+(pg?" pg":"")+'"><span style="height:8px"></span><span style="height:14px"></span><span style="height:6px"></span><span style="height:18px"></span><span style="height:10px"></span></div><div class="lcnt">\u25B6 '+c+'/2</div></div></div>';}
+function mkMA(k,m){if(!m)return"";var s=S.sm[k];return'<button class="matg" data-ma="'+k+'">\uD83D\uDCDD '+(s?"Gizle":"Model Cevap")+"</button>"+(s?'<div class="mabx"><h4>\uD83D\uDCDD Model Answer</h4><div>'+m+"</div></div>":"");}
+function mkVM(p){var sp=S.sp,rk="vm_"+S.pi,h='<div style="text-align:center;margin:12px 0">';if(sp.ph==="idle")h+='<button class="rb" data-vms data-pr="'+p.pr+'" data-sk="'+p.sk+'">\u25B6 Haz\u0131rl\u0131k ('+p.pr+"s)</button>";else if(sp.ph==="prep")h+='<div class="stm" id="sp-timer">\u23F1 '+sp.cd+"s</div>";else if(sp.ph==="speaking")h+='<div class="stm rc" id="sp-timer">\uD83D\uDD34 '+sp.cd+"s</div>";else if(sp.ph==="done")h+='<div style="color:var(--ok);font-weight:600">\u2705 Tamamland\u0131!</div>'+(REC.has(rk)?'<div style="margin-top:8px"><p style="font-size:11px;color:var(--tlt);margin-bottom:4px">\uD83C\uDFA4 Kayd\u0131n\u0131z\u0131 dinleyin:</p><audio controls src="'+REC.get(rk)+'" style="max-width:280px;height:36px"></audio></div>':'');return h+"</div>";}
+function mkQ(m,pi,qi,qt,os,co,ex,sb,an){var h='<div class="qc"><div class="qn">Q'+(qi+1)+'</div><div class="qt">'+qt+'</div><div class="ol">';for(var i=0;i<os.length;i++){var c="ob";if(an===i)c+=" se";if(sb&&i===co)c+=" co";if(sb&&an===i&&i!==co)c+=" wr";h+='<div class="'+c+'" data-m="'+m+'" data-p="'+pi+'" data-q="'+qi+'" data-o="'+i+'"><span class="olet">'+String.fromCharCode(65+i)+"</span><span>"+os[i].substring(3)+"</span></div>";}h+="</div>";if(sb)h+='<div class="eb"><strong>\u2713</strong> '+ex+"</div>";return h+"</div>";}
+function mkNv(mod){var ps=DATA[mod].parts;return'<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190 \u00D6nceki</button>':'<button class="bs" data-a="hm">\uD83C\uDFE0 Geri</button>')+'<div>'+(S.pi<ps.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="'+mod+'">\u2705 Tamamla</button>')+"</div></div>";}
+
+/* ═══ SPEAKING ═══ */
+function rSp(){var p=DATA.speaking.parts[S.pi],h='<div class="qs"><div class="ph c1"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+/* Mic activation banner — click once, stays active for all questions */
+if(!REC.ready){h+='<div style="background:rgba(232,114,92,.08);border:1px solid rgba(232,114,92,.2);border-radius:10px;padding:14px;margin-bottom:14px;text-align:center"><p style="font-size:13px;color:var(--nv);margin-bottom:8px">\uD83C\uDFA4 Ses kayd\u0131 i\u00E7in mikrofonu etkinle\u015Ftirin</p><button class="rb" style="background:var(--tl)" data-micinit>\uD83D\uDD0A Mikrofonu A\u00E7</button></div>';}
+else{h+='<div style="background:rgba(46,205,167,.06);border:1px solid rgba(46,205,167,.15);border-radius:8px;padding:8px 14px;margin-bottom:14px;text-align:center;font-size:11px;color:var(--tl)">\u2705 Mikrofon aktif</div>';}
+var partKey="sp_part_"+S.pi;
+/* Part 1 & Part 4: Question-based with single recording per part */
+if(p.qs){var qs=p.qs,cq=S.sp.cq;
+for(var i=0;i<qs.length;i++){var act=i===cq,dn=i<cq;
+h+='<div class="spb" style="opacity:'+(dn?.5:act?1:.6)+'"><div>'+(dn?"\u2705":"\uD83C\uDFA4")+"</div><h4>Q"+(i+1)+"</h4><p style='color:var(--tm);font-size:13px'>"+qs[i].q+"</p>"+(act?'<div class="stm'+(S.sp.ph==="speaking"?" rc":"")+'" id="sp-timer">'+(S.sp.ph==="speaking"?"\uD83D\uDD34 ":"\u23F1 ")+S.sp.cd+"s</div><br>"+(S.sp.ph==="idle"?'<button class="rb" data-spq="'+i+'">\uD83D\uDD0A Dinle & Cevapla</button>':"")+(S.sp.ph==="speaking"&&SR.active?'<div style="margin-top:8px;padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div>':""):"")+"</div>";}
+/* After all questions done: single record & playback for the whole part */
+if(cq>=qs.length){h+='<p style="text-align:center;color:var(--ok);font-weight:600;padding:14px">\u2705 Tamamland\u0131!</p>';
+h+='<div style="text-align:center;padding:12px;background:rgba(46,205,167,.05);border:1px solid rgba(46,205,167,.2);border-radius:12px;margin:10px 0">';
+h+='<p style="font-size:13px;font-weight:600;color:var(--nv);margin-bottom:8px">\uD83C\uDFA4 Kendinizi kaydedin ve dinleyin</p>';
+h+='<p style="font-size:11px;color:var(--tlt);margin-bottom:10px">Sorular\u0131 tekrar okuyup cevaplar\u0131n\u0131z\u0131 ba\u015Ftan sona kaydedin</p>';
+if(!REC.recording){h+='<button class="rb" style="background:var(--tl)" data-recpart="'+partKey+'">\uD83D\uDD34 Kayda Ba\u015Fla</button>';}
+else{h+='<button class="rb" style="background:var(--cr)" data-recstop="'+partKey+'">\u23F9 Kayd\u0131 Durdur</button>';}
+if(REC.has(partKey)){h+='<div style="margin-top:10px"><audio controls src="'+REC.get(partKey)+'" style="max-width:300px;height:36px"></audio></div>';}
+h+='</div>';}
+h+=mkMA("sp_"+p.id,p.model);}
+/* Part 2: Voicemail with scenario */
+if(p.sc){h+='<div class="qc"><div class="qt">'+p.sc+'</div><ul class="bl">'+p.bul.map(function(b){return"<li>"+b+"</li>";}).join("")+"</ul></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+/* Part 2: Voicemail reply (has audio to listen first) */
+if(p.au&&!p.qs){h+=mkAP("vm_"+p.id,"Voicemail","\uD83D\uDCE9 Mesaj\u0131 dinleyin")+'<div class="qc"><div class="qt">\uD83D\uDCDD Yan\u0131t b\u0131rak\u0131n:</div><ul class="bl">'+p.bul.map(function(b){return"<li>"+b+"</li>";}).join("")+"</ul></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+/* Part 3: Topic with photo options */
+if(p.tp){h+='<div class="spb"><h4>\uD83C\uDFD9\uFE0F '+p.tp+'</h4><p style="font-size:12px;color:var(--tm);margin-bottom:8px">\uD83D\uDC47 Choose two:</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;max-width:420px;margin:0 auto">'+p.opts.map(function(o,i){return'<div style="background:rgba(212,168,67,.08);border:1px solid rgba(212,168,67,.2);border-radius:7px;padding:8px;font-size:12px">'+(i+1)+". "+o+"</div>";}).join("")+"</div></div>"+mkVM(p)+(S.sp.ph==="speaking"&&SR.supported?'<div style="text-align:center;margin-bottom:10px"><div style="padding:10px;background:rgba(232,92,92,.06);border:1px solid rgba(232,92,92,.2);border-radius:8px;font-size:12px;color:var(--tm);min-height:30px">\uD83C\uDFA4 '+SR.text+'</div></div>':"")+mkMA("sp_"+p.id,p.model);}
+h+=mkNv("speaking")+"</div>";return h;}
+
+/* ═══ LISTENING ═══ */
+function rLi(){var p=DATA.listening.parts[S.pi],h='<div class="qs"><div class="ph c2"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.its){for(var i=0;i<p.its.length;i++){var it=p.its[i],sb=S.sub[p.id],a=ga("listening",S.pi,i);if(it.au)h+=mkAP("li_"+p.id+"_"+i,"Audio "+(i+1),(it.q||it.s||"").substring(0,40));if(it.pics){var pics=it.pics.split("|");h+='<div style="display:flex;gap:8px;margin:8px 0 12px;justify-content:center">'+pics.map(function(pic,pi){return'<div style="background:var(--cw);border:2px solid var(--bd);border-radius:12px;padding:14px 20px;text-align:center;flex:1;max-width:120px"><div style="font-size:36px;margin-bottom:4px">'+pic+'</div><div style="font-size:11px;font-weight:600;color:var(--nv)">'+String.fromCharCode(65+pi)+'</div></div>';}).join("")+'</div>';}if(it.o)h+=mkQ("listening",S.pi,i,it.q,it.o,it.c,it.e,sb,a);else{var opts=["woman","man","both"],cls=sb?(a===it.c?" co":" wr"):"",res=sb?'<span style="font-size:10px;color:'+(a===it.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===it.c?"\u2713":"\u2717 "+it.c)+"</span>":"";
+h+='<div class="mi"><span class="mlab">'+(i+1)+'.</span><span style="flex:2;font-size:12px">'+it.s+'</span><select class="msel'+cls+'" data-m="listening" data-p="'+S.pi+'" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+opts.map(function(o){return'<option value="'+o+'"'+(a===o?" selected":"")+">"+o.charAt(0).toUpperCase()+o.slice(1)+"</option>";}).join("")+"</select>"+res+"</div>";}}}
+if(p.qs){if(p.au)h+=mkAP("li_"+p.id,"Monologue",p.tt);for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub[p.id],a=ga("listening",S.pi,i);h+=mkQ("listening",S.pi,i,q.q,q.o,q.c,q.e,sb,a);}}
+if(p.au&&p.its&&p.its[0]&&!p.its[0].au)h=h.replace('</div><!--ap-->','');/* matching already has main audio */
+if(p.au&&p.its&&p.its[0]&&!p.its[0].au){/* need main audio for matching */var idx=h.indexOf('<div class="mi">');if(idx>-1)h=h.substring(0,idx)+mkAP("li_"+p.id,"Conversation",p.tt)+h.substring(idx);}
+h+='<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190</button>':'<button class="bs" data-a="hm">\u2190 Geri</button>')+'<div>'+(!S.sub[p.id]?'<button class="bp" data-a="chk" data-pid="'+p.id+'">Kontrol</button> ':"")+(S.pi<DATA.listening.parts.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="listening">Tamamla \u2192</button>')+"</div></div></div>";return h;}
+
+/* ═══ READING ═══ */
+function rRd(){var p=DATA.reading.parts[S.pi],h='<div class="qs"><div class="ph"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.id==="r1"){for(var i=0;i<p.its.length;i++){var it=p.its[i],sb=S.sub.r1,a=ga("reading",0,i);h+='<div class="pb">'+it.tx+'</div>'+mkQ("reading",0,i,it.q,it.o,it.c,it.e,sb,a);}}
+if(p.id==="r2"){h+='<div class="pb scroll">'+p.txs.map(function(t){return"<h4>"+t.l+"</h4><p style='margin-bottom:14px;font-size:12px'>"+t.t+"</p>";}).join("")+"</div>";for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub.r2,a=ga("reading",1,i);var opts=p.txs.map(function(t){return t.l.charAt(0);});h+='<div class="mi"><span class="mlab">'+(i+1)+'.</span><span style="flex:2;font-size:12px">'+q.q.substring(3)+'</span><select class="msel'+(sb?(a===q.c?" co":" wr"):"")+'" data-m="reading" data-p="1" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+opts.map(function(o){return'<option value="'+o+'"'+(a===o?" selected":"")+">"+o+"</option>";}).join("")+"</select>"+(sb?'<span style="font-size:10px;color:'+(a===q.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===q.c?"\u2713":"\u2717 "+q.c)+"</span>":"")+"</div>";}}
+if(p.id==="r3"){h+='<div class="pb scroll"><p style="font-size:12px;line-height:1.9">'+p.passage.replace(/\[GAP_(\d)\]/g,'<strong style="color:var(--bl)">[Gap $1]</strong>').replace(/\n/g,"<br>")+'</p></div><div class="qc"><div class="qn">Sentences</div><div style="font-size:12px;color:var(--tm);line-height:1.8">'+p.sents.map(function(s){return"<div>"+s+"</div>";}).join("")+"</div></div>";for(var i=0;i<p.gaps.length;i++){var g=p.gaps[i],sb=S.sub.r3,a=ga("reading",2,i);h+='<div class="mi"><span class="mlab">Gap '+g.g+'</span><select class="msel'+(sb?(a===g.c?" co":" wr"):"")+'" data-m="reading" data-p="2" data-q="'+i+'"'+(sb?" disabled":"")+'><option value="">\u2014</option>'+p.sents.map(function(_,si){return'<option value="'+si+'"'+(a===si?" selected":"")+">"+String.fromCharCode(65+si)+"</option>";}).join("")+"</select>"+(sb?'<span style="font-size:10px;color:'+(a===g.c?"var(--ok)":"var(--er)")+';font-weight:600">'+(a===g.c?"\u2713":"\u2717 "+String.fromCharCode(65+g.c))+"</span>":"")+"</div>";}}
+if(p.id==="r4"){h+='<div class="pb scroll"><h4>'+p.pas.ti+"</h4>"+p.pas.tx.split("\n").map(function(x){return'<p style="margin-bottom:8px;font-size:12px">'+x+"</p>";}).join("")+"</div>";for(var i=0;i<p.qs.length;i++){var q=p.qs[i],sb=S.sub.r4,a=ga("reading",3,i);h+=mkQ("reading",3,i,q.q,q.o,q.c,q.e,sb,a);}}
+h+='<div class="nf">'+(S.pi>0?'<button class="bs" data-a="pp">\u2190</button>':'<button class="bs" data-a="hm">\u2190 Geri</button>')+'<div>'+(!S.sub[p.id]?'<button class="bp" data-a="chk" data-pid="'+p.id+'">Kontrol</button> ':"")+(S.pi<DATA.reading.parts.length-1?'<button class="bp" data-a="np">Sonraki \u2192</button>':'<button class="bp" data-a="fn" data-mod="reading">Tamamla \u2192</button>')+"</div></div></div>";return h;}
+
+/* ═══ WRITING ═══ */
+function rWr(){var p=DATA.writing.parts[S.pi],wk="w_"+S.pi;
+var h='<div class="qs"><div class="ph c4"><h3>'+p.tt+'</h3><p>'+p.ins+'</p></div>';
+if(p.inputEmail){var e=p.inputEmail;h+='<div class="prompt-box"><div class="from-line">FROM: '+e.from+'</div><div class="from-line">SUBJECT: '+e.subject+'</div><br><p>'+e.body+'</p><br>';h+='<p>'+e.note1.text+'</p><p class="note">'+e.note1.note+'</p><br>';h+='<p>'+e.note2.text+'</p><p class="note">'+e.note2.note+'</p><br>';h+='<p>'+e.note3.text+'</p><p class="note">'+e.note3.note+'</p><br><p>Best wishes,<br>'+e.from.split(",")[0]+'</p></div>';}
+if(p.pr&&!p.inputEmail){h+='<div class="qc"><div class="qt" style="white-space:pre-line">'+p.pr+"</div></div>";}
+h+='<div class="qc"><textarea class="wta" data-wp="'+wk+'" placeholder="Write your response here...">'+(S.wt[wk]||"")+'</textarea><div class="wcnt" id="wc_'+wk+'">'+wc(S.wt[wk]||"")+' / '+p.wr.mn+'\u2013'+p.wr.mx+' words</div></div>';
+h+=mkMA("wr_"+wk,p.model);
+h+=mkNv("writing")+"</div>";return h;}
+
+/* ═══ RESULTS ═══ */
+function rRs(){var rc=0,rt=0,lc=0,lt=0,ru=0,lu=0;
+DATA.reading.parts.forEach(function(p,pi){if(p.its)p.its.forEach(function(it,i){rt++;var a=ga("reading",pi,i);if(a===undefined||a===null)ru++;else if(a===it.c)rc++;});if(p.qs)p.qs.forEach(function(q,i){rt++;var a=ga("reading",pi,i);if(a===undefined||a===null)ru++;else if(a===q.c)rc++;});if(p.gaps)p.gaps.forEach(function(g,i){rt++;var a=ga("reading",2,i);if(a===undefined||a===null)ru++;else if(a===g.c)rc++;});});
+DATA.listening.parts.forEach(function(p,pi){if(p.its)p.its.forEach(function(it,i){lt++;var a=ga("listening",pi,i);if(a===undefined||a===null||a==="")lu++;else if(it.o){if(a===it.c)lc++;}else{if(a===it.c)lc++;}});if(p.qs)p.qs.forEach(function(q,i){lt++;var a=ga("listening",pi,i);if(a===undefined||a===null)lu++;else if(a===q.c)lc++;});});
+var ra=rt-ru,la=lt-lu;/* answered counts */
+var rp=ra>0?Math.round(rc/ra*100):0,lp=la>0?Math.round(lc/la*100):0;
+var rScore=ra>0?Math.round(80+(rc/rt)*60):0,lScore=la>0?Math.round(80+(lc/lt)*60):0;
+var tw=0,wp=0;for(var k in S.wt){tw+=wc(S.wt[k]);wp++;}
+var wInRange=0;DATA.writing.parts.forEach(function(p,pi){var wk="w_"+pi,w=wc(S.wt[wk]||"");if(w>=p.wr.mn&&w<=p.wr.mx)wInRange++;});
+var spDone=0;for(var k in REC.store)if(k.indexOf("sp_")===0||k.indexOf("vm_")===0)spDone++;
+var avg=(rScore>0&&lScore>0)?Math.round((rScore+lScore)/2):(rScore>0?rScore:(lScore>0?lScore:0));
+var estTotal=avg;
+var lvl=estTotal>=121?"B2+":estTotal>=111?"B2":estTotal>=101?"B1+":estTotal>0?"B1":"--";
+var hit=estTotal>=116;var hitB2=estTotal>=111;
+var noData=(ru===rt&&lu===lt);
+function sc(v){return v>=121?"var(--tl)":v>=116?"var(--ok)":v>=111?"var(--bl)":v>=101?"var(--gd)":"var(--cr)";}
+return'<div style="animation:fi .6s"><div class="rh"><h2>\uD83C\uDFC6 Sonu\u00E7lar</h2>'+
+(noData?'<div style="padding:20px"><p style="font-size:16px;opacity:.9">\u26A0\uFE0F Hi\u00E7bir soru cevaplanmad\u0131</p><p style="font-size:12px;opacity:.7;margin-top:6px">Puan hesaplamak i\u00E7in Reading ve Listening sorular\u0131n\u0131 cevaplay\u0131n</p></div>':
+'<div class="scr" style="border-color:'+(hit?"var(--ok)":"var(--gd)")+'"><div class="sn">'+estTotal+'</div><div class="slb">'+lvl+'</div></div>'+
+'<p style="font-size:13px;opacity:.8">\uD83C\uDFAF Hedef: 116+ '+(hit?"\u2705 Tebrikler!":hitB2?"\u2705 B2 ge\u00E7tiniz!":"\u26A0\uFE0F Daha \u00E7al\u0131\u015Fmal\u0131s\u0131n\u0131z")+'</p>')+
+'</div>'+
+'<div class="rg">'+
+'<div class="rcd"><h4>\uD83D\uDCD6 Reading</h4>'+(ru===rt?'<div class="rsco" style="color:var(--tlt)">--</div><p style="font-size:11px;color:var(--cr)">Cevaplanmad\u0131</p>':
+'<div class="rsco" style="color:'+sc(rScore)+'">'+rScore+'</div><p style="font-size:11px;color:var(--tlt)">'+rc+'/'+rt+' do\u011Fru'+(ru>0?' ('+ru+' bo\u015F)':'')+'</p><div class="rbr"><div class="rbf" style="width:'+Math.round(rc/rt*100)+'%;background:'+sc(rScore)+'"></div></div>')+'</div>'+
+'<div class="rcd"><h4>\uD83C\uDFA7 Listening</h4>'+(lu===lt?'<div class="rsco" style="color:var(--tlt)">--</div><p style="font-size:11px;color:var(--cr)">Cevaplanmad\u0131</p>':
+'<div class="rsco" style="color:'+sc(lScore)+'">'+lScore+'</div><p style="font-size:11px;color:var(--tlt)">'+lc+'/'+lt+' do\u011Fru'+(lu>0?' ('+lu+' bo\u015F)':'')+'</p><div class="rbr"><div class="rbf" style="width:'+Math.round(lc/lt*100)+'%;background:'+sc(lScore)+'"></div></div>')+'</div>'+
+'<div class="rcd"><h4>\uD83C\uDFA4 Speaking</h4><div class="rsco">'+(spDone>0?spDone+" kay\u0131t":"--")+'</div><p style="font-size:11px;color:var(--tlt)">'+(spDone>0?"Kay\u0131tlar\u0131n\u0131z\u0131 dinleyin":"Hen\u00FCz kay\u0131t yok")+'</p></div>'+
+'<div class="rcd"><h4>\u270D\uFE0F Writing</h4><div class="rsco">'+(tw>0?tw+" kelime":"--")+'</div><p style="font-size:11px;color:var(--tlt)">'+(tw>0?wInRange+'/'+DATA.writing.parts.length+' hedef aral\u0131kta':"Hen\u00FCz yaz\u0131lmad\u0131")+'</p></div>'+
+'</div>'+
+(!noData?
+'<div style="background:var(--cw);border-radius:var(--r);padding:18px;border:1px solid var(--bd);margin-bottom:16px">'+
+'<h4 style="font-size:12px;color:var(--nv);margin-bottom:10px">\uD83D\uDCCA OTE B2 Puan Skalas\u0131</h4>'+
+'<div style="position:relative;height:32px;background:linear-gradient(to right,var(--cr) 0%,var(--gd) 35%,var(--bl) 52%,var(--ok) 60%,var(--tl) 68%,var(--tl) 100%);border-radius:6px;margin-bottom:6px">'+
+'<div style="position:absolute;left:'+Math.min(Math.max((estTotal-80)/60*100,0),100)+'%;top:-4px;transform:translateX(-50%)"><div style="width:3px;height:40px;background:var(--nv);border-radius:2px"></div><div style="font-size:9px;font-weight:700;color:var(--nv);text-align:center;margin-top:2px">'+estTotal+'</div></div>'+
+'</div>'+
+'<div style="display:flex;justify-content:space-between;font-size:9px;color:var(--tlt)"><span>80 (B1)</span><span>101 (B1+)</span><span>111 (B2)</span><span>116 \uD83C\uDFAF</span><span>121 (B2+)</span><span>140</span></div>'+
+'</div>'+
+'<div class="tips"><h4>\uD83D\uDCA1 \u00D6neriler:</h4><ul>'+
+(rScore>0&&rScore<111?'<li>\uD83D\uDCD6 Reading: Daha fazla pratik gerekli. \u00D6nce sorular\u0131 oku, sonra metne bak.</li>':rScore>=111&&rScore<121?'<li>\uD83D\uDCD6 Reading: \u0130yi! Detay sorular\u0131na dikkat.</li>':rScore>=121?'<li>\uD83D\uDCD6 Reading: M\u00FCkemmel! \uD83C\uDF1F</li>':'')+
+(lScore>0&&lScore<111?'<li>\uD83C\uDFA7 Listening: Not tutma prati\u011Fi yap. Tricky sorulara dikkat.</li>':lScore>=111&&lScore<121?'<li>\uD83C\uDFA7 Listening: \u0130yi! Son karar\u0131 yakala.</li>':lScore>=121?'<li>\uD83C\uDFA7 Listening: M\u00FCkemmel! \uD83C\uDF1F</li>':'')+
+'<li>\uD83C\uDFA4 Speaking: Model cevaplarla kar\u015F\u0131la\u015Ft\u0131r\u0131n.</li>'+
+'<li>\u270D\uFE0F Writing: Kelime say\u0131s\u0131na dikkat edin.</li></ul></div>'+
+'<div style="background:linear-gradient(135deg,rgba(212,168,67,.06),rgba(212,168,67,.02));border:1px solid rgba(212,168,67,.2);border-radius:var(--r);padding:18px;margin-top:12px">'+
+'<h4 style="font-size:13px;font-weight:600;color:var(--nv);margin-bottom:8px">\uD83C\uDFAF Hedef Analizi (116+)</h4>'+
+'<div style="font-size:12px;color:var(--tm);line-height:1.8">'+
+(rScore>=116?'\u2705 Reading hedefte ('+rScore+')':rScore>0?'\u274C Reading: +'+(116-rScore)+' puan gerekli':'\u26A0\uFE0F Reading: cevaplanmad\u0131')+'<br>'+
+(lScore>=116?'\u2705 Listening hedefte ('+lScore+')':lScore>0?'\u274C Listening: +'+(116-lScore)+' puan gerekli':'\u26A0\uFE0F Listening: cevaplanmad\u0131')+'<br>'+
+'\uD83D\uDCDD Speaking & Writing: Model cevaplar\u0131 inceleyin.'+
+'</div></div>':'')+
+'<div class="nf"><button class="bs" data-a="hm">\uD83C\uDFE0 Ba\u015F</button><button class="bp" data-a="rst">\uD83D\uDD04 Tekrar</button></div></div>';
+}
+
+
+/* ═══ EVENTS ═══ */
+function bind(){var i;
+document.querySelectorAll(".mt").forEach(function(t){t.onclick=function(){TTS.stop();clr();S.scr=t.dataset.mod;S.pi=0;stTmr(DATA[S.scr].tm);R();};});
+document.querySelectorAll("[data-go]").forEach(function(e){e.onclick=function(){S.scr=e.dataset.go;S.pi=0;clr();stTmr(DATA[S.scr].tm);R();};});
+document.querySelectorAll(".ob[data-m]").forEach(function(b){b.onclick=function(){var m=b.dataset.m,p=+b.dataset.p,q=+b.dataset.q,o=+b.dataset.o;var pid=DATA[m].parts[S.pi].id;if(S.sub[pid])return;sa(m,p,q,o);R();};});
+document.querySelectorAll(".msel[data-m]").forEach(function(s){s.onchange=function(){var m=s.dataset.m,p=+s.dataset.p,q=+s.dataset.q,v=s.value;if(m==="reading"&&p===2)v=(v===""?undefined:+v);sa(m,p,q,v);};});
+document.querySelectorAll(".plb[data-au]").forEach(function(b){b.onclick=function(){var id=b.dataset.au;if(S.pa===id){TTS.stop();S.pa=null;R();return;}var c=S.lc[id]||0;if(c>=1)return;S.lc[id]=1;S.pa=id;R();var tx="";
+if(id.indexOf("vm_")===0){var pid=id.substring(3);DATA.speaking.parts.forEach(function(p){if(p.id===pid&&p.au)tx=p.au;});TTS.say(tx,function(){S.pa=null;R();});}
+else{
+if(id.indexOf("li_l2")===0)tx=DATA.listening.parts[1].au;
+else if(id.indexOf("li_l3")===0)tx=DATA.listening.parts[2].au;
+else if(id.indexOf("li_l1")===0){var idx=+id.split("_")[2];tx=DATA.listening.parts[0].its[idx].au;}
+else if(id.indexOf("li_l4")===0){var idx=+id.split("_")[2];tx=DATA.listening.parts[3].its[idx].au;}
+/* Auto 2x play for listening - like real exam */
+TTS.say2x(tx,function(){S.pa=null;S.lc[id]=2;R();});}};});
+document.querySelectorAll("[data-spq]").forEach(function(b){b.onclick=function(){var idx=+b.dataset.spq,p=DATA.speaking.parts[S.pi],q=p.qs[idx];SR.stop();TTS.say(q.q,function(){setTimeout(function(){BEEP.play(880,0.35,function(){setTimeout(function(){S.sp.ph="speaking";S.sp.cd=q.t;var el=document.getElementById("sp-timer");if(el){el.className="stm rc";el.textContent="\uD83D\uDD34 "+q.t+"s";}try{REC.start("sp_"+S.pi+"_q"+idx);}catch(e){}if(SR.supported){try{SR.start(function(txt){});}catch(e){}}S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);SR.stop();REC.stop();S.sp.cq++;S.sp.ph="idle";R();}else updateTimer();},1000);},100);});},300);S.sp.ph="listening";R();});};});
+document.querySelectorAll("[data-sprec]").forEach(function(b){b.onclick=function(){if(SR.active){SR.stop();R();return;}SR.start(function(){R();});R();};});
+document.querySelectorAll("[data-vms]").forEach(function(b){b.onclick=function(){var pr=+b.dataset.pr,sk=+b.dataset.sk;S.sp.ph="prep";S.sp.cd=pr;SR.stop();R();S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);S.sp.ph="speaking";S.sp.cd=sk;var el=document.getElementById("sp-timer");if(el){el.className="stm rc";el.textContent="\uD83D\uDD34 "+sk+"s";}try{REC.start("vm_"+S.pi);}catch(e){}if(SR.supported){try{SR.start(function(){});}catch(e){}}S.sp.iv=setInterval(function(){S.sp.cd--;if(S.sp.cd<=0){clearInterval(S.sp.iv);SR.stop();REC.stop();S.sp.ph="done";R();}else updateTimer();},1000);}else updateTimer();},1000);};});
+document.querySelectorAll("[data-recpart]").forEach(function(b){b.onclick=function(){var key=b.dataset.recpart;REC.start(key,function(ok){if(ok){b.textContent="\u23F9 Kayd\u0131 Durdur";b.style.background="var(--cr)";b.removeAttribute("data-recpart");b.setAttribute("data-recstop",key);b.onclick=function(){REC.stop();setTimeout(R,600);};}});};});
+document.querySelectorAll("[data-recstop]").forEach(function(b){b.onclick=function(){REC.stop();setTimeout(R,600);};});
+document.querySelectorAll("[data-micinit]").forEach(function(b){b.onclick=function(){REC.init();/* Wait for permission then refresh */setTimeout(function(){R();},1500);};});
+document.querySelectorAll("[data-ma]").forEach(function(b){b.onclick=function(){S.sm[b.dataset.ma]=!S.sm[b.dataset.ma];R();};});
+document.querySelectorAll("[data-a]").forEach(function(b){b.onclick=function(){var a=b.dataset.a;
+if(a==="hm"){TTS.stop();clr();clearInterval(S.tint);S.ton=false;S.scr="welcome";R(false);}
+if(a==="np"){S.pi++;clr();R(false);}
+if(a==="pp"){S.pi--;clr();R(false);}
+if(a==="chk"){S.sub[b.dataset.pid]=true;R();}
+if(a==="fn"){var m=b.dataset.mod;S.sub[m]=true;TTS.stop();clr();clearInterval(S.tint);S.ton=false;var o=["speaking","listening","reading","writing"],idx=o.indexOf(m);if(idx<3){S.scr=o[idx+1];S.pi=0;stTmr(DATA[o[idx+1]].tm);}else S.scr="results";R(false);}
+if(a==="rst"){TTS.stop();clr();clearInterval(S.tint);S.scr="welcome";S.ans={};S.wt={};S.sub={};S.pi=0;S.ton=false;S.lc={};S.pa=null;S.sm={};R(false);}
+};});
+document.querySelectorAll(".wta").forEach(function(t){t.oninput=function(){var wk=t.dataset.wp;S.wt[wk]=t.value;var w=wc(t.value),p=DATA.writing.parts[S.pi],el=document.getElementById("wc_"+wk);if(el){var c="var(--tlt)";if(w>=p.wr.mn&&w<=p.wr.mx)c="var(--ok)";else if(w>p.wr.mx)c="var(--cr)";el.style.color=c;el.textContent=w+" / "+p.wr.mn+"\u2013"+p.wr.mx+" words";}};});
+}
+R();
+</script>
+</body>
+</html>
